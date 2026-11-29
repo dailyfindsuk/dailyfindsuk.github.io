@@ -1,6 +1,34 @@
 {
- "next_number": 355,
+ "next_number": 357,
  "deals": [
+  {
+   "number": 356,
+   "id": "awin:44191203428",
+   "title": "MSI MAG 274CXF",
+   "category": "Tech & Gadgets",
+   "store": "Stormforce Gaming",
+   "now": 114.99,
+   "was": 148.99,
+   "ref": "RRP",
+   "discount": 23,
+   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2025/04/MSI-MAG-274CXF.webp",
+   "link": "https://www.awin1.com/pclick.php?p=44191203428&a=3117788&m=24882",
+   "posted": "2026-11-29T16:32+00:00"
+  },
+  {
+   "number": 355,
+   "id": "awin:36863248604",
+   "title": "meaco-uk 20L Low Energy Dehumidifier and Air Purifier",
+   "category": "Home & Kitchen",
+   "store": "Meaco UK",
+   "now": 259.99,
+   "was": 259.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/1_LowEnergy20L_2034x2034_c74d8f77-c292-43fd-bb17-1a4543d306a2.png?v=1791995941",
+   "link": "https://www.awin1.com/pclick.php?p=36863248604&a=3117788&m=31711",
+   "posted": "2026-11-29T16:32+00:00"
+  },
   {
    "number": 354,
    "id": "awin:g43575063576731",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1694164117-13270200.jpg&feedId=53233&k=f728238ba809106d7a0d23111caa3ab6847516ef",
    "link": "https://www.awin1.com/pclick.php?p=28876752865&a=3117788&m=22373",
    "posted": "2026-11-16T19:35+00:00"
-  },
-  {
-   "number": 204,
-   "id": "awin:46390527294",
-   "title": "Calvin Klein Eternity For Men - 100ml Eau De Toilette Spray",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 28.5,
-   "was": 79.0,
-   "ref": "RRP",
-   "discount": 64,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1678370166-82632300.jpg&feedId=53233&k=858862e8debbc2aca541d83c763fc3040676175a",
-   "link": "https://www.awin1.com/pclick.php?p=46390527294&a=3117788&m=22373",
-   "posted": "2026-11-16T12:16+00:00"
-  },
-  {
-   "number": 203,
-   "id": "awin:g47818869571903",
-   "title": "Michael Kors MK5735 Lexington Chronograph Ladies Watch",
-   "category": "Gift Ideas",
-   "store": "WATCH & WATCH",
-   "now": 159.0,
-   "was": 159.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/michael-kors-mk5735-lexington-chronograph-ladies-watch-679686.jpg?v=1715933277",
-   "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fmichael-kors-mk5735-lexington-chronograph-ladies-watch%3Fvariant%3D47818869571903",
-   "posted": "2026-11-16T12:16+00:00"
   }
  ]
 }
