@@ -1,6 +1,34 @@
 {
- "next_number": 359,
+ "next_number": 361,
  "deals": [
+  {
+   "number": 360,
+   "id": "awin:36982804440",
+   "title": "Wicker Hamper",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 25.0,
+   "was": 25.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/h/a/hamper-open-1200px_1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=36982804440&a=3117788&m=736",
+   "posted": "2026-11-29T22:55+00:00"
+  },
+  {
+   "number": 359,
+   "id": "awin:42931845251",
+   "title": "Joules Cabin Trolley Spinner Suitcase - Womens Hardside - Olive & Tan",
+   "category": "Gifts for Her",
+   "store": "Case Luggage",
+   "now": 101.4,
+   "was": 169.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-cabin-trolley-spinner-suitcase-womens-hardside-olive-tan-817134-5060388017385-67087378415997.jpg?v=1775632306",
+   "link": "https://www.awin1.com/pclick.php?p=42931845251&a=3117788&m=121020",
+   "posted": "2026-11-29T22:55+00:00"
+  },
   {
    "number": 358,
    "id": "awin:42931847041",
@@ -2072,34 +2100,6 @@
    "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/0/7/07622300750350_u1ra_s02.jpg",
    "link": "https://www.awin1.com/pclick.php?p=29509817587&a=3117788&m=736",
    "posted": "2026-11-17T01:54+00:00"
-  },
-  {
-   "number": 208,
-   "id": "awin:46157208044",
-   "title": "Samsung B650F B-Series 3.1ch Soundbar with Subwoofer (2025)",
-   "category": "DIY & Tools",
-   "store": "PRC Direct",
-   "now": 149.0,
-   "was": 189.0,
-   "ref": "RRP",
-   "discount": 21,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=33238",
-   "link": "https://www.awin1.com/pclick.php?p=46157208044&a=3117788&m=3631",
-   "posted": "2026-11-16T22:52+00:00"
-  },
-  {
-   "number": 207,
-   "id": "awin:40846894513",
-   "title": "Avant Skincare Avant Glow Starter Set + \u00a340 Digital Gift Card",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 40.0,
-   "was": 125.0,
-   "ref": "was",
-   "discount": 68,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/SEW_SET_2_1_-min.jpg?v=1749717869",
-   "link": "https://www.awin1.com/pclick.php?p=40846894513&a=3117788&m=19244",
-   "posted": "2026-11-16T22:52+00:00"
   }
  ]
 }
