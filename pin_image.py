@@ -13,22 +13,15 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from video_maker import (DEEP, GOLD, GREEN, INK, LOGO, SOFT, WHITE, font, load_product,
-                         price_tag, rounded, text_w)
+from video_maker import (BRAND, GOLD, INK, LOGO, SOFT, WHITE, background, font, load_product,
+                         price_tag, product_theme, rounded, text_w)
 
 W, H = 1000, 1500
 
 
-def _background():
-    bg = Image.new("RGB", (W, H), GREEN)
-    glow = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(glow).ellipse([-300, -250, W + 300, 1000], fill=95)
-    glow = glow.filter(ImageFilter.GaussianBlur(150))
-    bg = Image.composite(Image.new("RGB", (W, H), (30, 140, 118)), bg, glow)
-    shade = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(shade).rectangle([0, 1050, W, H], fill=150)
-    shade = shade.filter(ImageFilter.GaussianBlur(170))
-    return Image.composite(Image.new("RGB", (W, H), DEEP), bg, shade).convert("RGBA")
+def _background(theme):
+    return background(theme, size=(W, H), glow_box=[-300, -250, W + 300, 1000],
+                      shade_top=1050, blur=(150, 170))
 
 
 def _label(deal, black_friday=False):
@@ -47,14 +40,16 @@ def make_pin_image(deal, out_path, black_friday=False, who=""):
     who: optional 'for him' / 'for her' etc. shown on gift pins."""
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    img = _background()
+    tile = load_product(deal["image"])
+    theme = product_theme(tile)               # background colour taken from the product
+    img = _background(theme)
     d = ImageDraw.Draw(img)
 
     # Header: logo, name, #ad (always visible, as UK ad rules require)
     logo = rounded(Image.open(LOGO).convert("RGBA").resize((76, 76), Image.LANCZOS), 38)
     img.alpha_composite(logo, (60, 52))
     d.text((152, 90), "Daily Finds UK", font=font(40), fill=WHITE, anchor="lm")
-    d.rounded_rectangle([W - 170, 62, W - 60, 118], 28, fill=DEEP + (255,))
+    d.rounded_rectangle([W - 170, 62, W - 60, 118], 28, fill=theme["deep"] + (255,))
     d.text((W - 115, 90), "#ad", font=font(32), fill=WHITE, anchor="mm")
 
     # Hook pill
@@ -70,7 +65,7 @@ def make_pin_image(deal, out_path, black_friday=False, who=""):
                                              fill=(0, 0, 0, 90))
     img.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(24)),
                         (cx - card_size // 2 - 40, top - 40))
-    product = rounded(load_product(deal["image"]).resize((card_size, card_size), Image.LANCZOS), 44)
+    product = rounded(tile.resize((card_size, card_size), Image.LANCZOS), 44)
     img.alpha_composite(product, (cx - card_size // 2, top))
 
     # Discount tag on the card corner (never on full-price gifts)
@@ -109,7 +104,7 @@ def make_pin_image(deal, out_path, black_friday=False, who=""):
     cta = f"Shop at {deal['store']}"
     cw = text_w(d, cta, font(40))
     d.rounded_rectangle([W // 2 - cw // 2 - 46, 1394, W // 2 + cw // 2 + 46, 1470], 40, fill=WHITE)
-    d.text((W // 2, 1432), cta, font=font(40), fill=GREEN, anchor="mm")
+    d.text((W // 2, 1432), cta, font=font(40), fill=theme["deep"], anchor="mm")
 
     img.convert("RGB").save(out_path, quality=92)
     return out_path

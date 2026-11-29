@@ -8,6 +8,8 @@ Layout keeps text inside the "safe zone" so the apps' own buttons don't cover it
 Needs ffmpeg (installed automatically on GitHub Actions by the workflow).
 """
 
+import collections
+import colorsys
 import io
 import math
 import re
@@ -123,16 +125,47 @@ def rounded(im, radius):
     return out
 
 
-def background():
-    bg = Image.new("RGB", (W, H), GREEN)
-    glow = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(glow).ellipse([-300, -200, W + 300, 1300], fill=90)
-    glow = glow.filter(ImageFilter.GaussianBlur(160))
-    bg = Image.composite(Image.new("RGB", (W, H), (30, 140, 118)), bg, glow)
-    shade = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(shade).rectangle([0, 1250, W, H], fill=140)
-    shade = shade.filter(ImageFilter.GaussianBlur(200))
-    return Image.composite(Image.new("RGB", (W, H), DEEP), bg, shade).convert("RGBA")
+BRAND = {"base": GREEN, "glow": (30, 140, 118), "deep": DEEP}
+
+
+def product_theme(product):
+    """Background colours taken from the product itself, so a red candle gets a deep red
+    backdrop and an olive suitcase a dark olive one. Colours are kept dark enough for white
+    text and the gold labels to stay readable. Mostly white/grey/black products (silver
+    watches, white appliances) keep the brand green."""
+    small = product.convert("RGB").resize((80, 80))
+    weights = collections.Counter()
+    for i, (r, g, b) in enumerate(list(small.getdata())):
+        h, s, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+        if s < 0.12 or v < 0.18 or v > 0.985:      # skip white card, greys, near-black
+            continue
+        x, y = i % 80 - 39.5, i // 80 - 39.5
+        centre = max(0.15, 1 - (x * x + y * y) / 1600)   # the product, not the table it's on
+        weights[int(h * 24) % 24] += s * v * centre       # vivid, central pixels count most
+    total = sum(weights.values())
+    if total < 25:                                  # not enough colour to go on
+        return BRAND
+    hue_bin = max(weights, key=weights.get)
+    hue = (hue_bin + 0.5) / 24
+    sat = 0.55
+
+    def rgb(s, v):
+        return tuple(int(c * 255) for c in colorsys.hsv_to_rgb(hue, s, v))
+    return {"base": rgb(sat, 0.40), "glow": rgb(sat * 0.85, 0.56), "deep": rgb(sat, 0.22)}
+
+
+def background(theme=None, size=(W, H), glow_box=None, shade_top=1250, blur=(160, 200)):
+    theme = theme or BRAND
+    w, h = size
+    bg = Image.new("RGB", (w, h), theme["base"])
+    glow = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(glow).ellipse(glow_box or [-300, -200, w + 300, 1300], fill=90)
+    glow = glow.filter(ImageFilter.GaussianBlur(blur[0]))
+    bg = Image.composite(Image.new("RGB", (w, h), theme["glow"]), bg, glow)
+    shade = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(shade).rectangle([0, shade_top, w, h], fill=140)
+    shade = shade.filter(ImageFilter.GaussianBlur(blur[1]))
+    return Image.composite(Image.new("RGB", (w, h), theme["deep"]), bg, shade).convert("RGBA")
 
 
 def text_w(draw, s, f):
@@ -188,7 +221,8 @@ def draw_frame(t, deal, base, product, logo):
     # Header: logo + name, and #ad label
     frame.alpha_composite(logo, (70, 150))
     d.text((170, 198), "Daily Finds UK", font=font(44), fill=WHITE, anchor="lm")
-    d.rounded_rectangle([W - 190, 168, W - 70, 228], 30, fill=DEEP + (255,))
+    theme = deal.get("_theme") or BRAND
+    d.rounded_rectangle([W - 190, 168, W - 70, 228], 30, fill=theme["deep"] + (255,))
     d.text((W - 130, 198), "#ad", font=font(34), fill=WHITE, anchor="mm")
 
     # Hook: big gold "SAVE £40" / "GIFT UNDER £25" pill, with a little bounce
@@ -258,7 +292,7 @@ def draw_frame(t, deal, base, product, logo):
     cta = f"Link in bio  ·  search #{num}" if num else "Link in bio for this deal"
     cw = text_w(d, cta, font(46))
     d.rounded_rectangle([W // 2 - cw // 2 - 44, y - 50, W // 2 + cw // 2 + 44, y + 50], 50, fill=WHITE)
-    d.text((W // 2, y), cta, font=font(46), fill=GREEN, anchor="mm")
+    d.text((W // 2, y), cta, font=font(46), fill=theme["deep"], anchor="mm")
     frame.alpha_composite(ov)
     return frame.convert("RGB")
 
@@ -267,8 +301,10 @@ def make_video(deal, out_path):
     """deal needs: title, now, was, discount, image, store, category{name}; number optional."""
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    base = background()
     product = load_product(deal["image"])
+    theme = product_theme(product)
+    deal = dict(deal, _theme=theme)
+    base = background(theme)
     logo = rounded(Image.open(LOGO).convert("RGBA").resize((84, 84), Image.LANCZOS), 42)
     from music import music_for_video
     track = music_for_video(SECONDS, out_path.with_suffix(".music.wav"), seed=deal.get("number"))
