@@ -193,7 +193,9 @@ categories:
     # Few kids' shops run sales, so full-price items may post as gift ideas (no discount claimed).
     full_price_ok: true
     merchants: [PlayPress, Baker Ross, Bedz4kids, Sleeping Stars, QUICKPLAY, The Entertainer, Kiddies Kingdom, Medela]
-    exclude_words: [replacement, spare, adaptor]
+    # school/craft supplies aren't gifts
+    exclude_words: [replacement, spare, adaptor, "presentation board", "presentation boards", "display board",
+                    "display boards", cardstock, "card stock", "paper pack", "bulk pack", "class pack"]
 
   # ----- Seasonal boards -----
   # These switch on and off by date and post more often while live
@@ -237,6 +239,8 @@ categories:
     # "Santa" also matches brands like Santa Maria Novella, so skip toiletries and perfume.
     exclude_words: [jumper, hamper, chocolate, "gift set", "advent calendar", "santa maria", soap,
                     shampoo, lotion, perfume, parfum, toilette, cologne, cream, candle wax,
+                    "milk tray", "dairy milk", cadbury, celebrations, heroes, roses, "quality street",
+                    toblerone, lindt, ferrero, sweets, fudge, biscuits,
                     # clothes and jewellery belong on the gift boards, not decorations
                     shirt, "t-shirt", tee, hoodie, sweatshirt, socks, brooch, earrings, necklace, pendant, bracelet,
                     filter, cartridge, replacement]

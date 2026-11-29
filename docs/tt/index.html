@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Daily Finds UK</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// Short address for the TikTok bio: marks the visit as coming from TikTok,
+// then opens the normal homepage. Shop clicks are then tagged "site-tiktok" in Awin.
+try { sessionStorage.setItem('dfsrc', 'site-tiktok'); } catch (e) {}
+location.replace('/?utm_source=tiktok' + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/?utm_source=tiktok"></noscript>
+</head><body><p><a href="/?utm_source=tiktok">Daily Finds UK</a></p></body></html>

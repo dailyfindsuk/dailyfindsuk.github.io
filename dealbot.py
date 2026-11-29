@@ -277,6 +277,43 @@ def google_row(r):
     }
 
 
+def clean_brand(brand):
+    """Shops sometimes put a slogan or web handle in the brand field:
+    "Geepas | For you. For life." -> "Geepas", "meaco-uk" -> "Meaco"."""
+    brand = re.split(r"\s*[|:]\s*", brand.strip())[0].strip()
+    if re.fullmatch(r"[a-z0-9]+(?:[-_][a-z0-9]+)*", brand):          # a lowercase handle
+        brand = re.sub(r"[-_](uk|ltd|official|store|shop)$", "", brand)
+        brand = " ".join(w.capitalize() for w in re.split(r"[-_]", brand))
+    return brand
+
+
+def clean_store(store):
+    """'Geepas Partner Program' -> 'Geepas' (shows as 'at Geepas' on pins and videos)."""
+    store = re.sub(r"\s+(partner|affiliate)\s+program(me)?$", "", store.strip(), flags=re.I)
+    return store.strip()
+
+
+_RECENT_TITLES = None
+
+
+def recent_titles(days=14):
+    """Product names already on the website in the last two weeks, so the same item
+    (e.g. a candle listed by two feeds) isn't posted again straight away."""
+    global _RECENT_TITLES
+    if _RECENT_TITLES is None:
+        _RECENT_TITLES = set()
+        try:
+            data = json.loads(site_builder.DEALS_FILE.read_text(encoding="utf-8"))
+            data = data if isinstance(data, list) else data.get("deals", [])
+            cutoff = (datetime.datetime.now(datetime.timezone.utc)
+                      - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M")
+            _RECENT_TITLES = {(d.get("title") or "").strip().lower()
+                              for d in data if (d.get("posted") or "") >= cutoff}
+        except Exception:
+            pass
+    return _RECENT_TITLES
+
+
 def clean_title(title):
     """Tidy shop product names: drop stock codes and barcodes ("- 821971 - 5060388017149")
     and repeated colour parts ("Cervia - Cervia Dark Grey")."""
@@ -335,16 +372,18 @@ def awin_deal(row, rules, posted):
         return None
     # Feeds sometimes contain HTML codes such as "Ralph&#039;s" instead of "Ralph's".
     title = clean_title(html.unescape(html.unescape(row.get("product_name") or "")))
-    brand = html.unescape(row.get("brand_name") or "").strip()
+    brand = clean_brand(html.unescape(row.get("brand_name") or ""))
     if brand and brand.lower() not in title.lower():
         title = f"{brand} {title}"
+    if title.lower() in recent_titles():   # same product name posted in the last 2 weeks
+        return None
     return {
         "id": f"awin:{pid}",
         "title": title,
         "now": now, "was": was, "ref": ref, "discount": round(discount),
         "image": image, "images": images, "link": link,
         "affiliate": "awin1.com" in link or "awin" in link,
-        "store": (row.get("merchant_name") or "the retailer").strip(),
+        "store": clean_store(row.get("merchant_name") or "") or "the retailer",
     }
 
 

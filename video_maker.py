@@ -10,6 +10,7 @@ Needs ffmpeg (installed automatically on GitHub Actions by the workflow).
 
 import io
 import math
+import re
 import subprocess
 import textwrap
 from pathlib import Path
@@ -163,7 +164,13 @@ def hook_text(deal):
         saved = (deal.get("was") or 0) - deal["now"]
         return f"SAVE £{saved:.0f}" if saved >= 5 else f"{int(deal['discount'])}% OFF"
     now = deal["now"]
-    for cap in (10, 15, 20, 25, 30, 40, 50, 60, 75, 100, 150, 200, 300, 500, 1000):
+    appliance = re.search(r"\b(dehumidifier|purifier|heater|fan|blender|kettle|toaster|vacuum|hoover|"
+                          r"air fryer|microwave|mattress|radiator|washing|dryer|iron)\b", deal["title"].lower())
+    if appliance:
+        return "HOME ESSENTIAL"            # appliances aren't gifts
+    if now > 100:
+        return "GIFT IDEA"                 # "under £200" reads oddly for £192
+    for cap in (10, 15, 20, 25, 30, 40, 50, 60, 75, 100):
         if now <= cap:
             return f"GIFT UNDER £{cap}"
     return "GIFT IDEA"
