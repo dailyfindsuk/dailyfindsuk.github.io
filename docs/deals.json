@@ -1,6 +1,34 @@
 {
- "next_number": 367,
+ "next_number": 369,
  "deals": [
+  {
+   "number": 368,
+   "id": "awin:g60548174152064",
+   "title": "Craftiosity Gold and Copper Metal Embossed Wreath Craft Kit",
+   "category": "Christmas Decor",
+   "store": "Craftiosity",
+   "now": 26.95,
+   "was": 26.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/28_facbadb9-b436-4cd0-8a1d-35c46d1a1c61.png?v=1796030816",
+   "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Fgold-and-copper-metal-embossed-wreath-craft-kit%3Fvariant%3D60548174152064",
+   "posted": "2026-11-30T16:47+00:00"
+  },
+  {
+   "number": 367,
+   "id": "awin:g43720083177623",
+   "title": "Lancome Lanc\u00f4me Grands Crus Eau de Parfum 4 Pieces Gift Set",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 92.74,
+   "was": 92.74,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10014286.jpg?v=1709505190",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Flancome-grands-crus-eau-de-parfum-4-pieces-gift-set%3Fvariant%3D43720083177623",
+   "posted": "2026-11-30T16:47+00:00"
+  },
   {
    "number": 366,
    "id": "awin:40224094175",
@@ -2072,34 +2100,6 @@
    "image": "https://prcdirect.co.uk/script/showimage.php?sku=30664",
    "link": "https://www.awin1.com/pclick.php?p=44771347151&a=3117788&m=3631",
    "posted": "2026-11-17T23:40+00:00"
-  },
-  {
-   "number": 218,
-   "id": "awin:40846894520",
-   "title": "Avant Skincare Anti-Ageing Starter Set + \u00a340 Digital Gift Card",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 40.0,
-   "was": 144.0,
-   "ref": "was",
-   "discount": 72,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AVK283-AntiAging-Set-Square-_1-Avant-Skincare-limited_availability.jpg?v=1768496485",
-   "link": "https://www.awin1.com/pclick.php?p=40846894520&a=3117788&m=19244",
-   "posted": "2026-11-17T19:47+00:00"
-  },
-  {
-   "number": 217,
-   "id": "awin:g38031934619803",
-   "title": "Yankee Candle Christmas Eve",
-   "category": "Christmas Gift Ideas",
-   "store": "Candles Direct",
-   "now": 23.99,
-   "was": 23.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Yankee-Candle-Christmas-Eve-Large-Jar-Candle-1.jpg?v=1739443195",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-christmas-eve-large-jar-candle%3Fvariant%3D38031934619803",
-   "posted": "2026-11-17T19:47+00:00"
   }
  ]
 }
