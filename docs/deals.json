@@ -1,6 +1,34 @@
 {
- "next_number": 379,
+ "next_number": 381,
  "deals": [
+  {
+   "number": 380,
+   "id": "awin:29333421397",
+   "title": "Baker Ross Heavy Duty Splash Mats (Pack of 3) Art Supplies, Art Materials 3 bright colours - Red, Green & Blue",
+   "category": "Baby & Kids",
+   "store": "Baker Ross",
+   "now": 11.95,
+   "was": 11.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.bakerross.co.uk/media/catalog/product/h/e/heavy-duty-splash-mats-fe435s-1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=29333421397&a=3117788&m=1902",
+   "posted": "2026-12-01T16:47+00:00"
+  },
+  {
+   "number": 379,
+   "id": "awin:46823318575",
+   "title": "Delsey 55cm Carry On Spinner Suitcase - Belmont Plus - Tangerine",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 77.5,
+   "was": 155.0,
+   "ref": "RRP",
+   "discount": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Delsey_3861803_tangerine_m.jpg?v=1792755139",
+   "link": "https://www.awin1.com/pclick.php?p=46823318575&a=3117788&m=121020",
+   "posted": "2026-12-01T16:47+00:00"
+  },
   {
    "number": 378,
    "id": "awin:44191203495",
@@ -2072,34 +2100,6 @@
    "image": "https://prcdirect.co.uk/script/showimage.php?sku=14654",
    "link": "https://www.awin1.com/pclick.php?p=39112684843&a=3117788&m=3631",
    "posted": "2026-11-18T23:10+00:00"
-  },
-  {
-   "number": 230,
-   "id": "awin:44773191018",
-   "title": "Samsung 5.1.2ch Q-Series Soundbar with Subwoofer - Black",
-   "category": "Garden & Outdoor",
-   "store": "PRC Direct",
-   "now": 399.0,
-   "was": 649.0,
-   "ref": "RRP",
-   "discount": 39,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=45688",
-   "link": "https://www.awin1.com/pclick.php?p=44773191018&a=3117788&m=3631",
-   "posted": "2026-11-18T19:37+00:00"
-  },
-  {
-   "number": 229,
-   "id": "awin:42289317675",
-   "title": "Avant Skincare Pure Emerald | Packaging: Travel Pack - 10ml",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 20.0,
-   "was": 117.0,
-   "ref": "was",
-   "discount": 83,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV-D101-10ml-Pure-Emerald-Green-Dustbag-679523385750-_4.jpg?v=1757926460",
-   "link": "https://www.awin1.com/pclick.php?p=42289317675&a=3117788&m=19244",
-   "posted": "2026-11-18T19:37+00:00"
   }
  ]
 }
