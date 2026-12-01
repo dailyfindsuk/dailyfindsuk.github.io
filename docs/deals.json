@@ -1,6 +1,34 @@
 {
- "next_number": 377,
+ "next_number": 379,
  "deals": [
+  {
+   "number": 378,
+   "id": "awin:44191203495",
+   "title": "KOORUI G2722P",
+   "category": "Gaming",
+   "store": "Stormforce Gaming",
+   "now": 134.99,
+   "was": 219.99,
+   "ref": "RRP",
+   "discount": 39,
+   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/02/3-1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=44191203495&a=3117788&m=24882",
+   "posted": "2026-12-01T11:47+00:00"
+  },
+  {
+   "number": 377,
+   "id": "awin:46205562789",
+   "title": "Bunches Christmas Cake Gift",
+   "category": "Christmas Gift Ideas",
+   "store": "Bunches.co.uk",
+   "now": 29.5,
+   "was": 29.5,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://media.bunches.co.uk/products/xcnd24g-1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=46205562789&a=3117788&m=488",
+   "posted": "2026-12-01T11:47+00:00"
+  },
   {
    "number": 376,
    "id": "awin:g44524572278955",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV-D101-10ml-Pure-Emerald-Green-Dustbag-679523385750-_4.jpg?v=1757926460",
    "link": "https://www.awin1.com/pclick.php?p=42289317675&a=3117788&m=19244",
    "posted": "2026-11-18T19:37+00:00"
-  },
-  {
-   "number": 228,
-   "id": "awin:44644272849",
-   "title": "Geepas | For you. For life. 2-in-1 Hair Dryer & Hair Straightener Travel Gift Set",
-   "category": "Christmas Gift Ideas",
-   "store": "Geepas Partner Program",
-   "now": 29.99,
-   "was": 29.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/s-l1600_28_cbb6822c-96b3-41f0-bacc-258b86098f3c.jpg?v=1700493704",
-   "link": "https://www.awin1.com/pclick.php?p=44644272849&a=3117788&m=46851",
-   "posted": "2026-11-18T16:44+00:00"
-  },
-  {
-   "number": 227,
-   "id": "awin:45884855976",
-   "title": "Mont Blanc Individuelle Femme - 50ml Eau De Toilette Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 19.95,
-   "was": 42.0,
-   "ref": "RRP",
-   "discount": 52,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566242686-13606100.jpg&feedId=53233&k=a07f6ed228e474af7178459baea884401855390a",
-   "link": "https://www.awin1.com/pclick.php?p=45884855976&a=3117788&m=22373",
-   "posted": "2026-11-18T16:44+00:00"
   }
  ]
 }
