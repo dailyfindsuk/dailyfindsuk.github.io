@@ -1,6 +1,34 @@
 {
- "next_number": 375,
+ "next_number": 377,
  "deals": [
+  {
+   "number": 376,
+   "id": "awin:g44524572278955",
+   "title": "Nomination Classic Gold Penguin with Santa Hat Charm",
+   "category": "Christmas Decor",
+   "store": "Mococo Jewellery",
+   "now": 54.0,
+   "was": 54.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/nom-030289_13_01c.jpg?v=1794309518",
+   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fnomination-classic-gold-penguin-with-santa-hat-charm%3Fvariant%3D44524572278955",
+   "posted": "2026-12-01T07:20+00:00"
+  },
+  {
+   "number": 375,
+   "id": "awin:40846894358",
+   "title": "Avant Skincare 3-1 Hyaluron-Filler Collagen Eye Formula | Packaging: Original Pack",
+   "category": "Beauty & Fragrance",
+   "store": "Avant Skincare",
+   "now": 69.0,
+   "was": 99.0,
+   "ref": "was",
+   "discount": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV017-5060762540447-3-1-Hyaluron-Filler-Collagen-Eye-Formula-b41e379e-6e2d-44c0-9214-c6b042bced9d-_1.jpg?v=1757927360",
+   "link": "https://www.awin1.com/pclick.php?p=40846894358&a=3117788&m=19244",
+   "posted": "2026-12-01T07:20+00:00"
+  },
   {
    "number": 374,
    "id": "awin:g55781580079431",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566242686-13606100.jpg&feedId=53233&k=a07f6ed228e474af7178459baea884401855390a",
    "link": "https://www.awin1.com/pclick.php?p=45884855976&a=3117788&m=22373",
    "posted": "2026-11-18T16:44+00:00"
-  },
-  {
-   "number": 226,
-   "id": "awin:44208776944",
-   "title": "Calvin Klein Euphoria For Men - 100ml Eau De Toilette Spray",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 32.5,
-   "was": 78.0,
-   "ref": "RRP",
-   "discount": 58,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1752239450-07610400.jpg&feedId=53233&k=6f9cd0d43b3189d5e67590beb4be60bdf7ffd07e",
-   "link": "https://www.awin1.com/pclick.php?p=44208776944&a=3117788&m=22373",
-   "posted": "2026-11-18T11:47+00:00"
-  },
-  {
-   "number": 225,
-   "id": "awin:44746785851",
-   "title": "Angel Barocco Gold Natural Pearl Bracelet",
-   "category": "Gift Ideas",
-   "store": "Angel Barocco",
-   "now": 156.0,
-   "was": 156.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0659/8642/9155/files/Gold_Natural_Pearl_Bracelet.webp?v=1769818002",
-   "link": "https://www.awin1.com/pclick.php?p=44746785851&a=3117788&m=70252",
-   "posted": "2026-11-18T11:47+00:00"
   }
  ]
 }
