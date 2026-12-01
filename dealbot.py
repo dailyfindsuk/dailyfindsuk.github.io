@@ -38,6 +38,7 @@ import os
 import random
 import re
 import sys
+import unicodedata
 import urllib.parse
 from pathlib import Path
 
@@ -277,6 +278,11 @@ def google_row(r):
     }
 
 
+def _plain(text):
+    """Lowercase without accents, so brand checks ignore é/ô etc."""
+    return "".join(c for c in unicodedata.normalize("NFKD", text.lower()) if not unicodedata.combining(c))
+
+
 def clean_brand(brand):
     """Shops sometimes put a slogan or web handle in the brand field:
     "Geepas | For you. For life." -> "Geepas", "meaco-uk" -> "Meaco"."""
@@ -373,7 +379,7 @@ def awin_deal(row, rules, posted):
     # Feeds sometimes contain HTML codes such as "Ralph&#039;s" instead of "Ralph's".
     title = clean_title(html.unescape(html.unescape(row.get("product_name") or "")))
     brand = clean_brand(html.unescape(row.get("brand_name") or ""))
-    if brand and brand.lower() not in title.lower():
+    if brand and _plain(brand) not in _plain(title):     # "Lancome" matches "Lancôme"
         title = f"{brand} {title}"
     if title.lower() in recent_titles():   # same product name posted in the last 2 weeks
         return None

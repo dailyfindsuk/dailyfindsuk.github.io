@@ -122,6 +122,7 @@ def esc(s):
 def head(title, desc):
     return (f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+            f'<meta name="p:domain_verify" content="18feadf8bea2bc9e5a139455a8d26a53"/>'
             f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">'
             f'<link rel="icon" href="logo.png">{FONTS}<style>{CSS}</style></head><body>'
             f'<header class="top"><div class="wrap">'
