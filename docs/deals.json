@@ -1,6 +1,34 @@
 {
- "next_number": 381,
+ "next_number": 383,
  "deals": [
+  {
+   "number": 382,
+   "id": "awin:g43575064756379",
+   "title": "Yankee Candle Shimmering Christmas Tree",
+   "category": "Christmas Decor",
+   "store": "Candles Direct",
+   "now": 23.99,
+   "was": 23.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Shimmering-Christmas-Tree-Large-Jar-2236258-1.jpg?v=1776767175",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-shimmering-christmas-tree-signature-large-jar-candle-1743380e%3Fvariant%3D43575064756379",
+   "posted": "2026-12-01T19:47+00:00"
+  },
+  {
+   "number": 381,
+   "id": "awin:g55781580800327",
+   "title": "Bad Shirt Club You Should See the Size of My Sack! Funny Christmas Jumper - Forest Green / XL",
+   "category": "Christmas Gift Ideas",
+   "store": "Bad Shirt Club",
+   "now": 29.99,
+   "was": 29.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0900/7084/3719/files/you-should-see-the-size-of-my-sack-funny-christmas-jumper-forest-green.jpg?v=1794506131",
+   "link": "https://www.awin1.com/cread.php?awinmid=66586&awinaffid=3117788&ued=https%3A%2F%2Fbadshirt.club%2Fproducts%2Fyou-should-see-the-size-of-my-sack-funny-christmas-jumper%3Fvariant%3D55781580800327",
+   "posted": "2026-12-01T19:47+00:00"
+  },
   {
    "number": 380,
    "id": "awin:29333421397",
@@ -2072,34 +2100,6 @@
    "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2024/03/Hero-Image-SureFire-Eagle-Claw-Gaming-Mouse-2.webp",
    "link": "https://www.awin1.com/pclick.php?p=44191203394&a=3117788&m=24882",
    "posted": "2026-11-19T02:38+00:00"
-  },
-  {
-   "number": 232,
-   "id": "awin:g43086110326955",
-   "title": "Nomination Rose Gold Red Gift Box Charm",
-   "category": "Christmas Gift Ideas",
-   "store": "Mococo Jewellery",
-   "now": 34.0,
-   "was": 34.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/nom-430202_07_01c.jpg?v=1794309496",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fnomination-rose-gold-composable-classic-red-gift-box-charm%3Fvariant%3D43086110326955",
-   "posted": "2026-11-18T23:10+00:00"
-  },
-  {
-   "number": 231,
-   "id": "awin:39112684843",
-   "title": "Vivanco 3m Optical Digital Cable Golden plated contacts",
-   "category": "DIY & Tools",
-   "store": "PRC Direct",
-   "now": 12.97,
-   "was": 16.99,
-   "ref": "RRP",
-   "discount": 24,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=14654",
-   "link": "https://www.awin1.com/pclick.php?p=39112684843&a=3117788&m=3631",
-   "posted": "2026-11-18T23:10+00:00"
   }
  ]
 }
