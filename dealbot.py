@@ -646,9 +646,12 @@ def mix_shops(deals, per_shop=5):
     for d in deals:
         by_shop[d["store"]].append(d)
     recent = recent_shop_counts()
+    just_posted = recent_shop_counts(last=6)            # roughly the last day and a half
     shops = list(by_shop)
     random.shuffle(shops)
-    shops.sort(key=lambda s: recent[s.lower()])        # least-posted shops first
+    # Shops posted in the last ~6 deals wait their turn (e.g. no Bunches flowers two runs
+    # in a row); otherwise the least-posted shops go first.
+    shops.sort(key=lambda s: (just_posted[s.lower()] > 0, recent[s.lower()]))
     picks = []
     for s in shops:
         items = sorted(by_shop[s], key=lambda d: d["discount"], reverse=True)[:per_shop * 3]
@@ -1131,7 +1134,7 @@ def youtube_text(deal):
         price = f"£{deal['now']:.2f} at {deal['store']}."
     title = head[:88].rstrip(" ,.-") + " #Shorts"
     desc = (f"#ad Deal{num}: {deal['title']}\n{price}\n\n"
-            f"Shop it here: {deal['link']}\n\n"
+            f"Shop it here: {with_clickref(deal['link'], 'youtube')}\n\n"
             "All our deals: https://dailyfindsuk.github.io\n"
             "Prices can change at any time, so check before you buy. "
             "We may earn a commission if you buy through the link, at no extra cost to you.\n\n"

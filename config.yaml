@@ -86,6 +86,7 @@ categories:
     exclude_words: [women, womens, "women's", ladies, femme, sample, vial, tester, refill, replacement]
 
   - name: Gifts for Her
+    weight: 3   # TikTok audience is mostly women 18-34
     source: awin
     board_id: "1113515145309165103"
     hashtags: "#giftsforher #giftideas #ukdeals"
@@ -99,6 +100,7 @@ categories:
     exclude_words: [men, mens, "men's", homme, "pour homme", "for him", sample, vial, tester, refill, replacement]
 
   - name: Beauty & Fragrance
+    weight: 3   # TikTok audience is mostly women 18-34
     source: awin
     board_id: "1113515145309063337"
     hashtags: "#perfume #beautydeals #fragrance"
@@ -166,6 +168,7 @@ categories:
       Rarewaves: [ps5, ps4, playstation, xbox, nintendo, switch, game, games, gaming, controller, headset, console]
 
   - name: Camping & Travel
+    weight: 2   # TikTok audience is mostly women 18-34
     source: awin
     board_id: "1113515145309063329"
     hashtags: "#camping #travelessentials #ukdeals"
@@ -231,7 +234,7 @@ categories:
     hashtags: "#christmasdecor #christmastree #christmas2026"
     active_from: "10-15"
     active_until: "12-20"
-    weight: 2
+    weight: 1
     giftable: false
     min_discount_percent: 20
     full_price_ok: true      # decorations rarely go on sale before December
@@ -242,7 +245,7 @@ categories:
                     "milk tray", "dairy milk", cadbury, celebrations, heroes, roses, "quality street",
                     toblerone, lindt, ferrero, sweets, fudge, biscuits,
                     # clothes and jewellery belong on the gift boards, not decorations
-                    shirt, "t-shirt", tee, hoodie, sweatshirt, socks, brooch, earrings, necklace, pendant, bracelet,
+                    shirt, "t-shirt", tee, hoodie, sweatshirt, socks, brooch, earrings, necklace, pendant, bracelet, charm, charms,
                     filter, cartridge, replacement]
     # fresh-flower wreaths and bouquets aren't decorations people keep
     exclude_merchants: [Flowers & Plants, Bunches]
