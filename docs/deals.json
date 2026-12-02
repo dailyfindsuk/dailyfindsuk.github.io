@@ -1,6 +1,34 @@
 {
- "next_number": 385,
+ "next_number": 387,
  "deals": [
+  {
+   "number": 386,
+   "id": "awin:46345997769",
+   "title": "Armaf Club De Nuit Iconic 105ml EDP-S",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 39.95,
+   "was": 110.0,
+   "ref": "RRP",
+   "discount": 64,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1791549465-24737700.png&feedId=53233&k=01254b6c223dcae3ee8f0d7b41ab797ce870e860",
+   "link": "https://www.awin1.com/pclick.php?p=46345997769&a=3117788&m=22373",
+   "posted": "2026-12-02T07:47+00:00"
+  },
+  {
+   "number": 385,
+   "id": "awin:44926197805",
+   "title": "Gisada Donna for Women 50ml Eau De Toilette Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 49.95,
+   "was": 70.0,
+   "ref": "RRP",
+   "discount": 29,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1755175700-92382300.png&feedId=53233&k=80ba5740c32a02ed4a54391d397b9f8fa69bc3a5",
+   "link": "https://www.awin1.com/pclick.php?p=44926197805&a=3117788&m=22373",
+   "posted": "2026-12-02T07:47+00:00"
+  },
   {
    "number": 384,
    "id": "awin:44191203416",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/1011/7126/files/WPN000121-2.jpg?v=1719585578",
    "link": "https://www.awin1.com/cread.php?awinmid=128663&awinaffid=3117788&ued=https%3A%2F%2Fsusancaplan.co.uk%2Fproducts%2F1960s-vintage-monet-starburst-brooch%3Fvariant%3D46710988675",
    "posted": "2026-11-19T11:47+00:00"
-  },
-  {
-   "number": 236,
-   "id": "awin:43308851085",
-   "title": "Flowers & Plants Co Christmas Cracker",
-   "category": "Christmas Gift Ideas",
-   "store": "Flowers & Plants Co.",
-   "now": 54.99,
-   "was": 54.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/files/christmas-cracker-1752930.jpg?v=1775817013",
-   "link": "https://www.awin1.com/pclick.php?p=43308851085&a=3117788&m=20856",
-   "posted": "2026-11-19T07:47+00:00"
-  },
-  {
-   "number": 235,
-   "id": "awin:41161889640",
-   "title": "Baker Ross Acrylic Paints Bumper Pack 150ml (Pack of 12) Art Supplies, Art Materials 12 colours - Red, Yellow, Royal Blue, Green, White, Black, Orange, Purple, Lemon, Pink, Light Blue & Brown",
-   "category": "Baby & Kids",
-   "store": "Baker Ross",
-   "now": 14.95,
-   "was": 14.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.bakerross.co.uk/media/catalog/product/f/e/fe9554-a_2.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=41161889640&a=3117788&m=1902",
-   "posted": "2026-11-19T07:47+00:00"
   }
  ]
 }
