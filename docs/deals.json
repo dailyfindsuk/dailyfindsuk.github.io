@@ -1,6 +1,34 @@
 {
- "next_number": 395,
+ "next_number": 397,
  "deals": [
+  {
+   "number": 396,
+   "id": "awin:44191203410",
+   "title": "Razer Ornata V3 X Gaming Keyboard",
+   "category": "Gaming",
+   "store": "Stormforce Gaming",
+   "now": 33.99,
+   "was": 43.99,
+   "ref": "RRP",
+   "discount": 23,
+   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2024/05/Hero-Image-Razer-Ornata-V3-X-Gaming-Keyboard.webp",
+   "link": "https://www.awin1.com/pclick.php?p=44191203410&a=3117788&m=24882",
+   "posted": "2026-12-03T11:32+00:00"
+  },
+  {
+   "number": 395,
+   "id": "awin:46205562782",
+   "title": "Bunches Christmas Cheer Grande",
+   "category": "Christmas Gift Ideas",
+   "store": "Bunches.co.uk",
+   "now": 38.5,
+   "was": 38.5,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://media.bunches.co.uk/products/xcnd24x-1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=46205562782&a=3117788&m=488",
+   "posted": "2026-12-03T11:32+00:00"
+  },
   {
    "number": 394,
    "id": "awin:39112684043",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/products/black_paper_white_craft_paper.jpg?v=1588263698",
    "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2F100-sheets-of-premium-card-black-kraft-and-pearl%3Fvariant%3D33559966548027",
    "posted": "2026-11-20T07:47+00:00"
-  },
-  {
-   "number": 246,
-   "id": "awin:35502592934",
-   "title": "Bunches Happy Birthday Azalea Gift",
-   "category": "Christmas Gift Ideas",
-   "store": "Bunches.co.uk",
-   "now": 34.5,
-   "was": 34.5,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://media.bunches.co.uk/products/pazhbg-1.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=35502592934&a=3117788&m=488",
-   "posted": "2026-11-20T02:23+00:00"
-  },
-  {
-   "number": 245,
-   "id": "awin:40224094151",
-   "title": "Playpress The Gruffalo Playset",
-   "category": "Baby & Kids",
-   "store": "PlayPress Toys UK",
-   "now": 18.0,
-   "was": 18.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/products/PlayPress-The-Gruffalo-Pop-out-Playset.jpg?v=1625757990",
-   "link": "https://www.awin1.com/pclick.php?p=40224094151&a=3117788&m=101445",
-   "posted": "2026-11-20T02:23+00:00"
   }
  ]
 }
