@@ -1,6 +1,34 @@
 {
- "next_number": 409,
+ "next_number": 411,
  "deals": [
+  {
+   "number": 410,
+   "id": "awin:42931846857",
+   "title": "Sara Miller Medium Trolley Spinner Suitcase - Black Bamboo",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 89.5,
+   "was": 179.0,
+   "ref": "RRP",
+   "discount": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/sara-miller-london-medium-trolley-spinner-suitcase-black-bamboo-black-bamboo-795142-5060388015565-67085857751421.jpg?v=1775634124",
+   "link": "https://www.awin1.com/pclick.php?p=42931846857&a=3117788&m=121020",
+   "posted": "2026-12-04T23:34+00:00"
+  },
+  {
+   "number": 409,
+   "id": "awin:g43720082194583",
+   "title": "Narciso Rodriguez All of Me Gift Set EDP 50ml + B/Lotion 50ml + S/Gel 50ml",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 49.6,
+   "was": 49.6,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10046200.jpg?v=1709505102",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fnarciso-rodriguez-all-of-me-gift-set-eau-de-parfum-50ml-body-lotion-5%3Fvariant%3D43720082194583",
+   "posted": "2026-12-04T23:34+00:00"
+  },
   {
    "number": 408,
    "id": "awin:46329701767",
@@ -2072,34 +2100,6 @@
    "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/m/i/minegb-cadbury_mini_eggs_gift_box_v3.jpg",
    "link": "https://www.awin1.com/pclick.php?p=43638845165&a=3117788&m=736",
    "posted": "2026-11-21T11:47+00:00"
-  },
-  {
-   "number": 260,
-   "id": "awin:42931845248",
-   "title": "Joules Large Trolley Spinner Suitcase - Womens Hardside - Tile Diamond",
-   "category": "Gifts for Her",
-   "store": "Case Luggage",
-   "now": 79.6,
-   "was": 199.0,
-   "ref": "RRP",
-   "discount": 60,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-large-trolley-spinner-suitcase-womens-hardside-tile-diamond-817189-5060388017392-67087374483837.jpg?v=1775633276",
-   "link": "https://www.awin1.com/pclick.php?p=42931845248&a=3117788&m=121020",
-   "posted": "2026-11-21T07:47+00:00"
-  },
-  {
-   "number": 259,
-   "id": "awin:42931846906",
-   "title": "Ettinger Magic Card Wallet - Sterling - Red",
-   "category": "Gifts for Him",
-   "store": "Case Luggage",
-   "now": 94.0,
-   "was": 150.0,
-   "ref": "RRP",
-   "discount": 37,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/ettinger-magic-card-wallet-sterling-red-767101-5060487174132-67084776276349.jpg?v=1775635477",
-   "link": "https://www.awin1.com/pclick.php?p=42931846906&a=3117788&m=121020",
-   "posted": "2026-11-21T07:47+00:00"
   }
  ]
 }
