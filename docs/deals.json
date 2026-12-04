@@ -1,6 +1,34 @@
 {
- "next_number": 403,
+ "next_number": 405,
  "deals": [
+  {
+   "number": 404,
+   "id": "awin:45212390834",
+   "title": "KOORUI HKC CG345U",
+   "category": "Tech & Gadgets",
+   "store": "Stormforce Gaming",
+   "now": 179.99,
+   "was": 229.99,
+   "ref": "RRP",
+   "discount": 22,
+   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/06/cg345u.png",
+   "link": "https://www.awin1.com/pclick.php?p=45212390834&a=3117788&m=24882",
+   "posted": "2026-12-04T10:42+00:00"
+  },
+  {
+   "number": 403,
+   "id": "awin:46388074694",
+   "title": "MeacoFan 1056 Air Circulator Remote Control",
+   "category": "Home & Kitchen",
+   "store": "Meaco UK",
+   "now": 19.99,
+   "was": 19.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/d01dcf01-ca2d-42ce-b9e0-d3e164272e63.jpg?v=1791536350",
+   "link": "https://www.awin1.com/pclick.php?p=46388074694&a=3117788&m=31711",
+   "posted": "2026-12-04T10:42+00:00"
+  },
   {
    "number": 402,
    "id": "awin:42096544693",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/sara-miller-london-large-tote-bag-leopard-midnight-leopard-798310-5060388016111-67086117241213.jpg?v=1775637695",
    "link": "https://www.awin1.com/pclick.php?p=42931845938&a=3117788&m=121020",
    "posted": "2026-11-20T22:50+00:00"
-  },
-  {
-   "number": 254,
-   "id": "awin:44191203473",
-   "title": "Razer Kraken Kitty V2 Gaming Headset",
-   "category": "Gaming",
-   "store": "Stormforce Gaming",
-   "now": 129.99,
-   "was": 199.99,
-   "ref": "RRP",
-   "discount": 35,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/02/Hero-Image-Razer-Kraken-Kitty-V2-Gaming-Headset.webp",
-   "link": "https://www.awin1.com/pclick.php?p=44191203473&a=3117788&m=24882",
-   "posted": "2026-11-20T19:16+00:00"
-  },
-  {
-   "number": 253,
-   "id": "awin:g55954401689982",
-   "title": "Craft Buddy Christmas Candles 3D Scene Crystal Art Kit",
-   "category": "Christmas Gift Ideas",
-   "store": "Craft Buddy Shop",
-   "now": 19.99,
-   "was": 19.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/files/Christmas-Candles-3D-Scene-Crystal-Art-Kit-7.png?v=1753407270",
-   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fchristmas-candles-3d-scene-crystal-art-kit%3Fvariant%3D55954401689982",
-   "posted": "2026-11-20T19:16+00:00"
   }
  ]
 }
