@@ -1,6 +1,34 @@
 {
- "next_number": 417,
+ "next_number": 419,
  "deals": [
+  {
+   "number": 418,
+   "id": "awin:44466866140",
+   "title": "Sara Miller Small Trolley Spinner Suitcase - Pink Heron",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 79.5,
+   "was": 159.0,
+   "ref": "RRP",
+   "discount": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/sara-miller-london-small-trolley-spinner-suitcase-pink-heron-pink-heron-795180-5060388015602-67085857161597.jpg?v=1775635837",
+   "link": "https://www.awin1.com/pclick.php?p=44466866140&a=3117788&m=121020",
+   "posted": "2026-12-05T16:37+00:00"
+  },
+  {
+   "number": 417,
+   "id": "awin:40224094154",
+   "title": "Playpress Savannah Animals Playset",
+   "category": "Baby & Kids",
+   "store": "PlayPress Toys UK",
+   "now": 10.0,
+   "was": 10.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/58_Savannah_Animals_Playset_All_No_Scene.jpg?v=1756409844",
+   "link": "https://www.awin1.com/pclick.php?p=40224094154&a=3117788&m=101445",
+   "posted": "2026-12-05T16:37+00:00"
+  },
   {
    "number": 416,
    "id": "awin:42826099249",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/15_f603a13b-3aa0-4588-aba2-aa7e10f7de5a.png?v=1793207323",
    "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Ffestive-felting-christmas-tree-decorations-craft-kit%3Fvariant%3D60242582831488",
    "posted": "2026-11-22T07:47+00:00"
-  },
-  {
-   "number": 268,
-   "id": "awin:44777982179",
-   "title": "Cadbury Merry Christmas Chocolate Gift Box",
-   "category": "Christmas Gift Ideas",
-   "store": "Cadbury Gifts Direct",
-   "now": 12.0,
-   "was": 12.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/a/cadbury_christmas_chocolate_gift_26_v1_1.webp",
-   "link": "https://www.awin1.com/pclick.php?p=44777982179&a=3117788&m=736",
-   "posted": "2026-11-21T23:26+00:00"
-  },
-  {
-   "number": 267,
-   "id": "awin:45565422746",
-   "title": "Baker Ross A3 Zip Bags (Pack of 25) Transparent PVC, 5 Assorted Strip Colours, Heavy Duty, Craft Storage",
-   "category": "Baby & Kids",
-   "store": "Baker Ross",
-   "now": 19.95,
-   "was": 19.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.bakerross.co.uk/media/catalog/product/f/e/fe589-a_3.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=45565422746&a=3117788&m=1902",
-   "posted": "2026-11-21T23:26+00:00"
   }
  ]
 }
