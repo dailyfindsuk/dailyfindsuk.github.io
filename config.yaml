@@ -49,8 +49,8 @@ categories:
     gift_for: "for the home"
     min_discount_percent: 20
     full_price_ok: true      # most home shops rarely discount; full price posts as a gift idea
-    merchants: [Candles Direct, Flowers & Plants, Geepas, Joybuy, Buy Me Once, William Morris, La Redoute, Lights4fun, Starlight Beds, simbasleep, Panda London, Cult Furniture, Meaco, Ebac, BISSELL, DeubaXXL, Living and Home, The Sleep People]
-    exclude_words: [replacement, spare, adaptor, refill, filter, filters, cartridge, cartridges, "spare part", "spare parts", "replacement part", "accessory pack"]
+    merchants: [Candles Direct, Flowers & Plants, Geepas, Joybuy, Buy Me Once, William Morris, La Redoute, Lights4fun, Starlight Beds, simbasleep, Panda London, Cult Furniture, Meaco, Ebac, BISSELL, DeubaXXL, Living and Home, The Sleep People, PRC Direct]
+    exclude_words: [replacement, spare, adaptor, refill, filter, filters, cartridge, cartridges, "spare part", "spare parts", "replacement part", "accessory pack", "remote control", "replacement remote"]
 
   - name: Tech & Gadgets
     source: awin
@@ -71,7 +71,7 @@ categories:
     # Gift shops often have no sale on. Gift boards may post a full-price gift,
     # worded as "🎁 Gift idea under £35: ..." with no discount claimed.
     full_price_ok: true
-    exclude_words: [sample, vial, tester, refill, replacement, spare, filter, filters, cartridge, cartridges, "spare part", "spare parts", "replacement part", "accessory pack"]
+    exclude_words: [sample, vial, tester, refill, replacement, spare, filter, filters, cartridge, cartridges, "spare part", "spare parts", "replacement part", "accessory pack", "remote control", "replacement remote"]
 
   - name: Gifts for Him
     source: awin
@@ -83,7 +83,7 @@ categories:
     max_price: 800   # lets good men's watches through
     # Any joined shop, but only products clearly for men.
     include_words: [men, mens, "men's", homme, "pour homme", aftershave, beard, shaving, cologne, "for him", wallet, cufflinks]
-    exclude_words: [women, womens, "women's", ladies, femme, sample, vial, tester, refill, replacement]
+    exclude_words: [women, womens, "women's", ladies, femme, sample, vial, tester, refill, replacement, "remote control", "replacement remote"]
 
   - name: Gifts for Her
     weight: 3   # TikTok audience is mostly women 18-34
@@ -97,7 +97,7 @@ categories:
     # Any joined shop, but only products clearly for women. Pinterest's audience is
     # mostly women, and "gifts for her" is one of its biggest searches in Nov-Dec.
     include_words: [women, womens, "women's", ladies, femme, "pour femme", "for her", handbag, purse, jewellery, necklace, bracelet, earrings, "vanity case", "make up", makeup, pendant, brooch, bangle, "ladies watch", "womens watch", "women's watch", bouquet, flowers]
-    exclude_words: [men, mens, "men's", homme, "pour homme", "for him", sample, vial, tester, refill, replacement]
+    exclude_words: [men, mens, "men's", homme, "pour homme", "for him", sample, vial, tester, refill, replacement, "remote control", "replacement remote"]
 
   - name: Beauty & Fragrance
     weight: 3   # TikTok audience is mostly women 18-34
@@ -146,6 +146,7 @@ categories:
     hashtags: "#gardenideas #outdoorliving #ukdeals"
     giftable: false
     merchants: [PRC Direct, Bents, Christies Direct, Selections, QUICKPLAY, RattanTree, DeubaXXL, Living and Home]
+    exclude_words: ["washing machine", "washer dryer", "tumble dryer", dishwasher, fridge, freezer, oven, cooker, hob, microwave, vacuum, "carpet cleaner", "spot wash", spotwash, kettle, toaster, "air fryer", dehumidifier, "air purifier"]
 
   - name: DIY & Tools
     source: awin
@@ -154,7 +155,7 @@ categories:
     gift_for: "for him"
     min_discount_percent: 20
     merchants: [PRC Direct]
-    exclude_words: [replacement, spare, blade only]
+    exclude_words: [replacement, spare, blade only, "washing machine", "washer dryer", "tumble dryer", dishwasher, fridge, freezer, oven, cooker, hob, microwave, vacuum, "carpet cleaner", "spot wash", spotwash, kettle, toaster, "air fryer", dehumidifier, "air purifier"]
 
   - name: Gaming
     source: awin
@@ -198,7 +199,7 @@ categories:
     merchants: [PlayPress, Baker Ross, Bedz4kids, Sleeping Stars, QUICKPLAY, The Entertainer, Kiddies Kingdom, Medela]
     # school/craft supplies aren't gifts
     exclude_words: [replacement, spare, adaptor, "presentation board", "presentation boards", "display board",
-                    "display boards", cardstock, "card stock", "paper pack", "bulk pack", "class pack"]
+                    "display boards", cardstock, "card stock", "paper pack", "bulk pack", "class pack", newsprint, "paper roll", "paper rolls", "sugar paper", "kraft paper", "splash mat", "splash mats", "pack of 50", "pack of 100", "box of 4"]
 
   # ----- Seasonal boards -----
   # These switch on and off by date and post more often while live
@@ -226,7 +227,7 @@ categories:
     full_price_ok: true
     min_discount_percent: 20
     include_words: [gift, "gift set", giftset, hamper, "advent calendar", stocking, "selection box", personalised, christmas]
-    exclude_words: [tree, wreath, bauble, "gift card", "gift wrap", sample, vial, tester, refill, replacement, "santa maria"]
+    exclude_words: [tree, wreath, bauble, "gift card", "gift wrap", sample, vial, tester, refill, replacement, "santa maria", "remote control", "replacement remote"]
 
   - name: Christmas Decor
     source: awin

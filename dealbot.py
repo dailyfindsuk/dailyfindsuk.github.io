@@ -279,8 +279,25 @@ def google_row(r):
 
 
 def _plain(text):
-    """Lowercase without accents, so brand checks ignore é/ô etc."""
-    return "".join(c for c in unicodedata.normalize("NFKD", text.lower()) if not unicodedata.combining(c))
+    """Lowercase, no accents or punctuation, so "Lancôme" matches "Lancome" and
+    "S.T Dupont" matches "S T Dupont"."""
+    t = "".join(c for c in unicodedata.normalize("NFKD", text.lower()) if not unicodedata.combining(c))
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", t).split())
+
+
+_VARIANT_WORDS = (r"black|white|grey|gray|navy|blue|red|pink|green|olive|yellow|orange|purple|"
+                  r"gold|silver|rose gold|brown|tan|cream|beige|teal|small|medium|large|cabin|"
+                  r"extra large|xl|s|m|l")
+
+
+def product_key(title):
+    """Same product in a different letter/colour/size counts as one product:
+    "Initials - B" / "Initials - E", "Suitcase - Navy" / "Suitcase - Olive"."""
+    t = _plain(title)
+    t = re.sub(r"\b(%s)\b" % _VARIANT_WORDS, " ", t)
+    t = re.sub(r"\b[a-z]\b", " ", t)               # single letters (initials)
+    t = re.sub(r"\b\d+(cm|ml|g|kg|l)\b", " ", t)    # sizes
+    return " ".join(t.split())
 
 
 def clean_brand(brand):
@@ -313,7 +330,7 @@ def recent_titles(days=14):
             data = data if isinstance(data, list) else data.get("deals", [])
             cutoff = (datetime.datetime.now(datetime.timezone.utc)
                       - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M")
-            _RECENT_TITLES = {(d.get("title") or "").strip().lower()
+            _RECENT_TITLES = {product_key(d.get("title") or "")
                               for d in data if (d.get("posted") or "") >= cutoff}
         except Exception:
             pass
@@ -381,7 +398,7 @@ def awin_deal(row, rules, posted):
     brand = clean_brand(html.unescape(row.get("brand_name") or ""))
     if brand and _plain(brand) not in _plain(title):     # "Lancome" matches "Lancôme"
         title = f"{brand} {title}"
-    if title.lower() in recent_titles():   # same product name posted in the last 2 weeks
+    if product_key(title) in recent_titles():   # same product (any letter/colour/size) in the last 2 weeks
         return None
     return {
         "id": f"awin:{pid}",
