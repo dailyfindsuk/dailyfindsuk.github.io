@@ -43,6 +43,7 @@ categories:
   # ----- Year-round boards -----
 
   - name: Home & Kitchen
+    weight: 2   # YouTube viewers click home appliances most (washing machine, VAX)
     source: awin
     board_id: "1113515145309063297"
     hashtags: "#homedeals #kitchen #ukdeals"
@@ -53,6 +54,7 @@ categories:
     exclude_words: [replacement, spare, adaptor, refill, filter, filters, cartridge, cartridges, "spare part", "spare parts", "replacement part", "accessory pack", "remote control", "replacement remote"]
 
   - name: Tech & Gadgets
+    weight: 2   # YouTube's top videos are tech (soundbars)
     source: awin
     board_id: "1113515145309063302"
     hashtags: "#techdeals #gadgets #ukdeals"
@@ -86,7 +88,7 @@ categories:
     exclude_words: [women, womens, "women's", ladies, femme, sample, vial, tester, refill, replacement, "remote control", "replacement remote"]
 
   - name: Gifts for Her
-    weight: 3   # TikTok audience is mostly women 18-34
+    weight: 2   # TikTok audience is mostly women 18-34 (was 3; too many perfumes in a row)
     source: awin
     board_id: "1113515145309165103"
     hashtags: "#giftsforher #giftideas #ukdeals"
@@ -100,7 +102,7 @@ categories:
     exclude_words: [men, mens, "men's", homme, "pour homme", "for him", sample, vial, tester, refill, replacement, "remote control", "replacement remote"]
 
   - name: Beauty & Fragrance
-    weight: 3   # TikTok audience is mostly women 18-34
+    weight: 1   # was 3: perfume/skincare videos started getting fewer views back to back
     source: awin
     board_id: "1113515145309063337"
     hashtags: "#perfume #beautydeals #fragrance"
@@ -189,6 +191,7 @@ categories:
     exclude_words: [bootleg, replica, unofficial]
 
   - name: Baby & Kids
+    weight: 2   # toys do well on TikTok and YouTube (Playpress, mystery box)
     source: awin
     board_id: "1113515145309063340"
     hashtags: "#babyessentials #kidsdeals #parenting"

@@ -13,6 +13,8 @@ Commands:
   python dealbot.py --list-boards   show your Pinterest boards and their IDs
   python dealbot.py --create-boards find/create a board per category, save IDs
                                     (add --only "Name" to do just one)
+  python dealbot.py --top5          make and post the weekly Top 5 now (add --dry-run
+                                    to only make the slides and video)
   python dealbot.py --demo          post one pin to Pinterest's sandbox (for the
                                     Standard-access video)
 
@@ -407,6 +409,7 @@ def awin_deal(row, rules, posted):
         "image": image, "images": images, "link": link,
         "affiliate": "awin1.com" in link or "awin" in link,
         "store": clean_store(row.get("merchant_name") or "") or "the retailer",
+        "brand": brand,
     }
 
 
@@ -741,15 +744,89 @@ def rotation(cfg, today=None):
     return [c for _, _, c in entries]
 
 
+BEAUTY_RE = re.compile(
+    r"\b(perfume|parfum|eau de|edp|edt|toilette|cologne|fragrance|aftershave|body mist|"
+    r"skincare|skin care|serum|moisturi[sz]er|cream|cleanser|exfoliat\w*|lotion|face mask|"
+    r"balm|nail polish|lipstick|mascara|make ?up|foundation)\b", re.I)
+BRAND_GAP_DAYS = 3          # same brand at most once every 3 days (pins and website)
+VIDEO_BRAND_GAP_DAYS = 7    # same brand at most once a week in videos
+BEAUTY_VIDEO_GAP_HOURS = 20 # at most one perfume/skincare video a day
+
+
+def is_beauty(deal):
+    cat = deal["category"]["name"] if isinstance(deal.get("category"), dict) else deal.get("category", "")
+    return cat == "Beauty & Fragrance" or bool(BEAUTY_RE.search(deal.get("title") or ""))
+
+
+def site_deals(days):
+    """Website deals posted in the last N days (newest first)."""
+    try:
+        data = json.loads(site_builder.DEALS_FILE.read_text(encoding="utf-8"))
+        data = data if isinstance(data, list) else data.get("deals", [])
+    except Exception:
+        return []
+    cutoff = (datetime.datetime.now(datetime.timezone.utc)
+              - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M")
+    return [d for d in data if (d.get("posted") or "") >= cutoff]
+
+
+def brand_used(deal, titles):
+    """True if the deal's brand (e.g. "Avant Skincare", "Joules") is in any of these titles."""
+    b = _plain(deal.get("brand") or "")
+    if len(b) < 3:
+        return False
+    return any(re.search(r"\b%s\b" % re.escape(b), _plain(t)) for t in titles)
+
+
+def video_history(state):
+    """Recent videos [{t, title, beauty}]. The first time, worked out from the website:
+    each run's video was its lowest-numbered deal."""
+    if "videos" not in state:
+        runs = {}
+        for d in site_deals(8):
+            if d.get("posted") not in runs or d["number"] < runs[d["posted"]]["number"]:
+                runs[d["posted"]] = d
+        state["videos"] = [{"t": d["posted"], "title": d["title"], "beauty": is_beauty(d)}
+                           for d in sorted(runs.values(), key=lambda d: d["posted"])]
+    return state["videos"]
+
+
+def video_ok(deal, state):
+    """Would this deal make a good video now? Not the same brand as a video this week,
+    and not a second perfume/skincare video within a day (TikTok stops showing
+    look-alike bottle videos)."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    week = (now - datetime.timedelta(days=VIDEO_BRAND_GAP_DAYS)).strftime("%Y-%m-%dT%H:%M")
+    day = (now - datetime.timedelta(hours=BEAUTY_VIDEO_GAP_HOURS)).strftime("%Y-%m-%dT%H:%M")
+    hist = video_history(state)
+    if brand_used(deal, [v["title"] for v in hist if v["t"] >= week]):
+        return False
+    if is_beauty(deal) and any(v["beauty"] and v["t"] >= day for v in hist):
+        return False
+    return True
+
+
+def log_video(state, deal):
+    hist = video_history(state)
+    hist.append({"t": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
+                 "title": deal["title"], "beauty": is_beauty(deal)})
+    state["videos"] = hist[-40:]
+
+
 def find_deals(cfg, state, wanted):
     posted = set(state["posted"])
     cats = rotation(cfg)
     deals = []
     start = state.get("next_category", 0)
-    # Walk the categories in rotation so boards get posts evenly.
+    recent_titles_3d = [d["title"] for d in site_deals(BRAND_GAP_DAYS)]
+    # Walk the categories in rotation so boards get posts evenly. If none of the deals
+    # found would make a good video (e.g. two perfumes when a perfume video already went
+    # out today), keep looking for one more deal that would.
     for step in range(len(cats) * 2):
-        if len(deals) >= wanted:
+        have_video = any(video_ok(d, state) for d in deals)
+        if len(deals) >= wanted and (have_video or len(deals) > wanted):
             break
+        need_video = len(deals) >= wanted
         cat = cats[(start + step) % len(cats)]
         rules = {**cfg, **cat}  # category settings override the defaults
         try:
@@ -761,6 +838,12 @@ def find_deals(cfg, state, wanted):
         except requests.RequestException as e:
             print(f"[{cat['name']}] search failed: {e}")
             continue
+        taken = recent_titles_3d + [d["title"] for d in deals]
+        candidates = [c for c in candidates if not brand_used(c, taken)]
+        for c in candidates:
+            c["category"] = cat
+        if need_video:
+            candidates = [c for c in candidates if video_ok(c, state)]
         deal = None
         for c in candidates[:8]:   # skip deals whose only photo is a small, blurry one
             url, px = best_image(c)
@@ -770,7 +853,6 @@ def find_deals(cfg, state, wanted):
                 break
             print(f"[{cat['name']}] skipped (photo only {px}px): {c['title'][:50]}")
         if deal:
-            deal["category"] = cat
             deals.append(deal)
             posted.add(deal["id"])
             state["next_category"] = (start + step + 1) % len(cats)
@@ -1137,7 +1219,10 @@ def cmd_run(cfg, dry_run, count=None):
         site_builder.add_deals(done)   # gives each deal its #number for videos
         site_builder.build_site()
         print(f"Website updated with {len(done)} new deal(s).")
-        post_videos(done[0])
+        video = next((d for d in done if video_ok(d, state)), done[0])
+        post_videos(video)
+        log_video(state, video)
+        save_state(state)
 
 
 def youtube_text(deal):
@@ -1323,6 +1408,7 @@ def main():
     p.add_argument("--create-boards", action="store_true")
     p.add_argument("--only", help="with --create-boards: just this category")
     p.add_argument("--demo", action="store_true", help="post one pin to Pinterest's sandbox")
+    p.add_argument("--top5", action="store_true", help="make (and post) the weekly Top 5 now")
     a = p.parse_args()
     cfg = load_config()
     if a.auth:
@@ -1333,8 +1419,19 @@ def main():
         cmd_demo(cfg)
     elif a.create_boards:
         cmd_create_boards(cfg, a.only)
+    elif a.top5 or os.environ.get("BOT_TOP5", "").lower() == "true":
+        import top5
+        top5.run(cfg, load_state(), dry_run=a.dry_run)
     else:
         cmd_run(cfg, a.dry_run, a.count if a.dry_run else None)
+        # Sundays from 11am: the first run also makes and posts the weekly Top 5.
+        try:
+            import top5
+            state = load_state()
+            if not a.dry_run and top5.due(state):
+                top5.run(cfg, state)
+        except Exception as e:
+            print(f"Top 5 skipped: {e}")
 
 
 if __name__ == "__main__":

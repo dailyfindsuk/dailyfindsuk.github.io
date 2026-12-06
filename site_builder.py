@@ -101,6 +101,18 @@ nav.links a.amz:hover{background:#ffad33;color:#111}
 .meta{font-size:13px;color:var(--muted)}
 .btn{display:block;text-align:center;background:var(--brand);color:var(--brand-ink);text-decoration:none;
   font-weight:700;padding:10px;border-radius:10px;margin-top:6px}
+.top5{display:grid;gap:6px;padding-block:14px 6px}
+.top5 h2{font:800 22px var(--display);margin:0}
+.t5row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(160px,1fr);gap:12px;overflow-x:auto;
+  padding-bottom:6px;scroll-snap-type:x mandatory}
+.t5{position:relative;display:grid;gap:4px;align-content:start;background:var(--surface);border:1px solid var(--line);
+  border-radius:14px;padding:10px;color:inherit;text-decoration:none;scroll-snap-align:start}
+.t5 img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:10px}
+.t5r{position:absolute;top:6px;left:6px;background:var(--brand);color:var(--brand-ink);font-weight:800;
+  border-radius:8px;padding:2px 8px}
+.t5t{font-size:14px;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.t5p{font-weight:800}.t5p s{color:var(--was);font-weight:400;font-size:13px}
+.t5s{font-size:12px;color:var(--muted)}
 .empty{padding:40px 0;color:var(--muted);text-align:center}
 .page{max-width:720px;padding-block:28px 56px;display:grid;gap:22px}
 .page h1{font:800 clamp(28px,5vw,40px)/1.1 var(--display);margin:0}
@@ -248,7 +260,7 @@ SCRIPT = """
     else if(/google|bing/.test(s)) src='site-search';
     if(src!=='site') sessionStorage.setItem('dfsrc',src); else src=sessionStorage.getItem('dfsrc')||'site';
   }catch(e){}
-  [].slice.call(document.querySelectorAll('a.btn')).forEach(function(a){
+  [].slice.call(document.querySelectorAll('a.btn,a.t5')).forEach(function(a){
     if(a.href.indexOf('awin1.com')<0) return;
     try{var x=new URL(a.href); x.searchParams.set('clickref',src); a.href=x.toString();}catch(e){}
   });
@@ -270,6 +282,31 @@ def hidden_numbers():
             if t.strip("#").isdigit() for t in [t.strip("#")]}
 
 
+TOP5_FILE = DOCS / "top5.json"
+
+
+def top5_strip():
+    """'Top 5 this week' row above the deals, for 8 days after the Sunday it's made."""
+    try:
+        t = json.loads(TOP5_FILE.read_text(encoding="utf-8"))
+        made = datetime.datetime.fromisoformat(t["made"])
+    except Exception:
+        return ""
+    if datetime.datetime.now(datetime.timezone.utc) - made > datetime.timedelta(days=8):
+        return ""
+    items = "".join(
+        f'<a class="t5" href="{esc(x["link"])}" rel="sponsored nofollow noopener" target="_blank">'
+        f'<span class="t5r">#{i}</span><img src="{esc(x["image"])}" alt="{esc(x["title"])}" loading="lazy">'
+        f'<span class="t5t">{esc(x["title"])}</span>'
+        f'<span class="t5p">£{x["now"]:.2f}'
+        + (f' <s>£{x["was"]:.2f}</s>' if x.get("discount") else "")
+        + f'</span><span class="t5s">{esc(x["store"])} · deal {x["number"]}</span></a>'
+        for i, x in enumerate(t["items"], 1))
+    return (f'<section class="top5" id="top5"><h2>🏆 {esc(t["title"][:1].upper() + t["title"][1:])}</h2>'
+            f'<p class="disclose">Prices checked {made:%d %b} and can change.</p>'
+            f'<div class="t5row">{items}</div></section>')
+
+
 def index_page(data):
     hide = hidden_numbers()
     deals = [x for x in data["deals"] if x.get("number") not in hide]
@@ -287,6 +324,7 @@ def index_page(data):
             f'Saw a deal in a video? Type its number in the search box.</p>'
             f'<p class="disclose">Prices were correct when posted and can change. '
             f'Links are affiliate links (#ad). Updated {updated}.</p></div>'
+            + top5_strip() +
             f'<div class="tools"><input class="search" id="q" type="search" '
             f'placeholder="Search, or type a deal number" aria-label="Search deals">'
             f'{"".join(chips)}</div>'
