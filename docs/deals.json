@@ -1,6 +1,34 @@
 {
- "next_number": 425,
+ "next_number": 427,
  "deals": [
+  {
+   "number": 426,
+   "id": "awin:g43720076558487",
+   "title": "Police Potion Power 2 Piece Gift Set: Eau de Parfum 30ml - Shower Gel 100ml",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 10.9,
+   "was": 10.9,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10042034.jpg?v=1709504601",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fpolice-potion-power-2-piece-gift-set-eau-de-parfum-30ml-shower-gel-100ml%3Fvariant%3D43720076558487",
+   "posted": "2026-12-06T07:47+00:00"
+  },
+  {
+   "number": 425,
+   "id": "awin:47022983483",
+   "title": "Carolina Herrera CH Men Pasion 100ml EDP-S",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 48.95,
+   "was": 88.0,
+   "ref": "RRP",
+   "discount": 44,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796229836-24560000.png&feedId=53233&k=fdcdf5a822862fcf63bc16b45277cc543e137567",
+   "link": "https://www.awin1.com/pclick.php?p=47022983483&a=3117788&m=22373",
+   "posted": "2026-12-06T07:47+00:00"
+  },
   {
    "number": 424,
    "id": "awin:g53632537002311",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/files/purple-and-white-wreath-5788027.jpg?v=1775817071",
    "link": "https://www.awin1.com/pclick.php?p=37706420642&a=3117788&m=20856",
    "posted": "2026-11-22T22:09+00:00"
-  },
-  {
-   "number": 276,
-   "id": "awin:43750594533",
-   "title": "Avant Skincare Hydra-Bright Collagen Eye Restoring Pads | Packaging: Essential Pack",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 34.0,
-   "was": 59.0,
-   "ref": "was",
-   "discount": 42,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV075-5060762540645-Essential-Pack-3-Hydra-Bright-Collagen-Eye-Restoring-Pads-_3.jpg?v=1757926667",
-   "link": "https://www.awin1.com/pclick.php?p=43750594533&a=3117788&m=19244",
-   "posted": "2026-11-22T18:39+00:00"
-  },
-  {
-   "number": 275,
-   "id": "awin:g43085493338283",
-   "title": "Nomination Gold Classic Red Gift Box Present Charm",
-   "category": "Christmas Gift Ideas",
-   "store": "Mococo Jewellery",
-   "now": 42.0,
-   "was": 42.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/nom-030272_70_01c.jpg?v=1794309495",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fnomination-gold-composable-classic-red-gift-box-present-charm%3Fvariant%3D43085493338283",
-   "posted": "2026-11-22T18:39+00:00"
   }
  ]
 }
