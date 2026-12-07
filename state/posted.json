@@ -346,16 +346,13 @@
   "awin:g58034635309438",
   "awin:g42452719730903",
   "awin:45567511750",
-  "awin:27900252661"
+  "awin:27900252661",
+  "awin:42931846956",
+  "awin:g46082375352471"
  ],
- "next_category": 19,
- "last_post": "2026-12-07T16:47:57+00:00",
+ "next_category": 24,
+ "last_post": "2026-12-07T19:48:16+00:00",
  "videos": [
-  {
-   "t": "2026-11-30T07:47+00:00",
-   "title": "Mococo Personalised Gold Initials - B",
-   "beauty": false
-  },
   {
    "t": "2026-11-30T11:47+00:00",
    "title": "Bric's 55cm Expandable Cabin Spinner Suitcase - Nausicaa - Black",
@@ -550,6 +547,11 @@
    "t": "2026-12-07T16:49+00:00",
    "title": "Afnan 9AM Pour Femme 100ml Eau de Parfum Spray",
    "beauty": true
+  },
+  {
+   "t": "2026-12-07T19:49+00:00",
+   "title": "Bric's 82cm Spinner Suitcase - Amalfi - Black",
+   "beauty": false
   }
  ]
 }
