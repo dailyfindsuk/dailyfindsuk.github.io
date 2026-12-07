@@ -1,6 +1,34 @@
 {
- "next_number": 435,
+ "next_number": 437,
  "deals": [
+  {
+   "number": 436,
+   "id": "awin:42912835647",
+   "title": "Secret Santa Christmas Double Deck Selection Box",
+   "category": "Christmas Decor",
+   "store": "Cadbury Gifts Direct",
+   "now": 16.0,
+   "was": 16.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/h/christmas_double_deck_1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=42912835647&a=3117788&m=736",
+   "posted": "2026-12-07T02:38+00:00"
+  },
+  {
+   "number": 435,
+   "id": "awin:40267777655",
+   "title": "Cadbury Christmas Super Fun Chocolate Pack",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 10.0,
+   "was": 10.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/h/christmas_super_fun_pack_25_v2.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=40267777655&a=3117788&m=736",
+   "posted": "2026-12-07T02:38+00:00"
+  },
   {
    "number": 434,
    "id": "awin:38600408012",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1773304811-74041800.jpg&feedId=53233&k=563b94285b7ec18ba4770c59d16629320452728e",
    "link": "https://www.awin1.com/pclick.php?p=46345997762&a=3117788&m=22373",
    "posted": "2026-11-23T22:55+00:00"
-  },
-  {
-   "number": 286,
-   "id": "awin:g47934222369087",
-   "title": "Burberry BU9038 The City Engraved Checked Gold Unisex Watch",
-   "category": "Gift Ideas",
-   "store": "WATCH & WATCH",
-   "now": 149.0,
-   "was": 149.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/burberry-bu9038-the-city-engraved-checked-gold-unisex-watch-141193.jpg?v=1711821547",
-   "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fburberry-bu9038-the-city-engraved-checked-gold-unisex-watch%3Fvariant%3D47934222369087",
-   "posted": "2026-11-23T16:47+00:00"
-  },
-  {
-   "number": 285,
-   "id": "awin:44191203419",
-   "title": "Cooler Master GA2701S",
-   "category": "Tech & Gadgets",
-   "store": "Stormforce Gaming",
-   "now": 99.99,
-   "was": 129.99,
-   "ref": "RRP",
-   "discount": 23,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2024/06/Cooler-Master-GA2701S.webp",
-   "link": "https://www.awin1.com/pclick.php?p=44191203419&a=3117788&m=24882",
-   "posted": "2026-11-23T16:47+00:00"
   }
  ]
 }
