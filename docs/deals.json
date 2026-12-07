@@ -1,6 +1,48 @@
 {
- "next_number": 440,
+ "next_number": 443,
  "deals": [
+  {
+   "number": 442,
+   "id": "awin:g42452719730903",
+   "title": "Starlight Beds\u00e2\u201e\u00a2 Dual-Sided Open Coil Spring Mattress \u2013 7-inch Deep - 2ft6 by 5ft9 Shorty Mattress (75cm by 175cm)",
+   "category": "Home & Kitchen",
+   "store": "Starlight Beds",
+   "now": 47.59,
+   "was": 47.59,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/products/corner_04bb3a1c-df1a-4fff-9df4-b27f17f9f50e.jpg?v=1738686117",
+   "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fcomet-flat-top-dual-sided-daisy-sprung-mattress%3Fvariant%3D42452719730903",
+   "posted": "2026-12-07T11:47+00:00"
+  },
+  {
+   "number": 441,
+   "id": "awin:g58034635309438",
+   "title": "Craft Buddy Christmas Village Crystal Art 3D Buildable Scene Kit",
+   "category": "Christmas Gift Ideas",
+   "store": "Craft Buddy Shop",
+   "now": 24.99,
+   "was": 24.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/files/Christmas-Village-Crystal-Art-3D-Buildable-Scene-Kit-1.jpg?v=1789636030",
+   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fchristmas-village-crystal-art-3d-buildable-scene-kit%3Fvariant%3D58034635309438",
+   "posted": "2026-12-07T11:47+00:00"
+  },
+  {
+   "number": 440,
+   "id": "awin:44534362695",
+   "title": "Calvin Klein Eternity For Men - 30ml Eau De Toilette Spray",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 15.0,
+   "was": 42.0,
+   "ref": "RRP",
+   "discount": 64,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1768294114-09732000.jpg&feedId=53233&k=b74315c9d4eb7aef5d811300a28ec37f01041775",
+   "link": "https://www.awin1.com/pclick.php?p=44534362695&a=3117788&m=22373",
+   "posted": "2026-12-07T11:47+00:00"
+  },
   {
    "number": 439,
    "id": "awin:g47944629616959",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037708.jpg?v=1709504830",
    "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fnuxe-bio-organic-2-piece-gift-set-antioxidant-serum-30ml-micellar-cleansing-water-200ml%3Fvariant%3D43720079147159",
    "posted": "2026-11-24T11:47+00:00"
-  },
-  {
-   "number": 292,
-   "id": "awin:39158417728",
-   "title": "Joseph Joseph Eclipse 3-Tier Clothes Airer With Screen, Ecru",
-   "category": "DIY & Tools",
-   "store": "PRC Direct",
-   "now": 83.95,
-   "was": 104.95,
-   "ref": "RRP",
-   "discount": 20,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=29068",
-   "link": "https://www.awin1.com/pclick.php?p=39158417728&a=3117788&m=3631",
-   "posted": "2026-11-24T07:47+00:00"
-  },
-  {
-   "number": 291,
-   "id": "awin:45721524709",
-   "title": "Angel Barocco White Flower and Pearl Wreath Brooch",
-   "category": "Christmas Decor",
-   "store": "Angel Barocco",
-   "now": 56.0,
-   "was": 56.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0659/8642/9155/files/LJIvhpvMPYUEDnmC.webp?v=1787353991",
-   "link": "https://www.awin1.com/pclick.php?p=45721524709&a=3117788&m=70252",
-   "posted": "2026-11-24T07:47+00:00"
-  },
-  {
-   "number": 290,
-   "id": "awin:40846894433",
-   "title": "Avant Skincare Pink Orchid Subtle Restoring Overnight Serum | Packaging: Original Pack",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 62.0,
-   "was": 89.0,
-   "ref": "was",
-   "discount": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV0885060762541352PinkOrchidSubtleRestoringOvernightSerum-_1.jpg?v=1757926571",
-   "link": "https://www.awin1.com/pclick.php?p=40846894433&a=3117788&m=19244",
-   "posted": "2026-11-24T03:04+00:00"
   }
  ]
 }
