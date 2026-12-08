@@ -1,6 +1,34 @@
 {
- "next_number": 459,
+ "next_number": 461,
  "deals": [
+  {
+   "number": 460,
+   "id": "awin:42717348185",
+   "title": "Louis Cardin Emeralad Exclusif For Women 100ml EDP Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 25.95,
+   "was": 36.0,
+   "ref": "RRP",
+   "discount": 28,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1759762848-99195200.png&feedId=53233&k=4fc53d47f49cb42ac3267d99cdb90afdbc198d57",
+   "link": "https://www.awin1.com/pclick.php?p=42717348185&a=3117788&m=22373",
+   "posted": "2026-12-08T22:38+00:00"
+  },
+  {
+   "number": 459,
+   "id": "awin:38878027971",
+   "title": "Meaco Arete 20/25L & ABC Dehumidifier Castors",
+   "category": "Home & Kitchen",
+   "store": "Meaco UK",
+   "now": 19.99,
+   "was": 19.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/UK_castors_700x700-4.jpg?v=1794579069",
+   "link": "https://www.awin1.com/pclick.php?p=38878027971&a=3117788&m=31711",
+   "posted": "2026-12-08T22:38+00:00"
+  },
   {
    "number": 458,
    "id": "awin:g43398874333335",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/047DinoDigPlaysetAll.jpg?v=1730065319",
    "link": "https://www.awin1.com/pclick.php?p=40224094178&a=3117788&m=101445",
    "posted": "2026-11-26T00:42+00:00"
-  },
-  {
-   "number": 310,
-   "id": "awin:41880875524",
-   "title": "Cadbury Stocking Chocolate Selection Boxes 174g (Box of 10)",
-   "category": "Christmas Gift Ideas",
-   "store": "Cadbury Gifts Direct",
-   "now": 42.6,
-   "was": 42.6,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/0/7/07622202255502_u1ra_s02.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=41880875524&a=3117788&m=736",
-   "posted": "2026-11-25T20:19+00:00"
-  },
-  {
-   "number": 309,
-   "id": "awin:41400418480",
-   "title": "Playpress Garden Insects Playset",
-   "category": "Baby & Kids",
-   "store": "PlayPress Toys UK",
-   "now": 10.0,
-   "was": 10.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/52GardenInsectsPlaysetAllNoScene.jpg?v=1748028368",
-   "link": "https://www.awin1.com/pclick.php?p=41400418480&a=3117788&m=101445",
-   "posted": "2026-11-25T20:19+00:00"
   }
  ]
 }
