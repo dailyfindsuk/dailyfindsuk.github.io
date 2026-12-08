@@ -356,16 +356,13 @@
   "awin:45865083788",
   "awin:g44160203554987",
   "awin:46181807821",
-  "awin:g37994561274011"
+  "awin:g37994561274011",
+  "awin:44466866186",
+  "awin:34992637395"
  ],
- "next_category": 13,
- "last_post": "2026-12-08T11:47:43+00:00",
+ "next_category": 19,
+ "last_post": "2026-12-08T16:47:47+00:00",
  "videos": [
-  {
-   "t": "2026-12-01T03:49+00:00",
-   "title": "Rasasi Hawas Women Eclat 100ml EDP",
-   "beauty": true
-  },
   {
    "t": "2026-12-01T07:20+00:00",
    "title": "Avant Skincare 3-1 Hyaluron-Filler Collagen Eye Formula | Packaging: Original Pack",
@@ -559,6 +556,11 @@
   {
    "t": "2026-12-08T11:49+00:00",
    "title": "P.F. Candle Co. Teakwood And Tobacco",
+   "beauty": false
+  },
+  {
+   "t": "2026-12-08T16:49+00:00",
+   "title": "Yvonne Ellen Round Coin Purse - Lilac Ciao",
    "beauty": false
   }
  ]
