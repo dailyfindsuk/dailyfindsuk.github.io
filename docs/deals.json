@@ -1,6 +1,34 @@
 {
- "next_number": 453,
+ "next_number": 455,
  "deals": [
+  {
+   "number": 454,
+   "id": "awin:g37994561274011",
+   "title": "P.F. Candle Co. Teakwood And Tobacco",
+   "category": "Home & Kitchen",
+   "store": "Candles Direct",
+   "now": 24.0,
+   "was": 24.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/P.F.-Candle-Co.-Teakwood-And-Tobacco-Large-Room-And-Linen-Spray-1.jpg?v=1613685439",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fp-f-candle-co-teakwood-and-tobacco-large-room-and-linen-spray%3Fvariant%3D37994561274011",
+   "posted": "2026-12-08T11:47+00:00"
+  },
+  {
+   "number": 453,
+   "id": "awin:46181807821",
+   "title": "Paloma Picasso - 100ml Eau De Toilette Spray",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 23.0,
+   "was": 75.0,
+   "ref": "RRP",
+   "discount": 69,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1789041617-78826800.png&feedId=53233&k=4c03b4272d7686966d7b47c6a8fce8a22f00d8bd",
+   "link": "https://www.awin1.com/pclick.php?p=46181807821&a=3117788&m=22373",
+   "posted": "2026-12-08T11:47+00:00"
+  },
   {
    "number": 452,
    "id": "awin:g44160203554987",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Yankee-Candle-Christmas-Cookie-Large-Jar-Candle-1.jpg?v=1739443187",
    "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-christmas-cookie-large-jar-candle%3Fvariant%3D38031934423195",
    "posted": "2026-11-25T11:47+00:00"
-  },
-  {
-   "number": 304,
-   "id": "awin:46935178122",
-   "title": "Avant Skincare 5-Step Rejuvenating Ritual",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 25.0,
-   "was": 59.0,
-   "ref": "was",
-   "discount": 58,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/120326-Avant-AVK304-Lifestyle-2-35071-Edit-3-Square_3_de50352a-b984-4459-be19-1cd621dd3ff1.jpg?v=1780302088",
-   "link": "https://www.awin1.com/pclick.php?p=46935178122&a=3117788&m=19244",
-   "posted": "2026-11-25T07:47+00:00"
-  },
-  {
-   "number": 303,
-   "id": "awin:44536294965",
-   "title": "Simply Bunches Monthly Flower Gift",
-   "category": "Christmas Gift Ideas",
-   "store": "Bunches.co.uk",
-   "now": 25.0,
-   "was": 25.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Amedia.bunches.co.uk%2Fproducts%2F570x570%2Frnval-1.jpg&feedId=488&k=353f1b141228a65e76970762cd758ae4395ea587",
-   "link": "https://www.awin1.com/pclick.php?p=44536294965&a=3117788&m=488",
-   "posted": "2026-11-25T07:47+00:00"
   }
  ]
 }
