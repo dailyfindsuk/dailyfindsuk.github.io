@@ -1,6 +1,48 @@
 {
- "next_number": 474,
+ "next_number": 477,
  "deals": [
+  {
+   "number": 476,
+   "id": "awin:g38031932784795",
+   "title": "Yankee Candle Black Cherry",
+   "category": "Home & Kitchen",
+   "store": "Candles Direct",
+   "now": 23.99,
+   "was": 23.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Yankee-Candle-Black-Cherry-Large-Jar-Candle-1.jpg?v=1739443138",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-black-cherry-large-jar-candle%3Fvariant%3D38031932784795",
+   "posted": "2026-12-10T01:46+00:00"
+  },
+  {
+   "number": 475,
+   "id": "awin:46234142610",
+   "title": "Avant Skincare Radiance Ritual Gift Set + Signature Bag",
+   "category": "Christmas Gift Ideas",
+   "store": "Avant Skincare",
+   "now": 179.0,
+   "was": 235.0,
+   "ref": "was",
+   "discount": 24,
+   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AVK344_Avant_-_Radiance_Ritual_679523393625_-_2_1.jpg?v=1796385179",
+   "link": "https://www.awin1.com/pclick.php?p=46234142610&a=3117788&m=19244",
+   "posted": "2026-12-10T01:46+00:00"
+  },
+  {
+   "number": 474,
+   "id": "awin:47050791557",
+   "title": "Rasasi Hawas Men 100ml EDP",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 24.0,
+   "was": 45.0,
+   "ref": "RRP",
+   "discount": 47,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1768814663-92677000.png&feedId=53233&k=dfe3887637702463943bacad8f1a4b774e4d0e30",
+   "link": "https://www.awin1.com/pclick.php?p=47050791557&a=3117788&m=22373",
+   "posted": "2026-12-10T01:46+00:00"
+  },
   {
    "number": 473,
    "id": "awin:g55718463635832",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/058f4430-8375-4929-b74f-2c84a7ee4217.jpg?v=1759151446",
    "link": "https://www.awin1.com/pclick.php?p=37453199446&a=3117788&m=46851",
    "posted": "2026-11-27T07:47+00:00"
-  },
-  {
-   "number": 326,
-   "id": "awin:g43139021668523",
-   "title": "Pandora Silver Sparkling Christmas Tree Charm",
-   "category": "Christmas Decor",
-   "store": "Mococo Jewellery",
-   "now": 45.0,
-   "was": 45.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/792983C01_RGB.jpg?v=1731076834",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fpandora-silver-sparkling-christmas-tree-charm%3Fvariant%3D43139021668523",
-   "posted": "2026-11-27T03:40+00:00"
-  },
-  {
-   "number": 325,
-   "id": "awin:g43317277982871",
-   "title": "Sarah Jessica Parker SJP Lovely Gift Set EDP Spray 100ml, Body Lotion 200ml & Rollerball 10ml",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 18.25,
-   "was": 18.25,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/SJP_Lovely_Gift_Set_EDP_Spray_100ml_Body_Lotion_200ml_Rollerball_10ml.png?v=1788789251",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fsjp-lovely-gift-set-edp-spray-100ml-body-lotion-200ml-and-rollerball-10ml%3Fvariant%3D43317277982871",
-   "posted": "2026-11-27T03:40+00:00"
-  },
-  {
-   "number": 324,
-   "id": "awin:41400418481",
-   "title": "Playpress Legends Castle",
-   "category": "Baby & Kids",
-   "store": "PlayPress Toys UK",
-   "now": 10.0,
-   "was": 10.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/54LegendsCastlePlaysetSetBuiltFront.jpg?v=1748028868",
-   "link": "https://www.awin1.com/pclick.php?p=41400418481&a=3117788&m=101445",
-   "posted": "2026-11-27T00:50+00:00"
   }
  ]
 }

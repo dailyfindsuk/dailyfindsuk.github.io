@@ -375,16 +375,14 @@
   "awin:46205562780",
   "awin:g41950164418741",
   "awin:45643176017",
-  "awin:g55718463635832"
+  "awin:g55718463635832",
+  "awin:47050791557",
+  "awin:46234142610",
+  "awin:g38031932784795"
  ],
- "next_category": 4,
- "last_post": "2026-12-09T22:46:43+00:00",
+ "next_category": 13,
+ "last_post": "2026-12-10T01:46:12+00:00",
  "videos": [
-  {
-   "t": "2026-12-02T19:47+00:00",
-   "title": "Louis Cardin Pink Cloud For Women - 100ml Eau De Parfum Spray",
-   "beauty": true
-  },
   {
    "t": "2026-12-03T07:47+00:00",
    "title": "VAX Spot Wash Carpet Cleaner",
@@ -578,6 +576,11 @@
   {
    "t": "2026-12-09T22:48+00:00",
    "title": "The Vault Pokemon TCG: 30th Celebration Elite Trainer Box",
+   "beauty": false
+  },
+  {
+   "t": "2026-12-10T01:47+00:00",
+   "title": "Yankee Candle Black Cherry",
    "beauty": false
   }
  ]
