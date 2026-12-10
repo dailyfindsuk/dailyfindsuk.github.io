@@ -1,6 +1,48 @@
 {
- "next_number": 477,
+ "next_number": 480,
  "deals": [
+  {
+   "number": 479,
+   "id": "awin:g55733722546555",
+   "title": "Nomination Rose Gold Merry Christmas With Star Charm",
+   "category": "Christmas Gift Ideas",
+   "store": "Mococo Jewellery",
+   "now": 36.0,
+   "was": 36.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/nom-430111_14_01c.jpg?v=1794309498",
+   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fcomposable-classic-plates-ic-steel-and-9k-rose-gold-merry-christmas-italics%3Fvariant%3D55733722546555",
+   "posted": "2026-12-10T06:28+00:00"
+  },
+  {
+   "number": 478,
+   "id": "awin:g43720078229655",
+   "title": "Izod 3 Piece Gift Set: Eau de Toilette 100ml - Eau de Toilette 15ml - Body Spray",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 10.23,
+   "was": 10.23,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037007.jpg?v=1709504754",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fizod-3-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-15ml-body-spray-200ml%3Fvariant%3D43720078229655",
+   "posted": "2026-12-10T06:28+00:00"
+  },
+  {
+   "number": 477,
+   "id": "awin:41886277844",
+   "title": "Abercrombie & Fitch Abercombie & Fitch First Instinct Pour Femme - 50ml Eau De Parfum Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 38.5,
+   "was": 50.0,
+   "ref": "RRP",
+   "discount": 23,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566238651-83522000.jpg&feedId=53233&k=cb28893f333b8d688cf706d024047ca8f49868e4",
+   "link": "https://www.awin1.com/pclick.php?p=41886277844&a=3117788&m=22373",
+   "posted": "2026-12-10T06:28+00:00"
+  },
   {
    "number": 476,
    "id": "awin:g38031932784795",
@@ -2058,48 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566242475-36741400.jpg&feedId=53233&k=5e687cc34427ab8aeb2f9c1bbf2a9077377cfc36",
    "link": "https://www.awin1.com/pclick.php?p=45865083787&a=3117788&m=22373",
    "posted": "2026-11-27T11:47+00:00"
-  },
-  {
-   "number": 329,
-   "id": "awin:37706420532",
-   "title": "Flowers & Plants Co Calathea 'Freddie'",
-   "category": "Gift Ideas",
-   "store": "Flowers & Plants Co.",
-   "now": 16.99,
-   "was": 16.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/products/calathea-freddie-2822679.jpg?v=1775817249",
-   "link": "https://www.awin1.com/pclick.php?p=37706420532&a=3117788&m=20856",
-   "posted": "2026-11-27T11:47+00:00"
-  },
-  {
-   "number": 328,
-   "id": "awin:46850850980",
-   "title": "MSI MAG 27CQ6F",
-   "category": "Tech & Gadgets",
-   "store": "Stormforce Gaming",
-   "now": 129.99,
-   "was": 169.99,
-   "ref": "RRP",
-   "discount": 24,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2024/10/MSI-MAG-27CQ6F-1.webp",
-   "link": "https://www.awin1.com/pclick.php?p=46850850980&a=3117788&m=24882",
-   "posted": "2026-11-27T07:47+00:00"
-  },
-  {
-   "number": 327,
-   "id": "awin:37453199446",
-   "title": "Geepas | For you. For life. 400ml Turbo Slim Blender & Smoothie Maker With Drinking Bottle",
-   "category": "Home & Kitchen",
-   "store": "Geepas Partner Program",
-   "now": 21.24,
-   "was": 21.24,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/058f4430-8375-4929-b74f-2c84a7ee4217.jpg?v=1759151446",
-   "link": "https://www.awin1.com/pclick.php?p=37453199446&a=3117788&m=46851",
-   "posted": "2026-11-27T07:47+00:00"
   }
  ]
 }
