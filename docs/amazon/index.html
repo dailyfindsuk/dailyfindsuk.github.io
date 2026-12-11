@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Amazon deals · Daily Finds UK</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0f5b4c;color:#fff;
+  min-height:100vh;display:grid;place-items:center;text-align:center}
+.box{max-width:340px;padding:28px}
+h1{font-size:22px;margin:0 0 8px}
+p{opacity:.9;line-height:1.45;margin:8px 0}
+a.btn{display:block;margin:18px 0 10px;padding:14px 18px;border-radius:12px;background:#f5b041;color:#3a2600;
+  font-weight:800;text-decoration:none;font-size:17px}
+.hint{display:none;background:rgba(255,255,255,.12);border-radius:12px;padding:12px;font-size:14px}
+small{opacity:.7}
+</style>
+<script>
+// Jump page for the Instagram / TikTok bio. Their in-app browsers keep people
+// signed out of Amazon, so we try to open the Amazon app (or the phone's own
+// browser) instead. The Associates tag stays on the link.
+var WEB = 'https://www.amazon.co.uk/deals?tag=dailyfind039f-21';
+var ua = navigator.userAgent || '';
+var inApp = /Instagram|FBAN|FBAV|TikTok|musical_ly|Bytedance|Snapchat/i.test(ua);
+var android = /Android/i.test(ua);
+var ios = /iPhone|iPad|iPod/i.test(ua);
+
+function go() {
+  if (android) {
+    // Opens the Amazon Shopping app; falls back to the website if it isn't installed.
+    location.href = 'intent://www.amazon.co.uk/deals?tag=dailyfind039f-21#Intent;scheme=https;' +
+      'package=com.amazon.mShop.android.shopping;S.browser_fallback_url=' + encodeURIComponent(WEB) + ';end';
+  } else if (ios && inApp) {
+    // Jumps out to Safari (iOS 17+); Amazon then offers to open its app.
+    location.href = 'x-safari-' + WEB;
+    setTimeout(function () { document.getElementById('hint').style.display = 'block'; }, 1500);
+  } else {
+    location.replace(WEB);
+  }
+}
+document.addEventListener('DOMContentLoaded', function () {
+  document.getElementById('open').href = WEB;
+  document.getElementById('open').addEventListener('click', function (e) {
+    if (android || (ios && inApp)) { e.preventDefault(); go(); }
+  });
+  go();
+});
+</script>
+</head><body><div class="box">
+<h1>Opening Amazon deals…</h1>
+<p>Taking you to today's deals on Amazon.co.uk.</p>
+<a class="btn" id="open" href="https://www.amazon.co.uk/deals?tag=dailyfind039f-21" rel="sponsored noopener">Open Amazon 🛒</a>
+<div class="hint" id="hint">Still in Instagram? Tap <b>⋯</b> at the top, then <b>Open in external browser</b>.</div>
+<p><small>As an Amazon Associate, Daily Finds UK earns from qualifying purchases.</small></p>
+</div></body></html>

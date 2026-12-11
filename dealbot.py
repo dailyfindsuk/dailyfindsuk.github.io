@@ -342,11 +342,14 @@ def recent_titles(days=14):
 def clean_title(title):
     """Tidy shop product names: drop stock codes and barcodes ("- 821971 - 5060388017149")
     and repeated colour parts ("Cervia - Cervia Dark Grey")."""
-    if re.search("[\u00c2\u00c3\u00e2][\u0080-\u00bf\u20ac\u201a-\u2122]", title):
-        try:  # repair text that was double-encoded by the shop ("Bedsâ„¢" -> "Beds™")
-            title = title.encode("cp1252").decode("utf-8")
+    def fix(m):   # repair text that was double-encoded by the shop ("Bedsâ„¢" -> "Beds™")
+        try:
+            return m.group(0).encode("cp1252").decode("utf-8")
         except (UnicodeEncodeError, UnicodeDecodeError):
-            pass
+            return m.group(0)
+    # Each broken piece is repaired on its own, so a normal "–" elsewhere in the
+    # name doesn't stop the fix (that's what left "Bedsâ„¢" on deal #442).
+    title = re.sub("[\u00c2-\u00f4][\u0080-\u00bf\u0152-\u2122]{1,3}", fix, title)
     title = title.replace("™", "").replace("®", "")
     parts = [p.strip() for p in re.split(r"\s+-\s+", title.strip()) if p.strip()]
     keep = []
