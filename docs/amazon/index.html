@@ -30,17 +30,17 @@ function go() {
     location.href = 'intent://www.amazon.co.uk/deals?tag=dailyfind039f-21#Intent;scheme=https;' +
       'package=com.amazon.mShop.android.shopping;S.browser_fallback_url=' + encodeURIComponent(WEB) + ';end';
   } else if (ios && inApp) {
-    // Jumps out to Safari (iOS 17+); Amazon then offers to open its app.
-    location.href = 'x-safari-' + WEB;
-    setTimeout(function () { document.getElementById('hint').style.display = 'block'; }, 1500);
+    // Try once to jump out to Safari. Instagram often blocks this, so the button
+    // below is a plain Amazon link and the tip explains how to open the app.
+    try { location.href = 'x-safari-' + WEB; } catch (e) {}
   } else {
     location.replace(WEB);
   }
 }
 document.addEventListener('DOMContentLoaded', function () {
-  document.getElementById('open').href = WEB;
+  if (ios && inApp) document.getElementById('hint').style.display = 'block';
   document.getElementById('open').addEventListener('click', function (e) {
-    if (android || (ios && inApp)) { e.preventDefault(); go(); }
+    if (android) { e.preventDefault(); go(); }   // iPhone: let the normal link open Amazon
   });
   go();
 });
@@ -49,6 +49,6 @@ document.addEventListener('DOMContentLoaded', function () {
 <h1>Opening Amazon deals…</h1>
 <p>Taking you to today's deals on Amazon.co.uk.</p>
 <a class="btn" id="open" href="https://www.amazon.co.uk/deals?tag=dailyfind039f-21" rel="sponsored noopener">Open Amazon 🛒</a>
-<div class="hint" id="hint">Still in Instagram? Tap <b>⋯</b> at the top, then <b>Open in external browser</b>.</div>
+<div class="hint" id="hint">Want the Amazon app? Tap <b>⋯</b> at the top, then <b>Open in external browser</b>, and Amazon will offer to open the app.</div>
 <p><small>As an Amazon Associate, Daily Finds UK earns from qualifying purchases.</small></p>
 </div></body></html>
