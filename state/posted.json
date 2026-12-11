@@ -397,16 +397,13 @@
   "awin:g51881597763966",
   "awin:g42452717174999",
   "awin:33589996251",
-  "awin:g46710613443"
+  "awin:g46710613443",
+  "awin:42739083693",
+  "awin:g43215174598827"
  ],
- "next_category": 4,
- "last_post": "2026-12-11T10:56:29+00:00",
+ "next_category": 6,
+ "last_post": "2026-12-11T16:47:51+00:00",
  "videos": [
-  {
-   "t": "2026-12-04T23:34+00:00",
-   "title": "Narciso Rodriguez All of Me Gift Set EDP 50ml + B/Lotion 50ml + S/Gel 50ml",
-   "beauty": true
-  },
   {
    "t": "2026-12-05T02:56+00:00",
    "title": "Joules Medium Trolley Spinner - Women's Hardside - Bot Bee",
@@ -600,6 +597,11 @@
   {
    "t": "2026-12-11T10:57+00:00",
    "title": "REDISCOVERED BY SUSAN CAPLAN 1980s Vintage Dramatic Swarovski Collar Necklace",
+   "beauty": false
+  },
+  {
+   "t": "2026-12-11T16:49+00:00",
+   "title": "ChloBo Silver Personalised Hexagon Coin Necklace",
    "beauty": false
   }
  ]
