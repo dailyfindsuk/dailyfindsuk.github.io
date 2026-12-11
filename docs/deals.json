@@ -1,6 +1,34 @@
 {
- "next_number": 488,
+ "next_number": 490,
  "deals": [
+  {
+   "number": 489,
+   "id": "awin:46804107170",
+   "title": "Calvin Klein Eternity Flame For Women - 100ml Eau De Parfum Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 18.5,
+   "was": 74.0,
+   "ref": "RRP",
+   "discount": 75,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1752239341-67939000.jpg&feedId=53233&k=1e4380854af0b6f98021ae2cbd82bba08394a577",
+   "link": "https://www.awin1.com/pclick.php?p=46804107170&a=3117788&m=22373",
+   "posted": "2026-12-11T00:44+00:00"
+  },
+  {
+   "number": 488,
+   "id": "awin:37706420529",
+   "title": "Flowers & Plants Co Daisy Chain",
+   "category": "Home & Kitchen",
+   "store": "Flowers & Plants Co.",
+   "now": 38.99,
+   "was": 38.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/files/daisy-chain-5504915.jpg?v=1775817262",
+   "link": "https://www.awin1.com/pclick.php?p=37706420529&a=3117788&m=20856",
+   "posted": "2026-12-11T00:44+00:00"
+  },
   {
    "number": 487,
    "id": "awin:25867657649",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/products/mainfullmattress.jpg?v=1738686124",
    "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fcool-touch-micro-quilted-bonnell-sprung-mattress%3Fvariant%3D42452721959127",
    "posted": "2026-11-28T07:47+00:00"
-  },
-  {
-   "number": 339,
-   "id": "awin:g42933165752475",
-   "title": "Yankee Candle Red Apple Wreath",
-   "category": "Christmas Decor",
-   "store": "Candles Direct",
-   "now": 23.99,
-   "was": 23.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Red-Apple-Wreath-Large-Jar-2236218-1.jpg?v=1776719881",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-red-apple-wreath-signature-large-jar-candle-1629977e%3Fvariant%3D42933165752475",
-   "posted": "2026-11-28T07:47+00:00"
-  },
-  {
-   "number": 338,
-   "id": "awin:g43720078524567",
-   "title": "Tonino Lamborghini Essenza Gift Set EDT 40ml + A/Balm 100ml",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 15.37,
-   "was": 15.37,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037015.jpg?v=1709504781",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Flamborghini-essenza-2-piece-gift-set-eau-de-toilette-40ml-aftershave-balm-100ml%3Fvariant%3D43720078524567",
-   "posted": "2026-11-28T03:21+00:00"
   }
  ]
 }
