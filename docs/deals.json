@@ -1,6 +1,34 @@
 {
- "next_number": 492,
+ "next_number": 494,
  "deals": [
+  {
+   "number": 493,
+   "id": "awin:g42452717174999",
+   "title": "Starlight Beds\u00e2\u201e\u00a2 Black Wavy Memory Foam & Spring Mattress - 2ft6 Small Single Mattress (75cm by 190cm)",
+   "category": "Home & Kitchen",
+   "store": "Starlight Beds",
+   "now": 47.59,
+   "was": 47.59,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/products/dcd22461-5f46-4e8a-9c84-c36e98d5c800.jpg?v=1738686111",
+   "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fstarlight-beds-black-wavy-hypoallergenic-sprung-memory-foam-mattress%3Fvariant%3D42452717174999",
+   "posted": "2026-12-11T07:47+00:00"
+  },
+  {
+   "number": 492,
+   "id": "awin:g51881597763966",
+   "title": "Craft Buddy Christmas Crystal Art Small LED Frame Set of 2",
+   "category": "Christmas Gift Ideas",
+   "store": "Craft Buddy Shop",
+   "now": 17.99,
+   "was": 17.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/files/Christmas-Crystal-Art-Small-LED-Frame-Set-12.png?v=1731318138",
+   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fchristmas-crystal-art-small-led-frame-set-of-2%3Fvariant%3D51881597763966",
+   "posted": "2026-12-11T07:47+00:00"
+  },
   {
    "number": 491,
    "id": "awin:44332808650",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1758701765-47598200.jpg&feedId=53233&k=ec82e2058c5a35b6c7815296597bf85f586727a0",
    "link": "https://www.awin1.com/pclick.php?p=42548449799&a=3117788&m=22373",
    "posted": "2026-11-28T16:25+00:00"
-  },
-  {
-   "number": 343,
-   "id": "awin:46894915633",
-   "title": "Calvin Klein Contradiction For Men - 100ml Eau De Toilette Spray",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 20.95,
-   "was": 42.0,
-   "ref": "RRP",
-   "discount": 50,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1761121934-89219200.png&feedId=53233&k=3ec1a36a75609e0e03116c19da6d879a3c2be81d",
-   "link": "https://www.awin1.com/pclick.php?p=46894915633&a=3117788&m=22373",
-   "posted": "2026-11-28T16:25+00:00"
-  },
-  {
-   "number": 342,
-   "id": "awin:44746785850",
-   "title": "Angel Barocco Stars Baroque Pearl Drop Earrings",
-   "category": "Gift Ideas",
-   "store": "Angel Barocco",
-   "now": 68.0,
-   "was": 68.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0659/8642/9155/products/cubic-zirconia-baroque-pearl-earrings-318342.jpg?v=1740261069",
-   "link": "https://www.awin1.com/pclick.php?p=44746785850&a=3117788&m=70252",
-   "posted": "2026-11-28T11:47+00:00"
   }
  ]
 }

@@ -393,16 +393,13 @@
   "awin:37706420529",
   "awin:46804107170",
   "awin:29509817615",
-  "awin:44332808650"
+  "awin:44332808650",
+  "awin:g51881597763966",
+  "awin:g42452717174999"
  ],
- "next_category": 22,
- "last_post": "2026-12-11T04:47:11+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-11T07:47:40+00:00",
  "videos": [
-  {
-   "t": "2026-12-04T16:26+00:00",
-   "title": "S.T Dupont S T Dupont Passenger Escapade Pour Femme - 30ml Eau De Parfum Spray",
-   "beauty": true
-  },
   {
    "t": "2026-12-04T19:47+00:00",
    "title": "1990s Vintage D'Orlan Swarovski Crystal Bracelet",
@@ -596,6 +593,11 @@
   {
    "t": "2026-12-11T04:48+00:00",
    "title": "Cadbury Heroes Chocolate Advent Calendar 230g (Box of 6)",
+   "beauty": false
+  },
+  {
+   "t": "2026-12-11T07:49+00:00",
+   "title": "Craft Buddy Christmas Crystal Art Small LED Frame Set of 2",
    "beauty": false
   }
  ]
