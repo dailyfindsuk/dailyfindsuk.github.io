@@ -1,6 +1,34 @@
 {
- "next_number": 490,
+ "next_number": 492,
  "deals": [
+  {
+   "number": 491,
+   "id": "awin:44332808650",
+   "title": "Samsonite 81cm Spinner Suitcase - C-Lite - Mystic Plum",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 281.4,
+   "was": 469.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_122862_mystic_plum_m.jpg?v=1776414410",
+   "link": "https://www.awin1.com/pclick.php?p=44332808650&a=3117788&m=121020",
+   "posted": "2026-12-11T04:47+00:00"
+  },
+  {
+   "number": 490,
+   "id": "awin:29509817615",
+   "title": "Cadbury Heroes Chocolate Advent Calendar 230g (Box of 6)",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 46.74,
+   "was": 46.74,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/0/7/07622201793821_u1ra_s02.webp",
+   "link": "https://www.awin1.com/pclick.php?p=29509817615&a=3117788&m=736",
+   "posted": "2026-12-11T04:47+00:00"
+  },
   {
    "number": 489,
    "id": "awin:46804107170",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0659/8642/9155/products/cubic-zirconia-baroque-pearl-earrings-318342.jpg?v=1740261069",
    "link": "https://www.awin1.com/pclick.php?p=44746785850&a=3117788&m=70252",
    "posted": "2026-11-28T11:47+00:00"
-  },
-  {
-   "number": 341,
-   "id": "awin:44191203430",
-   "title": "MSI MAG 244C",
-   "category": "Tech & Gadgets",
-   "store": "Stormforce Gaming",
-   "now": 84.99,
-   "was": 108.99,
-   "ref": "RRP",
-   "discount": 22,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2025/05/MSI-MAG-244C.webp",
-   "link": "https://www.awin1.com/pclick.php?p=44191203430&a=3117788&m=24882",
-   "posted": "2026-11-28T11:47+00:00"
-  },
-  {
-   "number": 340,
-   "id": "awin:g42452721959127",
-   "title": "Starlight Beds Coil Sprung Mattress - Quality Comfort & Support at Great Value - 3ft Single Mattress (90cm by 190cm)",
-   "category": "Home & Kitchen",
-   "store": "Starlight Beds",
-   "now": 48.44,
-   "was": 48.44,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/products/mainfullmattress.jpg?v=1738686124",
-   "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fcool-touch-micro-quilted-bonnell-sprung-mattress%3Fvariant%3D42452721959127",
-   "posted": "2026-11-28T07:47+00:00"
   }
  ]
 }
