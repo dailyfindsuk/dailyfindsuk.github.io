@@ -399,16 +399,13 @@
   "awin:33589996251",
   "awin:g46710613443",
   "awin:42739083693",
-  "awin:g43215174598827"
+  "awin:g43215174598827",
+  "awin:44509006124",
+  "awin:39112685096"
  ],
- "next_category": 6,
- "last_post": "2026-12-11T16:47:51+00:00",
+ "next_category": 13,
+ "last_post": "2026-12-11T19:47:49+00:00",
  "videos": [
-  {
-   "t": "2026-12-05T02:56+00:00",
-   "title": "Joules Medium Trolley Spinner - Women's Hardside - Bot Bee",
-   "beauty": false
-  },
   {
    "t": "2026-12-05T07:47+00:00",
    "title": "LG 9kg 1200 Spin Washing Machine - White",
@@ -603,6 +600,11 @@
    "t": "2026-12-11T16:49+00:00",
    "title": "ChloBo Silver Personalised Hexagon Coin Necklace",
    "beauty": false
+  },
+  {
+   "t": "2026-12-11T19:49+00:00",
+   "title": "French Avenue Vulcan Baie 100ml EDP-S",
+   "beauty": true
   }
  ]
 }

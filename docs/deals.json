@@ -1,6 +1,34 @@
 {
- "next_number": 498,
+ "next_number": 500,
  "deals": [
+  {
+   "number": 499,
+   "id": "awin:39112685096",
+   "title": "Alphason Lithium Open Design Stand For Tvs Up To 60``",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 99.97,
+   "was": 99.97,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=15233",
+   "link": "https://www.awin1.com/pclick.php?p=39112685096&a=3117788&m=3631",
+   "posted": "2026-12-11T19:47+00:00"
+  },
+  {
+   "number": 498,
+   "id": "awin:44509006124",
+   "title": "French Avenue Vulcan Baie 100ml EDP-S",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 26.95,
+   "was": 70.0,
+   "ref": "RRP",
+   "discount": 62,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1775736329-18978300.png&feedId=53233&k=4ad3569e17ea0bfbc34b3b146b85b32889841717",
+   "link": "https://www.awin1.com/pclick.php?p=44509006124&a=3117788&m=22373",
+   "posted": "2026-12-11T19:47+00:00"
+  },
   {
    "number": 497,
    "id": "awin:g43215174598827",
@@ -2072,34 +2100,6 @@
    "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/01/Hero-Image-Razer-Kraken-V3-X-Black-Gaming-Headset.webp",
    "link": "https://www.awin1.com/pclick.php?p=44191203448&a=3117788&m=24882",
    "posted": "2026-11-29T02:12+00:00"
-  },
-  {
-   "number": 349,
-   "id": "awin:44536294968",
-   "title": "Bunches Letterbox Monthly Flower Gift",
-   "category": "Christmas Gift Ideas",
-   "store": "Bunches.co.uk",
-   "now": 26.0,
-   "was": 26.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://media.bunches.co.uk/products/rnlb-1.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=44536294968&a=3117788&m=488",
-   "posted": "2026-11-29T02:12+00:00"
-  },
-  {
-   "number": 348,
-   "id": "awin:39112685538",
-   "title": "KitchenAid 4.8 Litre Artisan Stand Mixer, Empire Red",
-   "category": "DIY & Tools",
-   "store": "PRC Direct",
-   "now": 299.95,
-   "was": 398.95,
-   "ref": "RRP",
-   "discount": 25,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=15136",
-   "link": "https://www.awin1.com/pclick.php?p=39112685538&a=3117788&m=3631",
-   "posted": "2026-11-28T22:37+00:00"
   }
  ]
 }
