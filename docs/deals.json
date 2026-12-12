@@ -1,6 +1,48 @@
 {
- "next_number": 503,
+ "next_number": 506,
  "deals": [
+  {
+   "number": 505,
+   "id": "awin:g47866721206591",
+   "title": "Hugo Boss 1513755 Hero Men's Watch",
+   "category": "Gift Ideas",
+   "store": "WATCH & WATCH",
+   "now": 230.0,
+   "was": 230.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/hugo-boss-1513755-hero-mens-watch-253972.jpg?v=1711821552",
+   "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fhugo-boss-1513755-hero-mens-watch%3Fvariant%3D47866721206591",
+   "posted": "2026-12-12T04:32+00:00"
+  },
+  {
+   "number": 504,
+   "id": "awin:46424957183",
+   "title": "Chloe Nomade Pour Femme - 50ml Eau De Toilette Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 49.5,
+   "was": 65.0,
+   "ref": "RRP",
+   "discount": 24,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1646917691-31080200.jpg&feedId=53233&k=3de4556b11047188dfa35b0f5efda0ef2f819552",
+   "link": "https://www.awin1.com/pclick.php?p=46424957183&a=3117788&m=22373",
+   "posted": "2026-12-12T04:32+00:00"
+  },
+  {
+   "number": 503,
+   "id": "awin:38878027984",
+   "title": "Meaco 20L Low Energy Water Tank",
+   "category": "Home & Kitchen",
+   "store": "Meaco UK",
+   "now": 25.0,
+   "was": 25.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/UK_LowEnergy20L_watertank_700x700_66c3a287-02a9-482a-b3bd-96db35f80efd.jpg?v=1742913180",
+   "link": "https://www.awin1.com/pclick.php?p=38878027984&a=3117788&m=31711",
+   "posted": "2026-12-12T04:32+00:00"
+  },
   {
    "number": 502,
    "id": "awin:43411229847",
@@ -2058,48 +2100,6 @@
    "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2025/04/MSI-MAG-274CXF.webp",
    "link": "https://www.awin1.com/pclick.php?p=44191203428&a=3117788&m=24882",
    "posted": "2026-11-29T16:32+00:00"
-  },
-  {
-   "number": 355,
-   "id": "awin:36863248604",
-   "title": "meaco-uk 20L Low Energy Dehumidifier and Air Purifier",
-   "category": "Home & Kitchen",
-   "store": "Meaco UK",
-   "now": 259.99,
-   "was": 259.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/1_LowEnergy20L_2034x2034_c74d8f77-c292-43fd-bb17-1a4543d306a2.png?v=1791995941",
-   "link": "https://www.awin1.com/pclick.php?p=36863248604&a=3117788&m=31711",
-   "posted": "2026-11-29T16:32+00:00"
-  },
-  {
-   "number": 354,
-   "id": "awin:g43575063576731",
-   "title": "Yankee Candle Christmas Eve",
-   "category": "Christmas Decor",
-   "store": "Candles Direct",
-   "now": 19.99,
-   "was": 19.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Christmas-Eve-Medium-Jar-2236173.jpg?v=1776512586",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-christmas-eve-signature-medium-jar-candle-1631837e%3Fvariant%3D43575063576731",
-   "posted": "2026-11-29T11:47+00:00"
-  },
-  {
-   "number": 353,
-   "id": "awin:g42933165555867",
-   "title": "Yankee Candle Christmas Cookie",
-   "category": "Christmas Gift Ideas",
-   "store": "Candles Direct",
-   "now": 19.99,
-   "was": 19.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Christmas-Cookie-Large-Jar-2235525-1.jpg?v=1776437872",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-christmas-cookie-signature-large-jar-candle-1629976e%3Fvariant%3D42933165555867",
-   "posted": "2026-11-29T11:47+00:00"
   }
  ]
 }

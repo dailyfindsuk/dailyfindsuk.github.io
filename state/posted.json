@@ -404,16 +404,14 @@
   "awin:39112685096",
   "awin:46236996614",
   "awin:g43720094220439",
-  "awin:43411229847"
+  "awin:43411229847",
+  "awin:38878027984",
+  "awin:46424957183",
+  "awin:g47866721206591"
  ],
- "next_category": 24,
- "last_post": "2026-12-12T00:50:52+00:00",
+ "next_category": 4,
+ "last_post": "2026-12-12T04:32:03+00:00",
  "videos": [
-  {
-   "t": "2026-12-05T11:47+00:00",
-   "title": "Dolce & Gabbana Devotion Women 50ml Eau De Parfum Spray",
-   "beauty": true
-  },
   {
    "t": "2026-12-05T16:37+00:00",
    "title": "Playpress Savannah Animals Playset",
@@ -607,6 +605,11 @@
   {
    "t": "2026-12-12T00:52+00:00",
    "title": "Cadbury Giant Christmas Selection Box",
+   "beauty": false
+  },
+  {
+   "t": "2026-12-12T04:33+00:00",
+   "title": "Hugo Boss 1513755 Hero Men's Watch",
    "beauty": false
   }
  ]
