@@ -1,6 +1,34 @@
 {
- "next_number": 513,
+ "next_number": 515,
  "deals": [
+  {
+   "number": 514,
+   "id": "awin:g37985647657115",
+   "title": "WoodWick Warm Woods",
+   "category": "Home & Kitchen",
+   "store": "Candles Direct",
+   "now": 21.99,
+   "was": 21.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/WoodWick-Warm-Woods-Ellipse-Jar-Candle-1_0cfb1b15-77b7-4a8e-a777-203e2b14e9de.jpg?v=1739443019",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-warm-woods-ellipse-jar-candle%3Fvariant%3D37985647657115",
+   "posted": "2026-12-12T19:47+00:00"
+  },
+  {
+   "number": 513,
+   "id": "awin:g55793056514375",
+   "title": "Bad Shirt Club I Was So Good Santa Came Twice Funny Christmas Jumper - Maroon / S",
+   "category": "Christmas Gift Ideas",
+   "store": "Bad Shirt Club",
+   "now": 29.99,
+   "was": 29.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0900/7084/3719/files/i-was-so-good-santa-came-twice-funny-christmas-jumper-maroon.jpg?v=1794504798",
+   "link": "https://www.awin1.com/cread.php?awinmid=66586&awinaffid=3117788&ued=https%3A%2F%2Fbadshirt.club%2Fproducts%2Fi-was-so-good-santa-came-twice-funny-christmas-jumper%3Fvariant%3D55793056514375",
+   "posted": "2026-12-12T19:47+00:00"
+  },
   {
    "number": 512,
    "id": "awin:40224094161",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Brics_BNA06375_black_m.jpg?v=1784026076",
    "link": "https://www.awin1.com/pclick.php?p=46157669460&a=3117788&m=121020",
    "posted": "2026-11-30T11:47+00:00"
-  },
-  {
-   "number": 364,
-   "id": "awin:46272831567",
-   "title": "MSI MAG 255F E20",
-   "category": "Gaming",
-   "store": "Stormforce Gaming",
-   "now": 84.99,
-   "was": 108.99,
-   "ref": "RRP",
-   "discount": 22,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2025/04/MSI-MAG-255F-E20.webp",
-   "link": "https://www.awin1.com/pclick.php?p=46272831567&a=3117788&m=24882",
-   "posted": "2026-11-30T07:47+00:00"
-  },
-  {
-   "number": 363,
-   "id": "awin:g54846557487483",
-   "title": "Mococo Personalised Gold Initials - B",
-   "category": "Christmas Gift Ideas",
-   "store": "Mococo Jewellery",
-   "now": 15.0,
-   "was": 15.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/4_f1098f44-fdc8-4b16-8126-285708ae1a65.png?v=1777051447",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-gold-initials%3Fvariant%3D54846557487483",
-   "posted": "2026-11-30T07:47+00:00"
   }
  ]
 }

@@ -414,16 +414,13 @@
   "awin:47114963267",
   "awin:27900252511",
   "awin:42931847152",
-  "awin:40224094161"
+  "awin:40224094161",
+  "awin:g55793056514375",
+  "awin:g37985647657115"
  ],
- "next_category": 23,
- "last_post": "2026-12-12T16:47:37+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-12T19:47:40+00:00",
  "videos": [
-  {
-   "t": "2026-12-06T02:24+00:00",
-   "title": "Avant Skincare Pro Salicylic Blue Minerals Clarifying Blemish & Imperfections Exfoliator",
-   "beauty": true
-  },
   {
    "t": "2026-12-06T07:47+00:00",
    "title": "Carolina Herrera CH Men Pasion 100ml EDP-S",
@@ -617,6 +614,11 @@
   {
    "t": "2026-12-12T16:49+00:00",
    "title": "Playpress Shaun The Sheep Playset",
+   "beauty": false
+  },
+  {
+   "t": "2026-12-12T19:49+00:00",
+   "title": "Bad Shirt Club I Was So Good Santa Came Twice Funny Christmas Jumper - Maroon / S",
    "beauty": false
   }
  ]
