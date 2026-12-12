@@ -1,6 +1,48 @@
 {
- "next_number": 500,
+ "next_number": 503,
  "deals": [
+  {
+   "number": 502,
+   "id": "awin:43411229847",
+   "title": "Cadbury Giant Christmas Selection Box",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 20.0,
+   "was": 20.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/s/e/selection_box_1200x1200.webp",
+   "link": "https://www.awin1.com/pclick.php?p=43411229847&a=3117788&m=736",
+   "posted": "2026-12-12T00:50+00:00"
+  },
+  {
+   "number": 501,
+   "id": "awin:g43720094220439",
+   "title": "Elie Saab Le Parfum Lumiere 2 Piece Gift Set: Eau de Parfum 50ml",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 40.67,
+   "was": 40.67,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10041502.jpg?v=1709505902",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Felie-saab-le-parfum-lumiere-2-piece-gift-set-eau-de-parfum-50ml-eau-de-parfum-10ml%3Fvariant%3D43720094220439",
+   "posted": "2026-12-12T00:50+00:00"
+  },
+  {
+   "number": 500,
+   "id": "awin:46236996614",
+   "title": "Prada La Femme Intense - 100ml Eau De Parfum Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 100.0,
+   "was": 155.0,
+   "ref": "RRP",
+   "discount": 35,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1717758014-05303500.jpg&feedId=53233&k=63cff9d5f1843c27d1849de0eac2e9f01d394ae1",
+   "link": "https://www.awin1.com/pclick.php?p=46236996614&a=3117788&m=22373",
+   "posted": "2026-12-12T00:50+00:00"
+  },
   {
    "number": 499,
    "id": "awin:39112685096",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Christmas-Cookie-Large-Jar-2235525-1.jpg?v=1776437872",
    "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-christmas-cookie-signature-large-jar-candle-1629976e%3Fvariant%3D42933165555867",
    "posted": "2026-11-29T11:47+00:00"
-  },
-  {
-   "number": 352,
-   "id": "awin:25867658751",
-   "title": "Baker Ross Christmas Tree Wooden Advent Calendar, Personalise Your Own Advent Calendar, Christmas Crafts",
-   "category": "Baby & Kids",
-   "store": "Baker Ross",
-   "now": 12.95,
-   "was": 12.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.bakerross.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fw%2Fo%2Fwooden-advent-tree-ac423c.jpg&feedId=40405&k=30e2c06122294bd82b3547dbb5fcbed3ea9b0475",
-   "link": "https://www.awin1.com/pclick.php?p=25867658751&a=3117788&m=1902",
-   "posted": "2026-11-29T07:47+00:00"
-  },
-  {
-   "number": 351,
-   "id": "awin:46823318578",
-   "title": "Delsey 55cm Expandable Spinner Suitcase - Monmartre 3 - Navy",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 112.5,
-   "was": 225.0,
-   "ref": "RRP",
-   "discount": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Delsey_2357803_navy_m.jpg?v=1792755501",
-   "link": "https://www.awin1.com/pclick.php?p=46823318578&a=3117788&m=121020",
-   "posted": "2026-11-29T07:47+00:00"
-  },
-  {
-   "number": 350,
-   "id": "awin:44191203448",
-   "title": "Razer Kraken V3 X Black Gaming Headset",
-   "category": "Gaming",
-   "store": "Stormforce Gaming",
-   "now": 54.99,
-   "was": 69.99,
-   "ref": "RRP",
-   "discount": 21,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/01/Hero-Image-Razer-Kraken-V3-X-Black-Gaming-Headset.webp",
-   "link": "https://www.awin1.com/pclick.php?p=44191203448&a=3117788&m=24882",
-   "posted": "2026-11-29T02:12+00:00"
   }
  ]
 }

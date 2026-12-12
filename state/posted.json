@@ -401,16 +401,14 @@
   "awin:42739083693",
   "awin:g43215174598827",
   "awin:44509006124",
-  "awin:39112685096"
+  "awin:39112685096",
+  "awin:46236996614",
+  "awin:g43720094220439",
+  "awin:43411229847"
  ],
- "next_category": 13,
- "last_post": "2026-12-11T19:47:49+00:00",
+ "next_category": 24,
+ "last_post": "2026-12-12T00:50:52+00:00",
  "videos": [
-  {
-   "t": "2026-12-05T07:47+00:00",
-   "title": "LG 9kg 1200 Spin Washing Machine - White",
-   "beauty": false
-  },
   {
    "t": "2026-12-05T11:47+00:00",
    "title": "Dolce & Gabbana Devotion Women 50ml Eau De Parfum Spray",
@@ -605,6 +603,11 @@
    "t": "2026-12-11T19:49+00:00",
    "title": "French Avenue Vulcan Baie 100ml EDP-S",
    "beauty": true
+  },
+  {
+   "t": "2026-12-12T00:52+00:00",
+   "title": "Cadbury Giant Christmas Selection Box",
+   "beauty": false
   }
  ]
 }
