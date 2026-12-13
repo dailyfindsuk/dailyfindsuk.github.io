@@ -1,6 +1,34 @@
 {
- "next_number": 527,
+ "next_number": 529,
  "deals": [
+  {
+   "number": 528,
+   "id": "awin:47123343528",
+   "title": "Davidoff Cool Water for Men 200ml EDT-S",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 32.0,
+   "was": 89.0,
+   "ref": "RRP",
+   "discount": 64,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796835391-91942600.png&feedId=53233&k=cded9d97a8c8450ac14ff3394b16618841b4bb69",
+   "link": "https://www.awin1.com/pclick.php?p=47123343528&a=3117788&m=22373",
+   "posted": "2026-12-13T19:47+00:00"
+  },
+  {
+   "number": 527,
+   "id": "awin:g60766075224448",
+   "title": "Craftiosity Iris Folding Cards Little Makers Kit",
+   "category": "Gift Ideas",
+   "store": "Craftiosity",
+   "now": 12.95,
+   "was": 12.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/Playful_Iris-Fold_Greeting_Cards.png?v=1796324853",
+   "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Firis-folding-cards-little-makers-kit%3Fvariant%3D60766075224448",
+   "posted": "2026-12-13T19:47+00:00"
+  },
   {
    "number": 526,
    "id": "awin:44269371741",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Delsey_3861803_tangerine_m.jpg?v=1792755139",
    "link": "https://www.awin1.com/pclick.php?p=46823318575&a=3117788&m=121020",
    "posted": "2026-12-01T16:47+00:00"
-  },
-  {
-   "number": 378,
-   "id": "awin:44191203495",
-   "title": "KOORUI G2722P",
-   "category": "Gaming",
-   "store": "Stormforce Gaming",
-   "now": 134.99,
-   "was": 219.99,
-   "ref": "RRP",
-   "discount": 39,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/02/3-1.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=44191203495&a=3117788&m=24882",
-   "posted": "2026-12-01T11:47+00:00"
-  },
-  {
-   "number": 377,
-   "id": "awin:46205562789",
-   "title": "Bunches Christmas Cake Gift",
-   "category": "Christmas Gift Ideas",
-   "store": "Bunches.co.uk",
-   "now": 29.5,
-   "was": 29.5,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://media.bunches.co.uk/products/xcnd24g-1.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=46205562789&a=3117788&m=488",
-   "posted": "2026-12-01T11:47+00:00"
   }
  ]
 }

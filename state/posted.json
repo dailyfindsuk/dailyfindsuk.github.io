@@ -428,16 +428,13 @@
   "awin:37875886201",
   "awin:g43575064592539",
   "awin:37453199448",
-  "awin:44269371741"
+  "awin:44269371741",
+  "awin:g60766075224448",
+  "awin:47123343528"
  ],
- "next_category": 3,
- "last_post": "2026-12-13T16:47:40+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-13T19:47:38+00:00",
  "videos": [
-  {
-   "t": "2026-12-07T02:39+00:00",
-   "title": "Cadbury Christmas Super Fun Chocolate Pack",
-   "beauty": false
-  },
   {
    "t": "2026-12-07T07:49+00:00",
    "title": "Burberry BU9365 Chronograph The City Gun Metal Men's Watch",
@@ -632,6 +629,11 @@
    "t": "2026-12-13T16:49+00:00",
    "title": "Geepas 3-In-1 White Automatic Electric Rice Cooker and Steamer 0.6L",
    "beauty": false
+  },
+  {
+   "t": "2026-12-13T19:48+00:00",
+   "title": "Davidoff Cool Water for Men 200ml EDT-S",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50"
