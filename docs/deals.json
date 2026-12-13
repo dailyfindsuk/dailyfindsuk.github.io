@@ -1,6 +1,48 @@
 {
- "next_number": 529,
+ "next_number": 532,
  "deals": [
+  {
+   "number": 531,
+   "id": "awin:42931847140",
+   "title": "Joules Cabin Trolley Spinner Suitcase - Boat Club - Natural Blue",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 50.7,
+   "was": 169.0,
+   "ref": "RRP",
+   "discount": 70,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-cabin-trolley-spinner-suitcase-boat-club-natural-blue-814720-5060388017163-67087022621053.jpg?v=1775633676",
+   "link": "https://www.awin1.com/pclick.php?p=42931847140&a=3117788&m=121020",
+   "posted": "2026-12-13T23:12+00:00"
+  },
+  {
+   "number": 530,
+   "id": "awin:46121337215",
+   "title": "DKNY Golden Delicious 30ml EDP-S",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 14.5,
+   "was": 47.0,
+   "ref": "RRP",
+   "discount": 69,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1793379175-86766700.png&feedId=53233&k=5e2e81af835a3b537b890664ff093d47cafb33d3",
+   "link": "https://www.awin1.com/pclick.php?p=46121337215&a=3117788&m=22373",
+   "posted": "2026-12-13T23:12+00:00"
+  },
+  {
+   "number": 529,
+   "id": "awin:g43720089239703",
+   "title": "Armani Giorgio Red Lip Collector's Limited Edition Gift Set",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 112.08,
+   "was": 112.08,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10014282.jpg?v=1709505612",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fgiorgio-armani-red-lip-colletor-s-limited-edition-shade-400-cosmetic-set-gift-set%3Fvariant%3D43720089239703",
+   "posted": "2026-12-13T23:12+00:00"
+  },
   {
    "number": 528,
    "id": "awin:47123343528",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Shimmering-Christmas-Tree-Large-Jar-2236258-1.jpg?v=1776767175",
    "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-shimmering-christmas-tree-signature-large-jar-candle-1743380e%3Fvariant%3D43575064756379",
    "posted": "2026-12-01T19:47+00:00"
-  },
-  {
-   "number": 381,
-   "id": "awin:g55781580800327",
-   "title": "Bad Shirt Club You Should See the Size of My Sack! Funny Christmas Jumper - Forest Green / XL",
-   "category": "Christmas Gift Ideas",
-   "store": "Bad Shirt Club",
-   "now": 29.99,
-   "was": 29.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0900/7084/3719/files/you-should-see-the-size-of-my-sack-funny-christmas-jumper-forest-green.jpg?v=1794506131",
-   "link": "https://www.awin1.com/cread.php?awinmid=66586&awinaffid=3117788&ued=https%3A%2F%2Fbadshirt.club%2Fproducts%2Fyou-should-see-the-size-of-my-sack-funny-christmas-jumper%3Fvariant%3D55781580800327",
-   "posted": "2026-12-01T19:47+00:00"
-  },
-  {
-   "number": 380,
-   "id": "awin:29333421397",
-   "title": "Baker Ross Heavy Duty Splash Mats (Pack of 3) Art Supplies, Art Materials 3 bright colours - Red, Green & Blue",
-   "category": "Baby & Kids",
-   "store": "Baker Ross",
-   "now": 11.95,
-   "was": 11.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.bakerross.co.uk/media/catalog/product/h/e/heavy-duty-splash-mats-fe435s-1.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=29333421397&a=3117788&m=1902",
-   "posted": "2026-12-01T16:47+00:00"
-  },
-  {
-   "number": 379,
-   "id": "awin:46823318575",
-   "title": "Delsey 55cm Carry On Spinner Suitcase - Belmont Plus - Tangerine",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 77.5,
-   "was": 155.0,
-   "ref": "RRP",
-   "discount": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Delsey_3861803_tangerine_m.jpg?v=1792755139",
-   "link": "https://www.awin1.com/pclick.php?p=46823318575&a=3117788&m=121020",
-   "posted": "2026-12-01T16:47+00:00"
   }
  ]
 }
