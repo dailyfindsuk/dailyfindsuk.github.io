@@ -1,6 +1,48 @@
 {
- "next_number": 520,
+ "next_number": 523,
  "deals": [
+  {
+   "number": 522,
+   "id": "awin:46823318583",
+   "title": "Delsey 76cm Expandable Spinner Suitcase - Shadow - Marina",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 139.5,
+   "was": 279.0,
+   "ref": "RRP",
+   "discount": 50,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Delsey_2878821_marina_m.jpg?v=1792756504",
+   "link": "https://www.awin1.com/pclick.php?p=46823318583&a=3117788&m=121020",
+   "posted": "2026-12-13T06:39+00:00"
+  },
+  {
+   "number": 521,
+   "id": "awin:g43720077541527",
+   "title": "Kesha Whatever It Takes 3 Piece Gift Set: Eau de Parfum 100ml - Body Lotion 100m",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 13.21,
+   "was": 13.21,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037008.jpg?v=1709504693",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fkesha-whatever-it-takes-3-piece-gift-set-eau-de-parfum-100ml-body-lotion-100ml-shower-gel-100ml%3Fvariant%3D43720077541527",
+   "posted": "2026-12-13T06:39+00:00"
+  },
+  {
+   "number": 520,
+   "id": "awin:45579694524",
+   "title": "Afnan Kiaana Angel Pour Femme 100ml Eau De Parfum Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 21.95,
+   "was": 35.0,
+   "ref": "RRP",
+   "discount": 37,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1786370423-05260200.png&feedId=53233&k=ee853e92c47f347c7dc5dc0a79b69ca82897a14e",
+   "link": "https://www.awin1.com/pclick.php?p=45579694524&a=3117788&m=22373",
+   "posted": "2026-12-13T06:39+00:00"
+  },
   {
    "number": 519,
    "id": "awin:g42919515488437",
@@ -2058,48 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1768814220-43099200.png&feedId=53233&k=d3b6fc56e2ce105580e75fa31bfe5e5621c32fd0",
    "link": "https://www.awin1.com/pclick.php?p=46145470584&a=3117788&m=22373",
    "posted": "2026-12-01T03:49+00:00"
-  },
-  {
-   "number": 372,
-   "id": "awin:41562861406",
-   "title": "Burberry Mr Pour Homme - 30ml Eau De Toilette Spray.",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 25.95,
-   "was": 48.0,
-   "ref": "RRP",
-   "discount": 46,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695375129-36867200.jpg&feedId=53233&k=c571739d11724867ea34b3069f0d6184350467c0",
-   "link": "https://www.awin1.com/pclick.php?p=41562861406&a=3117788&m=22373",
-   "posted": "2026-12-01T00:22+00:00"
-  },
-  {
-   "number": 371,
-   "id": "awin:g54979235119430",
-   "title": "Emporio Armani Classic Chronograph AR2454 Men's Watch \u2013 43mm Grey Dial Stainless Steel",
-   "category": "Gift Ideas",
-   "store": "Watch Enclave",
-   "now": 179.0,
-   "was": 179.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0955/5027/5910/files/emporio-armani-renato-chronograph-quartz-mens-watch-ar2454-8580438.webp?v=1779098582",
-   "link": "https://www.awin1.com/cread.php?awinmid=122382&awinaffid=3117788&ued=https%3A%2F%2Fwatchenclave.co.uk%2Fproducts%2Femporio-armani-ar2454%3Fvariant%3D54979235119430",
-   "posted": "2026-12-01T00:22+00:00"
-  },
-  {
-   "number": 370,
-   "id": "awin:44191203493",
-   "title": "KOORUI G2711P",
-   "category": "Tech & Gadgets",
-   "store": "Stormforce Gaming",
-   "now": 89.99,
-   "was": 129.99,
-   "ref": "RRP",
-   "discount": 31,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/02/2-1.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=44191203493&a=3117788&m=24882",
-   "posted": "2026-11-30T19:47+00:00"
   }
  ]
 }
