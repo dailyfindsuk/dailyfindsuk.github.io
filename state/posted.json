@@ -424,16 +424,13 @@
   "awin:g42919515488437",
   "awin:45579694524",
   "awin:g43720077541527",
-  "awin:46823318583"
+  "awin:46823318583",
+  "awin:37875886201",
+  "awin:g43575064592539"
  ],
- "next_category": 22,
- "last_post": "2026-12-13T06:39:03+00:00",
+ "next_category": 0,
+ "last_post": "2026-12-13T11:47:42+00:00",
  "videos": [
-  {
-   "t": "2026-12-06T19:30+00:00",
-   "title": "Dolce & Gabbana Light Blue Women 30ml EDT-S",
-   "beauty": true
-  },
   {
    "t": "2026-12-06T23:02+00:00",
    "title": "Samsonite 81cm Expandable Spinner Suitcase - Image - Thyme",
@@ -628,6 +625,12 @@
    "t": "2026-12-13T06:40+00:00",
    "title": "Delsey 76cm Expandable Spinner Suitcase - Shadow - Marina",
    "beauty": false
+  },
+  {
+   "t": "2026-12-13T11:49+00:00",
+   "title": "Cadbury Christmas Chocolate Buttons Tube 72g (Box of 15)",
+   "beauty": false
   }
- ]
+ ],
+ "top5_week": "2026-W50"
 }
