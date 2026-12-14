@@ -1,6 +1,34 @@
 {
- "next_number": 541,
+ "next_number": 543,
  "deals": [
+  {
+   "number": 542,
+   "id": "awin:46306002761",
+   "title": "Samsonite 81cm Spinner Suitcase - Restackd - Glacier",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 161.4,
+   "was": 269.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_150706_glacier_m.jpg?v=1791892102",
+   "link": "https://www.awin1.com/pclick.php?p=46306002761&a=3117788&m=121020",
+   "posted": "2026-12-14T16:47+00:00"
+  },
+  {
+   "number": 541,
+   "id": "awin:33523277251",
+   "title": "Goldwell DualSenses Blonde & Highlights 60 Second Treatment - 500ml",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 20.35,
+   "was": 79.0,
+   "ref": "RRP",
+   "discount": 74,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1763463615-77284200.png&feedId=53233&k=0f785a5db0cdebf9a34df5247214c34559d145ce",
+   "link": "https://www.awin1.com/pclick.php?p=33523277251&a=3117788&m=22373",
+   "posted": "2026-12-14T16:47+00:00"
+  },
   {
    "number": 540,
    "id": "awin:27900251927",
@@ -2072,34 +2100,6 @@
    "image": "https://prcdirect.co.uk/script/showimage.php?sku=12421",
    "link": "https://www.awin1.com/pclick.php?p=39112684665&a=3117788&m=3631",
    "posted": "2026-12-03T07:47+00:00"
-  },
-  {
-   "number": 392,
-   "id": "awin:40846894368",
-   "title": "Avant Skincare Ageless Decolletage Retexturing Treatment",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 66.0,
-   "was": 94.0,
-   "ref": "was",
-   "discount": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV024-5060762540461-Ageless-Decolletage-Retexturing-Treatment-8caa2a65-fdaa-4450-8d31-4a6dbe8fcda3-_1.jpg?v=1757927305",
-   "link": "https://www.awin1.com/pclick.php?p=40846894368&a=3117788&m=19244",
-   "posted": "2026-12-02T19:47+00:00"
-  },
-  {
-   "number": 391,
-   "id": "awin:37037387439",
-   "title": "Louis Cardin Pink Cloud For Women - 100ml Eau De Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 32.95,
-   "was": 49.95,
-   "ref": "RRP",
-   "discount": 34,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1759762576-22753800.jpg&feedId=53233&k=d86f6d4555e8b9b70d4d4b6e884fc4fb6f275868",
-   "link": "https://www.awin1.com/pclick.php?p=37037387439&a=3117788&m=22373",
-   "posted": "2026-12-02T19:47+00:00"
   }
  ]
 }
