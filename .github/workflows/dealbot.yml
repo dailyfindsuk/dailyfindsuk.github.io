@@ -37,6 +37,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Always the newest code and state, not the copy from when the run was queued.
+          # (A queued run used to see an old "last post" time and post a duplicate.)
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
