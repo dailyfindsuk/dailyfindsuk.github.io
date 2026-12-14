@@ -1,6 +1,48 @@
 {
- "next_number": 535,
+ "next_number": 538,
  "deals": [
+  {
+   "number": 537,
+   "id": "awin:43529249600",
+   "title": "LG Go XG2 Portable Bluetooth Speaker - Black",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 59.0,
+   "was": 59.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=41368",
+   "link": "https://www.awin1.com/pclick.php?p=43529249600&a=3117788&m=3631",
+   "posted": "2026-12-14T06:48+00:00"
+  },
+  {
+   "number": 536,
+   "id": "awin:g43720078262423",
+   "title": "Top Gun Rivet 3 Piece Gift Set: Eau de Toilette 100ml - Hair  Body Wash 100ml -",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 12.83,
+   "was": 12.83,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037043.jpg?v=1709504757",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Ftop-gun-rivet-3-piece-gift-set-eau-de-toilette-100ml-hair-body-wash-100ml-aftershave-balm-100ml%3Fvariant%3D43720078262423",
+   "posted": "2026-12-14T06:48+00:00"
+  },
+  {
+   "number": 535,
+   "id": "awin:46781974888",
+   "title": "Bric's 55cm Carry On Suitcase With Front Pocket - Positano - Sea Green",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 258.0,
+   "was": 430.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/brics_BNK08028_sea_green_m.jpg?v=1793031065",
+   "link": "https://www.awin1.com/pclick.php?p=46781974888&a=3117788&m=121020",
+   "posted": "2026-12-14T06:48+00:00"
+  },
   {
    "number": 534,
    "id": "awin:29625029277",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/ettinger-magic-card-wallet-sterling-red-767101-5060487174132-67084776374653.jpg?v=1775635475",
    "link": "https://www.awin1.com/pclick.php?p=42931846907&a=3117788&m=121020",
    "posted": "2026-12-02T11:47+00:00"
-  },
-  {
-   "number": 387,
-   "id": "awin:44746785853",
-   "title": "Angel Barocco Tiger Eye Seed Pearl Bracelet",
-   "category": "Gift Ideas",
-   "store": "Angel Barocco",
-   "now": 146.0,
-   "was": 146.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0659/8642/9155/files/Tiger_eye_seeds_pearl_bracelet.webp?v=1796166470",
-   "link": "https://www.awin1.com/pclick.php?p=44746785853&a=3117788&m=70252",
-   "posted": "2026-12-02T11:47+00:00"
-  },
-  {
-   "number": 386,
-   "id": "awin:46345997769",
-   "title": "Armaf Club De Nuit Iconic 105ml EDP-S",
-   "category": "Beauty & Fragrance",
-   "store": "Scentsational",
-   "now": 39.95,
-   "was": 110.0,
-   "ref": "RRP",
-   "discount": 64,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1791549465-24737700.png&feedId=53233&k=01254b6c223dcae3ee8f0d7b41ab797ce870e860",
-   "link": "https://www.awin1.com/pclick.php?p=46345997769&a=3117788&m=22373",
-   "posted": "2026-12-02T07:47+00:00"
-  },
-  {
-   "number": 385,
-   "id": "awin:44926197805",
-   "title": "Gisada Donna for Women 50ml Eau De Toilette Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 49.95,
-   "was": 70.0,
-   "ref": "RRP",
-   "discount": 29,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1755175700-92382300.png&feedId=53233&k=80ba5740c32a02ed4a54391d397b9f8fa69bc3a5",
-   "link": "https://www.awin1.com/pclick.php?p=44926197805&a=3117788&m=22373",
-   "posted": "2026-12-02T07:47+00:00"
   }
  ]
 }
