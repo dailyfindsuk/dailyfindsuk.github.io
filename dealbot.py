@@ -751,6 +751,12 @@ BEAUTY_RE = re.compile(
     r"\b(perfume|parfum|eau de|edp|edt|toilette|cologne|fragrance|aftershave|body mist|"
     r"skincare|skin care|serum|moisturi[sz]er|cream|cleanser|exfoliat\w*|lotion|face mask|"
     r"balm|nail polish|lipstick|mascara|make ?up|foundation)\b", re.I)
+# Trade packs ("Box of 15", "20x115g") look like a single item in a video but are bulk
+# boxes, and Baker Ross "(Each)" items are classroom supplies. Never post these.
+TRADE_PACK_RE = re.compile(r"\b(box|case|carton|tray|outer) of \d{1,3}\b|\b\d{1,3}\s?x\s?\d+(\.\d+)?\s?(g|kg|ml|l)\b"
+                           r"|\(each\)", re.I)
+# Beds and mattresses are fine on Pinterest and the website, but never as videos.
+NO_VIDEO_RE = re.compile(r"\b(mattress(es)?|divan|headboard|bed ?frame|bed base|ottoman bed)\b", re.I)
 BRAND_GAP_DAYS = 3          # same brand at most once every 3 days (pins and website)
 VIDEO_BRAND_GAP_DAYS = 7    # same brand at most once a week in videos
 BEAUTY_VIDEO_GAP_HOURS = 20 # at most one perfume/skincare video a day
@@ -802,6 +808,8 @@ def video_ok(deal, state):
     week = (now - datetime.timedelta(days=VIDEO_BRAND_GAP_DAYS)).strftime("%Y-%m-%dT%H:%M")
     day = (now - datetime.timedelta(hours=BEAUTY_VIDEO_GAP_HOURS)).strftime("%Y-%m-%dT%H:%M")
     hist = video_history(state)
+    if NO_VIDEO_RE.search(deal.get("title") or ""):
+        return False
     if brand_used(deal, [v["title"] for v in hist if v["t"] >= week]):
         return False
     if is_beauty(deal) and any(v["beauty"] and v["t"] >= day for v in hist):
@@ -842,7 +850,8 @@ def find_deals(cfg, state, wanted):
             print(f"[{cat['name']}] search failed: {e}")
             continue
         taken = recent_titles_3d + [d["title"] for d in deals]
-        candidates = [c for c in candidates if not brand_used(c, taken)]
+        candidates = [c for c in candidates
+                      if not brand_used(c, taken) and not TRADE_PACK_RE.search(c["title"])]
         for c in candidates:
             c["category"] = cat
         if need_video:
@@ -1170,6 +1179,12 @@ def cmd_run(cfg, dry_run, count=None):
     state = load_state()
     if not dry_run and too_soon(state):
         return
+    if not dry_run and state.get("tiktok_retry"):
+        try:
+            retry_tiktok(state)
+        except Exception as e:
+            print(f"TikTok retry skipped: {e}")
+        save_state(state)
     deals = find_deals(cfg, state, count or cfg.get("pins_per_run", 1))
     if not deals:
         print("No new deals this run.")
@@ -1222,9 +1237,13 @@ def cmd_run(cfg, dry_run, count=None):
         site_builder.add_deals(done)   # gives each deal its #number for videos
         site_builder.build_site()
         print(f"Website updated with {len(done)} new deal(s).")
-        video = next((d for d in done if video_ok(d, state)), done[0])
-        post_videos(video)
-        log_video(state, video)
+        video = next((d for d in done if video_ok(d, state)), None)
+        if video:
+            if post_videos(video) is False:
+                queue_tiktok_retry(state, video)
+            log_video(state, video)
+        else:
+            print("No deal this run suits a video (beds, repeats), so no video this time.")
         save_state(state)
 
 
@@ -1237,8 +1256,9 @@ def youtube_text(deal):
     else:
         head = f"Gift idea: {deal['title']}"
         price = f"£{deal['now']:.2f} at {deal['store']}."
-    title = head[:88].rstrip(" ,.-") + " #Shorts"
-    desc = (f"#ad Deal{num}: {deal['title']}\n{price}\n\n"
+    # "UK deal" up front: tells viewers (and YouTube) these are UK shops with UK delivery.
+    title = "🇬🇧 UK deal: " + head[:76].rstrip(" ,.-") + " #Shorts"
+    desc = (f"🇬🇧 UK deal from a UK shop, delivered in the UK.\n#ad Deal{num}: {deal['title']}\n{price}\n\n"
             f"Shop it here: {with_clickref(deal['link'], 'youtube')}\n\n"
             "All our deals: https://dailyfindsuk.github.io\n"
             "Prices can change at any time, so check before you buy. "
@@ -1268,7 +1288,8 @@ def instagram_caption(deal):
 
 def post_videos(deal):
     """One video per run, shared as a YouTube Short, an Instagram Reel and a TikTok.
-    Each is skipped quietly when not connected; failures never stop the pins."""
+    Each is skipped quietly when not connected; failures never stop the pins.
+    Returns False if the TikTok draft failed (so it can be retried next run)."""
     yt = bool(os.environ.get("YT_REFRESH_TOKEN"))
     ig = bool(os.environ.get("IG_ACCESS_TOKEN"))
     tt = bool(os.environ.get("TIKTOK_REFRESH_TOKEN"))
@@ -1302,6 +1323,46 @@ def post_videos(deal):
             print(f"Posted TikTok {tiktok.post_video(path, instagram_caption(deal))}")
         except Exception as e:
             print(f"TikTok skipped: {e}")
+            return False
+    return True
+
+
+RETRY_KEYS = ("id", "number", "title", "now", "was", "discount", "image", "store", "link", "ref", "brand")
+
+
+def queue_tiktok_retry(state, deal):
+    """TikTok refuses new drafts while too many are waiting in the inbox. Keep the deal
+    and try again on the next runs, so no video is lost (up to 3 tries, 2 days)."""
+    item = {k: deal[k] for k in RETRY_KEYS if k in deal}
+    cat = deal.get("category")
+    item["category"] = {"name": cat["name"] if isinstance(cat, dict) else str(cat or "")}
+    item["queued"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes")
+    item["tries"] = 0
+    queue = [q for q in state.get("tiktok_retry", []) if q.get("number") != item.get("number")]
+    state["tiktok_retry"] = (queue + [item])[-3:]
+
+
+def retry_tiktok(state):
+    queue = state.get("tiktok_retry") or []
+    if not queue or not os.environ.get("TIKTOK_REFRESH_TOKEN"):
+        return
+    import tiktok
+    import video_maker
+    keep = []
+    cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=2)).isoformat()
+    for item in queue:
+        if item.get("queued", "") < cutoff or item.get("tries", 0) >= 3:
+            print(f"TikTok retry dropped: #{item.get('number')}")
+            continue
+        try:
+            path = ROOT / "videos" / f"retry-{item.get('number', 'deal')}.mp4"
+            video_maker.make_video(item, path)
+            print(f"TikTok retry sent #{item.get('number')}: {tiktok.post_video(path, instagram_caption(item))}")
+        except Exception as e:
+            print(f"TikTok retry #{item.get('number')} failed again: {e}")
+            item["tries"] = item.get("tries", 0) + 1
+            keep.append(item)
+    state["tiktok_retry"] = keep
 
 
 def cmd_demo(cfg):

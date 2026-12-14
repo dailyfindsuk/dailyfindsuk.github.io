@@ -1,5 +1,5 @@
 """
-Turns a deal into a 12-second vertical video (1080x1920, MP4) for Instagram Reels,
+Turns a deal into an 8-second vertical video (1080x1920, MP4) for Instagram Reels,
 YouTube Shorts and TikTok.
 
   python video_maker.py            makes videos/sample.mp4 from a built-in example
@@ -25,7 +25,7 @@ FONT_BOLD = str(ROOT / "fonts" / "Poppins-Bold.ttf")
 FONT_MED = str(ROOT / "fonts" / "Poppins-Medium.ttf")
 LOGO = ROOT / "docs" / "logo.png"
 
-W, H, FPS, SECONDS = 1080, 1920, 30, 12
+W, H, FPS, SECONDS = 1080, 1920, 30, 8   # 8s: short videos get watched to the end
 GREEN = (14, 107, 92)
 DEEP = (8, 60, 52)
 GOLD = (244, 178, 62)
@@ -209,6 +209,76 @@ def hook_text(deal):
     return "GIFT IDEA"
 
 
+def big_hook(deal):
+    """The first-second headline that stops the scroll: '59% OFF JOOP?!', 'CADBURY FOR £20?!'."""
+    brand = (deal.get("brand") or deal["title"].split()[0]).upper()
+    brand = re.sub(r"[^A-Z0-9&' ]", "", brand).strip()
+    if len(brand) > 14:
+        brand = brand.split()[0][:14]
+    now = deal["now"]
+    price = f"£{now:.0f}" if abs(now - round(now)) < 0.01 else f"£{now:.2f}"
+    if deal["discount"] >= 40 and brand:
+        return f"{int(deal['discount'])}% OFF {brand}?!"
+    saved = (deal.get("was") or 0) - now if deal["discount"] else 0
+    if saved >= 20 and brand:
+        return f"£{saved:.0f} OFF {brand}?!"
+    if deal["discount"]:
+        return f"{brand} FOR {price}?!" if brand else f"{int(deal['discount'])}% OFF?!"
+    cat = deal["category"]["name"] if isinstance(deal.get("category"), dict) else ""
+    if "Her" in cat:
+        return "GIFT FOR HER SORTED?"
+    if "Him" in cat:
+        return "GIFT FOR HIM SORTED?"
+    return f"{brand} FOR {price}?" if brand and now <= 60 else "GIFT IDEA SORTED?"
+
+
+def fit_font(d, text, max_w, start=120, low=60):
+    size = start
+    while size > low and text_w(d, text, font(size)) > max_w:
+        size -= 4
+    return font(size)
+
+
+def hook_overlay(t, deal):
+    """Big hook text that pops in from the very first frame and clears by 1.8s."""
+    if t >= 1.8:
+        return None
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    alpha = 1.0 if t < 1.45 else 1.0 - (t - 1.45) / 0.35
+    scale = 0.8 + 0.2 * pop(t / 0.4)
+    text = big_hook(deal)
+    f = fit_font(d, text, int((W - 120) * scale), start=int(118 * scale))
+    tw = text_w(d, text, f)
+    cy = 640
+    pad = 34
+    d.rounded_rectangle([W // 2 - tw // 2 - pad, cy - 85, W // 2 + tw // 2 + pad, cy + 85], 40,
+                        fill=(12, 12, 12, int(215 * alpha)))
+    d.text((W // 2, cy), text, font=f, fill=GOLD + (int(255 * alpha),), anchor="mm")
+    return layer
+
+
+def end_card(t, deal):
+    """Last second: ask for the follow (no follows were coming from viewers before)."""
+    start = SECONDS - 1.0
+    if t < start:
+        return None
+    a = clamp((t - start) / 0.25)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, int(200 * a)))
+    d = ImageDraw.Draw(layer)
+    fill = lambda c: c + (int(255 * a),)
+    d.text((W // 2, 820), "Follow for", font=font(92), fill=fill(WHITE), anchor="mm")
+    d.text((W // 2, 930), "daily UK deals", font=font(92), fill=fill(GOLD), anchor="mm")
+    num = deal.get("number")
+    if num:
+        d.text((W // 2, 1080), f"This one: search #{num} on our website", font=font(44, False),
+               fill=fill(SOFT), anchor="mm")
+    # arrow pointing up to the profile / follow button area
+    ax, ay = W // 2, 640
+    d.polygon([(ax - 60, ay + 40), (ax + 60, ay + 40), (ax, ay - 50)], fill=fill(GOLD))
+    return layer
+
+
 def draw_frame(t, deal, base, product, logo):
     # Everything (product, price, saving, link) is on screen from the very first frame:
     # TikTok viewers decide in under a second, so nothing fades in. Motion comes from
@@ -237,8 +307,13 @@ def draw_frame(t, deal, base, product, logo):
     d.text((72, hy + 140), sub, font=font(36, False), fill=SOFT, anchor="lm")
 
     # Product card: full size from frame one, slow zoom throughout
-    zoom = 1.0 + 0.07 * clamp(t / SECONDS)
-    size = int(860 * zoom * 0.84)
+    big = deal.get("_layout") == 1
+    if big:   # layout B: larger product, gentle zoom-out
+        zoom = 1.08 - 0.08 * clamp(t / SECONDS)
+        size = int(860 * zoom * 0.9)
+    else:     # layout A: classic card, slow zoom-in
+        zoom = 1.0 + 0.07 * clamp(t / SECONDS)
+        size = int(860 * zoom * 0.84)
     card = rounded(product.resize((size, size), Image.LANCZOS), 48)
     # shine: a soft diagonal light sweeps across the card every 4 seconds
     sp = (t % 4.0) / 0.9
@@ -248,7 +323,7 @@ def draw_frame(t, deal, base, product, logo):
         ImageDraw.Draw(shine).polygon([(x, 0), (x + 90, 0), (x - size // 2 + 90, size), (x - size // 2, size)], fill=90)
         shine = ImageChops.multiply(shine.filter(ImageFilter.GaussianBlur(18)), card.getchannel("A"))
         card = Image.composite(Image.new("RGBA", (size, size), WHITE + (255,)), card, shine)
-    cx, cy = W // 2, 900
+    cx, cy = W // 2, (885 if big else 900)
     shadow = Image.new("RGBA", (size + 80, size + 80), (0, 0, 0, 0))
     ImageDraw.Draw(shadow).rounded_rectangle([40, 50, size + 40, size + 50], 48, fill=(0, 0, 0, 90))
     shadow = shadow.filter(ImageFilter.GaussianBlur(26))
@@ -261,10 +336,11 @@ def draw_frame(t, deal, base, product, logo):
         frame.alpha_composite(tag, (cx - size // 2 - 20, cy - size // 2 + 30))
 
     # Title under the card
-    lines = textwrap.wrap(deal["title"], 30)[:2]
-    if len(textwrap.wrap(deal["title"], 30)) > 2:
+    keep = 1 if big else 2
+    lines = textwrap.wrap(deal["title"], 30)[:keep]
+    if len(textwrap.wrap(deal["title"], 30)) > keep:
         lines[-1] = lines[-1].rstrip(" ,.-") + "…"
-    y = 1330
+    y = 1385 if big else 1330
     for line in lines:
         d.text((W // 2, y), line, font=font(48, False), fill=WHITE, anchor="mm")
         y += 64
@@ -294,6 +370,9 @@ def draw_frame(t, deal, base, product, logo):
     d.rounded_rectangle([W // 2 - cw // 2 - 44, y - 50, W // 2 + cw // 2 + 44, y + 50], 50, fill=WHITE)
     d.text((W // 2, y), cta, font=font(46), fill=theme["deep"], anchor="mm")
     frame.alpha_composite(ov)
+    for layer in (hook_overlay(t, deal), end_card(t, deal)):
+        if layer is not None:
+            frame.alpha_composite(layer)
     return frame.convert("RGB")
 
 
@@ -303,7 +382,7 @@ def make_video(deal, out_path):
     out_path.parent.mkdir(parents=True, exist_ok=True)
     product = load_product(deal["image"])
     theme = product_theme(product)
-    deal = dict(deal, _theme=theme)
+    deal = dict(deal, _theme=theme, _layout=(deal.get("number") or 0) % 2)
     base = background(theme)
     logo = rounded(Image.open(LOGO).convert("RGBA").resize((84, 84), Image.LANCZOS), 42)
     from music import music_for_video

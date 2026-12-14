@@ -80,11 +80,25 @@ def brand_key(d):
     return " ".join(dealbot._plain(d["title"]).split()[:2])
 
 
+# Only proper deals make the Top 5: real discounts, no bulk trade boxes,
+# no cheap cables and accessories, no beds (they don't sell from a countdown).
+WEAK_RE = re.compile(r"\b(cable|adapter|adaptor|charger|screen protector|lead|hdmi|usb)\b", re.I)
+MIN_DISCOUNT = 25
+
+
+def qualifies(d):
+    t = d.get("title") or ""
+    return (d.get("discount", 0) >= MIN_DISCOUNT and not dealbot.TRADE_PACK_RE.search(t)
+            and not dealbot.NO_VIDEO_RE.search(t) and not WEAK_RE.search(t))
+
+
 def pick(rows):
     hidden = site_builder.hidden_numbers()
     week = [d for d in dealbot.site_deals(7) if d.get("number") not in hidden]
     fresh = [f for f in (fresh_price(d, rows) for d in week) if f]
     print(f"Top 5: {len(week)} deals this week, {len(fresh)} still in stock at the same price")
+    fresh = [d for d in fresh if qualifies(d)]
+    print(f"Top 5: {len(fresh)} of those are strong enough (≥{MIN_DISCOUNT}% off, no packs/cables/beds)")
     fresh.sort(key=score, reverse=True)
     top, shops, brands, beauty = [], set(), set(), 0
     for d in fresh:
@@ -142,15 +156,17 @@ def cover(top, products, day, video=False):
     img = vm.background(vm.BRAND)
     header(img, vm.BRAND)
     d = ImageDraw.Draw(img)
-    d.text((W // 2, 520), "TOP 5", font=font(200), fill=GOLD, anchor="mm")
+    d.text((W // 2, 520), f"TOP {len(top)}", font=font(200), fill=GOLD, anchor="mm")
     sub = ("Christmas gifts", "this week") if christmas(day) else ("deals", "this week")
     d.text((W // 2, 700), sub[0], font=font(90), fill=WHITE, anchor="mm")
     d.text((W // 2, 810), sub[1], font=font(90), fill=WHITE, anchor="mm")
     s = 300
-    for i, p in enumerate(products[:3]):
-        img.alpha_composite(tile(p, s), (70 + i * 320, 950))
-    for i, p in enumerate(products[3:5]):
-        img.alpha_composite(tile(p, s), (230 + i * 320, 1290))
+    rows_ = [products[:3], products[3:5]] if len(products) >= 4 else [products[:3]]
+    for r, row in enumerate(rows_):
+        x0 = (W - (len(row) * 320 - 20)) // 2
+        y0 = 950 + r * 340 if len(rows_) > 1 else 1080
+        for i, p in enumerate(row):
+            img.alpha_composite(tile(p, s), (x0 + i * 320, y0))
     cta = "Counting down to #1" if video else "Swipe for prices"
     f = font(56)
     tw = text_w(d, cta, f)
@@ -195,7 +211,7 @@ def item_slide(deal, rank, product):
     return img.convert("RGB")
 
 
-def end_slide():
+def end_slide(n=5):
     img = vm.background(vm.BRAND)
     header(img, vm.BRAND)
     d = ImageDraw.Draw(img)
@@ -203,7 +219,7 @@ def end_slide():
     d.text((W // 2, 880), "would you pick?", font=font(100), fill=WHITE, anchor="mm")
     d.text((W // 2, 1080), "Follow for new UK deals", font=font(60), fill=GOLD, anchor="mm")
     d.text((W // 2, 1160), "every day", font=font(60), fill=GOLD, anchor="mm")
-    d.text((W // 2, 1400), "All 5 links: dailyfindsuk.github.io", font=font(44, bold=False),
+    d.text((W // 2, 1400), f"All {n} links: dailyfindsuk.github.io", font=font(44, bold=False),
            fill=vm.SOFT, anchor="mm")
     return img.convert("RGB")
 
@@ -212,7 +228,7 @@ def make_slides(top, day, out=OUT):
     out.mkdir(parents=True, exist_ok=True)
     products = [vm.load_product(d["image"]) for d in top]
     slides = {"cover": cover(top, products, day), "cover_video": cover(top, products, day, video=True),
-              "end": end_slide()}
+              "end": end_slide(len(top))}
     for i, (d, p) in enumerate(zip(top, products), 1):
         slides[i] = item_slide(d, i, p)
     paths = {}
@@ -226,7 +242,8 @@ def make_slides(top, day, out=OUT):
 
 def make_video(paths, out_path):
     """Countdown: cover, #5 down to #1, then the end card. Hard cuts with a slow zoom."""
-    order = [("cover_video", 2.0)] + [(i, 2.3) for i in (5, 4, 3, 2, 1)] + [("end", 1.8)]
+    n = max(k for k in paths if isinstance(k, int))
+    order = [("cover_video", 2.0)] + [(i, 2.3) for i in range(n, 0, -1)] + [("end", 1.8)]
     seconds = sum(t for _, t in order)
     from music import music_for_video
     wav = music_for_video(int(seconds) + 1, out_path.with_suffix(".music.wav"), seed=7)
@@ -263,13 +280,13 @@ def lower_theme(day):
 
 
 def youtube_text(top, day):
-    title = f"Top 5 {theme_word(day)} this week ({day.day} {day:%b}) #Shorts"
+    title = f"Top {len(top)} {theme_word(day)} this week ({day.day} {day:%b}) #Shorts"
     lines = []
     for i, d in enumerate(top, 1):
         price = f"£{d['now']:.2f}" + (f" ({d.get('ref', 'was')} £{d['was']:.2f})" if d["discount"] else "")
         lines.append(f"#{i} {d['title']}: {price} at {d['store']}\n"
                      f"{dealbot.with_clickref(d['link'], 'youtube')}")
-    desc = (f"#ad Our Top 5 {lower_theme(day)} this week, prices checked {day.day} {day:%b}.\n\n"
+    desc = (f"#ad Our Top {len(top)} {lower_theme(day)} this week, prices checked {day.day} {day:%b}.\n\n"
             + "\n\n".join(lines)
             + f"\n\nAll our deals: {SITE}\n"
             "Prices can change at any time, so check before you buy. "
@@ -282,7 +299,7 @@ def caption(top, day):
     nums = ", ".join(str(d["number"]) for d in top)
     tags = "#christmasgifts #giftideas #ukdeals #top5 #dailyfindsuk" if christmas(day) \
         else "#ukdeals #top5 #dealsuk #bargains #dailyfindsuk"
-    return (f"Ad · Top 5 {lower_theme(day)} this week 🎁 Which one would you pick?\n"
+    return (f"Ad · Top {len(top)} {lower_theme(day)} this week 🎁 Which one would you pick?\n"
             f"👉 Website in our bio, search {nums}.\n"
             "Prices checked today and can change. We may earn a commission.\n\n" + tags)
 
@@ -290,7 +307,7 @@ def caption(top, day):
 def save_site(top, day):
     TOP5_FILE.write_text(json.dumps({
         "week": week_key(day), "made": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
-        "title": f"Top 5 {lower_theme(day)} this week",
+        "title": f"Top {len(top)} {lower_theme(day)} this week",
         "items": [{k: d[k] for k in ("number", "title", "store", "now", "was", "ref", "discount", "image", "link")
                    if k in d} for d in top]}, indent=1), encoding="utf-8")
 
@@ -302,11 +319,11 @@ def post_pin(cover_path, top, day, cfg):
         return "skipped (no board)"
     names = "; ".join(f"#{i} {d['title'][:40]}" for i, d in enumerate(top, 1))
     body = {"board_id": board,
-            "title": f"Top 5 {theme_word(day)} this week: best UK deals ({day.day} {day:%b})"[:100],
-            "description": (f"Our 5 best {lower_theme(day)} this week, prices checked {day.day} {day:%b}: "
+            "title": f"Top {len(top)} {theme_word(day)} this week: best UK deals ({day.day} {day:%b})"[:100],
+            "description": (f"Our {len(top)} best {lower_theme(day)} this week, prices checked {day.day} {day:%b}: "
                             f"{names}. Prices can change. #ad")[:500],
             "link": f"{SITE}/?utm_source=pinterest#top5",
-            "alt_text": f"Top 5 {lower_theme(day)} this week",
+            "alt_text": f"Top {len(top)} {lower_theme(day)} this week",
             "media_source": {"source_type": "image_base64", "content_type": "image/jpeg",
                              "data": base64.b64encode(Path(cover_path).read_bytes()).decode()}}
     return dealbot.pin_request("POST", "/pins", dealbot.pin_token(), json=body).get("id")
@@ -319,9 +336,12 @@ def run(cfg, state, dry_run=False):
     rows, used = dealbot.awin_all_rows({})
     by_pid = {(r.get("aw_product_id") or r.get("merchant_product_id")): r for r in rows}
     top = pick(by_pid)
-    if len(top) < 5:
-        print(f"Top 5 skipped: only {len(top)} deals qualify this week.")
+    if len(top) < 3:
+        print(f"Top 5 skipped: only {len(top)} strong deals this week (need 3).")
         return False
+    if len(top) < 5:
+        top = top[:3]
+        print("Only 3-4 strong deals, so this week is a Top 3.")
     for i, d in enumerate(top, 1):
         print(f"  #{i} {d['title'][:55]}  £{d['now']:.2f}  ({d['discount']}% off, {d['store']})")
     paths = make_slides(top, day)
