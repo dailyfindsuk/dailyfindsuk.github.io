@@ -1,6 +1,48 @@
 {
- "next_number": 538,
+ "next_number": 541,
  "deals": [
+  {
+   "number": 540,
+   "id": "awin:27900251927",
+   "title": "Cadbury Chocolate Selection Box Bar Post Box",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 12.99,
+   "was": 12.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/p/o/postal_box_10_bars_mob_opt_2.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=27900251927&a=3117788&m=736",
+   "posted": "2026-12-14T11:47+00:00"
+  },
+  {
+   "number": 539,
+   "id": "awin:g33330293702715",
+   "title": "Craft Buddy Happy Hydrangeas Forever Flowerz Bumper Kit",
+   "category": "Gift Ideas",
+   "store": "Craft Buddy Shop",
+   "now": 17.99,
+   "was": 17.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/products/505508_STANDARD__000_20191227-1_bb58eb78-aed3-4f6a-9b90-7f8803039208-861183.jpg?v=1707133275",
+   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fforever-flowerz-happy-hydrangeas-bumper-kit%3Fvariant%3D33330293702715",
+   "posted": "2026-12-14T11:47+00:00"
+  },
+  {
+   "number": 538,
+   "id": "awin:46424957176",
+   "title": "Rochas Mademoiselle In Black For Women - 50ml Eau De Parfum Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 24.95,
+   "was": 36.0,
+   "ref": "RRP",
+   "discount": 31,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1625066677-39320900.jpg&feedId=53233&k=c2711634a72ede85071267d6f1eef8e0a785d426",
+   "link": "https://www.awin1.com/pclick.php?p=46424957176&a=3117788&m=22373",
+   "posted": "2026-12-14T11:47+00:00"
+  },
   {
    "number": 537,
    "id": "awin:43529249600",
@@ -2058,48 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1759762576-22753800.jpg&feedId=53233&k=d86f6d4555e8b9b70d4d4b6e884fc4fb6f275868",
    "link": "https://www.awin1.com/pclick.php?p=37037387439&a=3117788&m=22373",
    "posted": "2026-12-02T19:47+00:00"
-  },
-  {
-   "number": 390,
-   "id": "awin:44069930906",
-   "title": "Joules Cabin Trolley Spinner Suitcase - Boat Club - City Toile",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 84.5,
-   "was": 169.0,
-   "ref": "RRP",
-   "discount": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-cabin-trolley-spinner-suitcase-boat-club-natural-blue-814720-5060388017163-68105937355133.jpg?v=1775632609",
-   "link": "https://www.awin1.com/pclick.php?p=44069930906&a=3117788&m=121020",
-   "posted": "2026-12-02T15:10+00:00"
-  },
-  {
-   "number": 389,
-   "id": "awin:40267777675",
-   "title": "Cadbury Daim & Dairy Milk Chocolate Selection Box 514g",
-   "category": "Christmas Gift Ideas",
-   "store": "Cadbury Gifts Direct",
-   "now": 12.0,
-   "was": 12.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/d/a/daim_selection-box_front.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=40267777675&a=3117788&m=736",
-   "posted": "2026-12-02T15:10+00:00"
-  },
-  {
-   "number": 388,
-   "id": "awin:42931846907",
-   "title": "Ettinger Magic Card Wallet - Sterling - Turquoise",
-   "category": "Gifts for Him",
-   "store": "Case Luggage",
-   "now": 94.0,
-   "was": 150.0,
-   "ref": "RRP",
-   "discount": 37,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/ettinger-magic-card-wallet-sterling-red-767101-5060487174132-67084776374653.jpg?v=1775635475",
-   "link": "https://www.awin1.com/pclick.php?p=42931846907&a=3117788&m=121020",
-   "posted": "2026-12-02T11:47+00:00"
   }
  ]
 }
