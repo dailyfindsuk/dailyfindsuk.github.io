@@ -1,6 +1,34 @@
 {
- "next_number": 553,
+ "next_number": 555,
  "deals": [
+  {
+   "number": 554,
+   "id": "awin:43879445950",
+   "title": "Serapian Washbag - Stepan Sustainable - Black Eclipse",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 315.0,
+   "was": 525.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/serapian-washbag-stepan-sustainable-black-eclipse-black-eclipse-800310-8052676018768-67086387380605.jpg?v=1775637431",
+   "link": "https://www.awin1.com/pclick.php?p=43879445950&a=3117788&m=121020",
+   "posted": "2026-12-15T14:05+00:00"
+  },
+  {
+   "number": 553,
+   "id": "awin:47114965834",
+   "title": "Hugo Boss Ma Vie 30ml EDP-S",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 17.5,
+   "was": 56.0,
+   "ref": "RRP",
+   "discount": 69,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796836589-22339200.png&feedId=53233&k=3deddb1a5ec2313df84016e163c70ce21c42b3a3",
+   "link": "https://www.awin1.com/pclick.php?p=47114965834&a=3117788&m=22373",
+   "posted": "2026-12-15T14:05+00:00"
+  },
   {
    "number": 552,
    "id": "awin:g55838334288251",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566234400-91186300.jpg&feedId=53233&k=4f3d6fe9cb3837abb516f441b0999d332c3f0d76",
    "link": "https://www.awin1.com/pclick.php?p=31481344749&a=3117788&m=22373",
    "posted": "2026-12-04T16:26+00:00"
-  },
-  {
-   "number": 404,
-   "id": "awin:45212390834",
-   "title": "KOORUI HKC CG345U",
-   "category": "Tech & Gadgets",
-   "store": "Stormforce Gaming",
-   "now": 179.99,
-   "was": 229.99,
-   "ref": "RRP",
-   "discount": 22,
-   "image": "https://www.stormforcegaming.co.uk/wp-content/uploads/2026/06/cg345u.png",
-   "link": "https://www.awin1.com/pclick.php?p=45212390834&a=3117788&m=24882",
-   "posted": "2026-12-04T10:42+00:00"
-  },
-  {
-   "number": 403,
-   "id": "awin:46388074694",
-   "title": "MeacoFan 1056 Air Circulator Remote Control",
-   "category": "Home & Kitchen",
-   "store": "Meaco UK",
-   "now": 19.99,
-   "was": 19.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/d01dcf01-ca2d-42ce-b9e0-d3e164272e63.jpg?v=1791536350",
-   "link": "https://www.awin1.com/pclick.php?p=46388074694&a=3117788&m=31711",
-   "posted": "2026-12-04T10:42+00:00"
   }
  ]
 }
