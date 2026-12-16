@@ -468,16 +468,14 @@
   "awin:g54979231416646",
   "awin:45990528411",
   "awin:46100038666",
-  "awin:g37994537123995"
+  "awin:g37994537123995",
+  "awin:g58205676011902",
+  "awin:46823318579",
+  "awin:45893989337"
  ],
- "next_category": 13,
- "last_post": "2026-12-16T09:31:29+00:00",
+ "next_category": 24,
+ "last_post": "2026-12-16T16:47:49+00:00",
  "videos": [
-  {
-   "t": "2026-12-09T16:49+00:00",
-   "title": "Kenneth Cole For Her - 100ml Eau De Parfum Spray",
-   "beauty": true
-  },
   {
    "t": "2026-12-09T19:49+00:00",
    "title": "Starlight Beds Hand Tufted Spring Mattress - 3ft Single Mattress (90cm x 190cm)",
@@ -671,6 +669,11 @@
   {
    "t": "2026-12-16T09:35+00:00",
    "title": "P.F. Candle Co. Amber And Moss",
+   "beauty": false
+  },
+  {
+   "t": "2026-12-16T16:51+00:00",
+   "title": "Fry's Collection Milk & Dark Chocolate Gift Bag",
    "beauty": false
   }
  ],
