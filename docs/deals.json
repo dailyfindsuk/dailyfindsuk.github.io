@@ -1,6 +1,48 @@
 {
- "next_number": 564,
+ "next_number": 567,
  "deals": [
+  {
+   "number": 566,
+   "id": "awin:g37994537123995",
+   "title": "P.F. Candle Co. Amber And Moss",
+   "category": "Home & Kitchen",
+   "store": "Candles Direct",
+   "now": 13.0,
+   "was": 13.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/P.F.-Candle-Co.-Amber-And-Moss-Incense-Sticks-1.jpg?v=1613685264",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fp-f-candle-co-amber-and-moss-incense-sticks%3Fvariant%3D37994537123995",
+   "posted": "2026-12-16T09:31+00:00"
+  },
+  {
+   "number": 565,
+   "id": "awin:46100038666",
+   "title": "Avant Skincare 3-Step Anti-Ageing Ritual Gift Set + Signature Bag",
+   "category": "Christmas Gift Ideas",
+   "store": "Avant Skincare",
+   "now": 199.0,
+   "was": 255.0,
+   "ref": "was",
+   "discount": 22,
+   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AVK343_Avant_-_Anti-Ageing_Ritual_679523393618_-_2_1.jpg?v=1796385141",
+   "link": "https://www.awin1.com/pclick.php?p=46100038666&a=3117788&m=19244",
+   "posted": "2026-12-16T09:31+00:00"
+  },
+  {
+   "number": 564,
+   "id": "awin:45990528411",
+   "title": "Clinique Happy for Men - 50ml Cologne Spray.",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 26.0,
+   "was": 44.0,
+   "ref": "RRP",
+   "discount": 41,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1678380968-24363200.jpg&feedId=53233&k=addb0b76051718dd8bd97388e05fc0564422fc37",
+   "link": "https://www.awin1.com/pclick.php?p=45990528411&a=3117788&m=22373",
+   "posted": "2026-12-16T09:31+00:00"
+  },
   {
    "number": 563,
    "id": "awin:g54979231416646",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/58_Savannah_Animals_Playset_All_No_Scene.jpg?v=1756409844",
    "link": "https://www.awin1.com/pclick.php?p=40224094154&a=3117788&m=101445",
    "posted": "2026-12-05T16:37+00:00"
-  },
-  {
-   "number": 416,
-   "id": "awin:42826099249",
-   "title": "Kate Spade Cherie Set 100ml EDP + 7.5ml EDP + 100ml BL",
-   "category": "Beauty & Fragrance",
-   "store": "Scentsational",
-   "now": 25.95,
-   "was": 85.0,
-   "ref": "RRP",
-   "discount": 69,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1760527931-69497500.png&feedId=53233&k=d75690d14162be2d4bde7f23cc03f4dc1ac016dd",
-   "link": "https://www.awin1.com/pclick.php?p=42826099249&a=3117788&m=22373",
-   "posted": "2026-12-05T11:47+00:00"
-  },
-  {
-   "number": 415,
-   "id": "awin:45009364880",
-   "title": "Dolce & Gabbana Devotion Women 50ml Eau De Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 55.95,
-   "was": 95.0,
-   "ref": "RRP",
-   "discount": 41,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1755695296-34819400.png&feedId=53233&k=5fbe50b9fad03e01cf9be4a9b23813136e752675",
-   "link": "https://www.awin1.com/pclick.php?p=45009364880&a=3117788&m=22373",
-   "posted": "2026-12-05T11:47+00:00"
-  },
-  {
-   "number": 414,
-   "id": "awin:g57697613971838",
-   "title": "Christmas Cats Crystal Art Decoration Kit",
-   "category": "Christmas Gift Ideas",
-   "store": "Craft Buddy Shop",
-   "now": 22.99,
-   "was": 22.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/files/Christmas-Cats-Crystal-Art-Decoration-Kit-christmas.png?v=1784823855",
-   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fchristmas-cats-crystal-art-decoration-kit%3Fvariant%3D57697613971838",
-   "posted": "2026-12-05T07:47+00:00"
   }
  ]
 }
