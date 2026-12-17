@@ -1,6 +1,48 @@
 {
- "next_number": 577,
+ "next_number": 580,
  "deals": [
+  {
+   "number": 579,
+   "id": "awin:27900252993",
+   "title": "Cadbury Christmas Chocolate Combination Hamper",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 20.0,
+   "was": 20.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/a/cadbury_christmas_combination_26_v1_1.webp",
+   "link": "https://www.awin1.com/pclick.php?p=27900252993&a=3117788&m=736",
+   "posted": "2026-12-17T11:47+00:00"
+  },
+  {
+   "number": 578,
+   "id": "awin:37706420542",
+   "title": "Flowers & Plants Co Peace Lily",
+   "category": "Home & Kitchen",
+   "store": "Flowers & Plants Co.",
+   "now": 19.99,
+   "was": 19.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/files/peace-lily-8241101.jpg?v=1775817255",
+   "link": "https://www.awin1.com/pclick.php?p=37706420542&a=3117788&m=20856",
+   "posted": "2026-12-17T11:47+00:00"
+  },
+  {
+   "number": 577,
+   "id": "awin:25867655795",
+   "title": "Baker Ross Metallic Corrugated Border Rolls (Pack of 5) Craft Supplies 5 assorted colours - Gold,  Silver, Blue, Red & Green",
+   "category": "Baby & Kids",
+   "store": "Baker Ross",
+   "now": 14.95,
+   "was": 14.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.bakerross.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fm%2Fe%2Fmetallic-corrugated-border-rolls-ag109z.jpg&feedId=40405&k=3a30b2de53782408140a90c58f1566545587a1db",
+   "link": "https://www.awin1.com/pclick.php?p=25867655795&a=3117788&m=1902",
+   "posted": "2026-12-17T11:47+00:00"
+  },
   {
    "number": 576,
    "id": "awin:46157669465",
@@ -2058,48 +2100,6 @@
    "image": "https://media.bunches.co.uk/products/h25112-1.jpg",
    "link": "https://www.awin1.com/pclick.php?p=42362753488&a=3117788&m=488",
    "posted": "2026-12-06T16:37+00:00"
-  },
-  {
-   "number": 429,
-   "id": "awin:40846894370",
-   "title": "Avant Skincare Full Neck Tightening\u202d \u202c&\u202d \u202cFirming Treatment",
-   "category": "Beauty & Fragrance",
-   "store": "Avant Skincare",
-   "now": 62.0,
-   "was": 89.0,
-   "ref": "was",
-   "discount": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV026-5060762540331-Full-Neck-Tightening-Firming-Treatment-35873e3a-6289-436b-a327-b0f7cdbde479-_1.jpg?v=1757927278",
-   "link": "https://www.awin1.com/pclick.php?p=40846894370&a=3117788&m=19244",
-   "posted": "2026-12-06T16:37+00:00"
-  },
-  {
-   "number": 428,
-   "id": "awin:46679488938",
-   "title": "Paco Rabanne Million Gold For Her Set 50ml EDP + 100ml BL",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 59.95,
-   "was": 99.5,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1793356125-88160500.png&feedId=53233&k=73a8e73e0bbc22b61b4aacecf853247c85725794",
-   "link": "https://www.awin1.com/pclick.php?p=46679488938&a=3117788&m=22373",
-   "posted": "2026-12-06T11:47+00:00"
-  },
-  {
-   "number": 427,
-   "id": "awin:43879445949",
-   "title": "Serapian Washbag - Stepan Sustainable - Ocean Blue Black",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 315.0,
-   "was": 525.0,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/serapian-washbag-stepan-sustainable-ocean-blue-black-ocean-blue-black-800327-8052676018904-67086384923005.jpg?v=1775637433",
-   "link": "https://www.awin1.com/pclick.php?p=43879445949&a=3117788&m=121020",
-   "posted": "2026-12-06T11:47+00:00"
   }
  ]
 }
