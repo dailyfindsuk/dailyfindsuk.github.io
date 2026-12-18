@@ -1,6 +1,34 @@
 {
- "next_number": 595,
+ "next_number": 597,
  "deals": [
+  {
+   "number": 596,
+   "id": "awin:47114963264",
+   "title": "Estee Lauder Modern Muse - 50ml Eau De Parfum Spray.",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 32.95,
+   "was": 85.0,
+   "ref": "RRP",
+   "discount": 61,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796894181-19989800.png&feedId=53233&k=cd1bc29b3bd90127880656277bc2c854f34da8a1",
+   "link": "https://www.awin1.com/pclick.php?p=47114963264&a=3117788&m=22373",
+   "posted": "2026-12-18T23:08+00:00"
+  },
+  {
+   "number": 595,
+   "id": "awin:27900252105",
+   "title": "Cadbury Large Christmas Chocolate Hamper",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 40.0,
+   "was": 40.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/a/cadbury_christmas_hamper_large_26_v1.webp",
+   "link": "https://www.awin1.com/pclick.php?p=27900252105&a=3117788&m=736",
+   "posted": "2026-12-18T23:08+00:00"
+  },
   {
    "number": 594,
    "id": "awin:47129713789",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.cadburygiftsdirect.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fc%2Fh%2Fchristmas_double_deck_thumbnail.webp&feedId=48599&k=a37841654f06902eb06644f3bf37f8c001c4bf35",
    "link": "https://www.awin1.com/pclick.php?p=46472966844&a=3117788&m=736",
    "posted": "2026-12-07T22:50+00:00"
-  },
-  {
-   "number": 446,
-   "id": "awin:g46082375352471",
-   "title": "Biotherm Women's 5 Piece Skincare Gift Set",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 33.02,
-   "was": 33.02,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10058636.jpg?v=1778082142",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fbiotherm-womens-5-piece-skincare-gift-set%3Fvariant%3D46082375352471",
-   "posted": "2026-12-07T19:48+00:00"
-  },
-  {
-   "number": 445,
-   "id": "awin:42931846956",
-   "title": "Bric's 82cm Spinner Suitcase - Amalfi - Black",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 285.0,
-   "was": 570.0,
-   "ref": "RRP",
-   "discount": 50,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/bric-s-82cm-spinner-suitcase-amalfi-basic-blue-751575-8016623103716-67084683215229.jpg?v=1775632580",
-   "link": "https://www.awin1.com/pclick.php?p=42931846956&a=3117788&m=121020",
-   "posted": "2026-12-07T19:48+00:00"
   }
  ]
 }
