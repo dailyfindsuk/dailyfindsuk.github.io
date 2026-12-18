@@ -1,6 +1,34 @@
 {
- "next_number": 587,
+ "next_number": 589,
  "deals": [
+  {
+   "number": 588,
+   "id": "awin:39112685415",
+   "title": "Vivanco PRO high Speed 2.5M HDMI Cable",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 19.95,
+   "was": 19.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=14652",
+   "link": "https://www.awin1.com/pclick.php?p=39112685415&a=3117788&m=3631",
+   "posted": "2026-12-18T07:48+00:00"
+  },
+  {
+   "number": 587,
+   "id": "awin:42931845114",
+   "title": "Samsonite 75cm Spinner Suitcase - Stackd - Navy",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 137.4,
+   "was": 229.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/samso_134640_navy1596_m.jpg?v=1774524365",
+   "link": "https://www.awin1.com/pclick.php?p=42931845114&a=3117788&m=121020",
+   "posted": "2026-12-18T07:48+00:00"
+  },
   {
    "number": 586,
    "id": "awin:47005665803",
@@ -2071,34 +2099,6 @@
    "discount": 0,
    "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/burberry-bu9365-chronograph-the-city-gun-metal-mens-watch-912954.jpg?v=1711821548",
    "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fburberry-bu9365-chronograph-the-city-gun-metal-mens-watch%3Fvariant%3D47944629616959",
-   "posted": "2026-12-07T07:47+00:00"
-  },
-  {
-   "number": 438,
-   "id": "awin:45145290415",
-   "title": "Chloe Chlo\u0082 Nomade Pour Femme - 20ml Eau de Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 19.95,
-   "was": 35.0,
-   "ref": "RRP",
-   "discount": 43,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1782721258-08963300.png&feedId=53233&k=53697f3654b89d2e2815514b964c774daa1b6a87",
-   "link": "https://www.awin1.com/pclick.php?p=45145290415&a=3117788&m=22373",
-   "posted": "2026-12-07T07:47+00:00"
-  },
-  {
-   "number": 437,
-   "id": "awin:37706420536",
-   "title": "Flowers & Plants Co Peach Melba",
-   "category": "Home & Kitchen",
-   "store": "Flowers & Plants Co.",
-   "now": 39.99,
-   "was": 39.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/products/peach-melba-8053441.jpg?v=1775817259",
-   "link": "https://www.awin1.com/pclick.php?p=37706420536&a=3117788&m=20856",
    "posted": "2026-12-07T07:47+00:00"
   }
  ]
