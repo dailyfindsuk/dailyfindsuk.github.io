@@ -492,16 +492,13 @@
   "awin:42931845114",
   "awin:39112685415",
   "awin:g54846557684091",
-  "awin:40319778115"
+  "awin:40319778115",
+  "awin:g39344959914155",
+  "awin:g42452717273303"
  ],
- "next_category": 24,
- "last_post": "2026-12-18T11:48:11+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-18T15:45:08+00:00",
  "videos": [
-  {
-   "t": "2026-12-11T07:49+00:00",
-   "title": "Craft Buddy Christmas Crystal Art Small LED Frame Set of 2",
-   "beauty": false
-  },
   {
    "t": "2026-12-11T10:57+00:00",
    "title": "REDISCOVERED BY SUSAN CAPLAN 1980s Vintage Dramatic Swarovski Collar Necklace",
@@ -696,7 +693,20 @@
    "t": "2026-12-18T11:52+00:00",
    "title": "Cadbury Large Family Sharing Chocolate Hamper",
    "beauty": false
+  },
+  {
+   "t": "2026-12-18T15:46+00:00",
+   "title": "Nomination Reindeer",
+   "beauty": false
   }
  ],
- "top5_week": "2026-W50"
+ "top5_week": "2026-W50",
+ "tiktok_log": [
+  {
+   "t": "2026-12-18T15:46+00:00",
+   "number": 591,
+   "title": "Nomination Reindeer",
+   "result": "v_inbox_file~v2.7720670797257705494 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  }
+ ]
 }
