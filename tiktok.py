@@ -106,7 +106,7 @@ def _upload_and_wait(tok, endpoint, body, path, done_states):
                                    f"video was {size / 1048576:.1f} MB")
             time.sleep(5 * attempt)
     pid = data["publish_id"]
-    for _ in range(30):                             # wait up to ~2.5 minutes
+    for _ in range(60):                             # wait up to ~5 minutes
         time.sleep(5)
         s = requests.post(f"{API}/post/publish/status/fetch/", headers=_headers(tok),
                           json={"publish_id": pid}, timeout=30)

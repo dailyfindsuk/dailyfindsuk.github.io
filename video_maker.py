@@ -240,21 +240,26 @@ def fit_font(d, text, max_w, start=120, low=60):
 
 
 def hook_overlay(t, deal):
-    """Big hook text that pops in from the very first frame and clears by 1.8s."""
-    if t >= 1.8:
+    """Big hook text that pops in from the very first frame and snaps away by 1.6s.
+    Kept narrow and left of centre so TikTok's side buttons never cover it."""
+    if t >= 1.6:
         return None
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    alpha = 1.0 if t < 1.45 else 1.0 - (t - 1.45) / 0.35
-    scale = 0.8 + 0.2 * pop(t / 0.4)
+    if t < 1.4:
+        scale, alpha = 0.8 + 0.2 * pop(t / 0.4), 1.0
+    else:                                   # quick shrink-out, no slow see-through fade
+        k = (t - 1.4) / 0.2
+        scale, alpha = 1.0 - 0.3 * k, 1.0 - k
     text = big_hook(deal)
-    f = fit_font(d, text, int((W - 120) * scale), start=int(118 * scale))
+    max_w = 800
+    f = fit_font(d, text, int(max_w * scale), start=int(110 * scale), low=40)
     tw = text_w(d, text, f)
-    cy = 640
-    pad = 34
-    d.rounded_rectangle([W // 2 - tw // 2 - pad, cy - 85, W // 2 + tw // 2 + pad, cy + 85], 40,
-                        fill=(12, 12, 12, int(215 * alpha)))
-    d.text((W // 2, cy), text, font=f, fill=GOLD + (int(255 * alpha),), anchor="mm")
+    cx, cy = 470, 640                       # TikTok's button rail sits on the right
+    pad = 30
+    d.rounded_rectangle([cx - tw // 2 - pad, cy - 80, cx + tw // 2 + pad, cy + 80], 40,
+                        fill=(12, 12, 12, int(235 * alpha)))
+    d.text((cx, cy), text, font=f, fill=GOLD + (int(255 * alpha),), anchor="mm")
     return layer
 
 

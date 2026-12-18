@@ -1184,6 +1184,7 @@ def cmd_run(cfg, dry_run, count=None):
             retry_tiktok(state)
         except Exception as e:
             print(f"TikTok retry skipped: {e}")
+        save_tiktok_log(state)
         save_state(state)
     deals = find_deals(cfg, state, count or cfg.get("pins_per_run", 1))
     if not deals:
@@ -1244,6 +1245,7 @@ def cmd_run(cfg, dry_run, count=None):
             log_video(state, video)
         else:
             print("No deal this run suits a video (beds, repeats), so no video this time.")
+        save_tiktok_log(state)
         save_state(state)
 
 
@@ -1320,11 +1322,31 @@ def post_videos(deal):
     if tt:
         try:
             import tiktok
-            print(f"Posted TikTok {tiktok.post_video(path, instagram_caption(deal))}")
+            res = tiktok.post_video(path, instagram_caption(deal))
+            print(f"Posted TikTok {res}")
+            _tt_note(deal, res)
+            if "still processing" in res:     # never confirmed by TikTok: try again next run
+                return False
         except Exception as e:
             print(f"TikTok skipped: {e}")
+            _tt_note(deal, f"FAILED: {e}")
             return False
     return True
+
+
+TIKTOK_LOG = []   # what happened to each TikTok send this run; saved in state for checking
+
+
+def _tt_note(deal, result):
+    TIKTOK_LOG.append({"t": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"),
+                       "number": deal.get("number"), "title": (deal.get("title") or "")[:50],
+                       "result": str(result)[:300]})
+
+
+def save_tiktok_log(state):
+    if TIKTOK_LOG:
+        state["tiktok_log"] = (state.get("tiktok_log", []) + TIKTOK_LOG)[-25:]
+        TIKTOK_LOG.clear()
 
 
 RETRY_KEYS = ("id", "number", "title", "now", "was", "discount", "image", "store", "link", "ref", "brand")
@@ -1357,9 +1379,14 @@ def retry_tiktok(state):
         try:
             path = ROOT / "videos" / f"retry-{item.get('number', 'deal')}.mp4"
             video_maker.make_video(item, path)
-            print(f"TikTok retry sent #{item.get('number')}: {tiktok.post_video(path, instagram_caption(item))}")
+            res = tiktok.post_video(path, instagram_caption(item))
+            print(f"TikTok retry sent #{item.get('number')}: {res}")
+            _tt_note(item, f"RETRY {res}")
+            if "still processing" in res:
+                raise RuntimeError("still processing")
         except Exception as e:
             print(f"TikTok retry #{item.get('number')} failed again: {e}")
+            _tt_note(item, f"RETRY FAILED: {e}")
             item["tries"] = item.get("tries", 0) + 1
             keep.append(item)
     state["tiktok_retry"] = keep
