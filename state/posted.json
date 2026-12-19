@@ -498,16 +498,13 @@
   "awin:g47911896383807",
   "awin:47129713789",
   "awin:27900252105",
-  "awin:47114963264"
+  "awin:47114963264",
+  "awin:42931845316",
+  "awin:40224094174"
  ],
- "next_category": 7,
- "last_post": "2026-12-18T23:08:34+00:00",
+ "next_category": 11,
+ "last_post": "2026-12-19T07:47:45+00:00",
  "videos": [
-  {
-   "t": "2026-12-11T19:49+00:00",
-   "title": "French Avenue Vulcan Baie 100ml EDP-S",
-   "beauty": true
-  },
   {
    "t": "2026-12-12T00:52+00:00",
    "title": "Cadbury Giant Christmas Selection Box",
@@ -702,6 +699,11 @@
    "t": "2026-12-18T23:10+00:00",
    "title": "Cadbury Large Christmas Chocolate Hamper",
    "beauty": false
+  },
+  {
+   "t": "2026-12-19T07:49+00:00",
+   "title": "Sara Miller Mini Backpack - Midnight Leopard",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -723,6 +725,12 @@
    "number": 595,
    "title": "Cadbury Large Christmas Chocolate Hamper",
    "result": "v_inbox_file~v2.7720784724485998614 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-19T07:49+00:00",
+   "number": 597,
+   "title": "Sara Miller Mini Backpack - Midnight Leopard",
+   "result": "v_inbox_file~v2.7720918512348203030 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ]
 }
