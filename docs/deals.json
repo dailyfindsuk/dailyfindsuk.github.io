@@ -1,6 +1,34 @@
 {
- "next_number": 604,
+ "next_number": 606,
  "deals": [
+  {
+   "number": 605,
+   "id": "awin:g46710912323",
+   "title": "1980s Vintage Monet Butterfly Brooch",
+   "category": "Gift Ideas",
+   "store": "Susan Caplan",
+   "now": 95.0,
+   "was": 95.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/1011/7126/products/WPN000461b.jpg?v=1571439197",
+   "link": "https://www.awin1.com/cread.php?awinmid=128663&awinaffid=3117788&ued=https%3A%2F%2Fsusancaplan.co.uk%2Fproducts%2F1970s-vintage-monet-butterfly-brooch-1%3Fvariant%3D46710912323",
+   "posted": "2026-12-19T19:48+00:00"
+  },
+  {
+   "number": 604,
+   "id": "awin:35808391706",
+   "title": "Louis Cardin Compassion For Women - 90ml Eau de Parfum",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 24.95,
+   "was": 38.0,
+   "ref": "RRP",
+   "discount": 34,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695741415-35229100.jpg&feedId=53233&k=3e2fd9a7fc373c8c27079d5c4af14fd8cb7e1cbf",
+   "link": "https://www.awin1.com/pclick.php?p=35808391706&a=3117788&m=22373",
+   "posted": "2026-12-19T19:48+00:00"
+  },
   {
    "number": 603,
    "id": "awin:46786096486",
@@ -2072,34 +2100,6 @@
    "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/d/e/deluxe_chocolate_hamper_18_aug26_op2.webp",
    "link": "https://www.awin1.com/pclick.php?p=34992637395&a=3117788&m=736",
    "posted": "2026-12-08T16:47+00:00"
-  },
-  {
-   "number": 455,
-   "id": "awin:44466866186",
-   "title": "Yvonne Ellen Round Coin Purse - Lilac Ciao",
-   "category": "Gifts for Her",
-   "store": "Case Luggage",
-   "now": 17.5,
-   "was": 25.0,
-   "ref": "RRP",
-   "discount": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Yvonne_Ellen_YEP1003-007_lilac_ciao_m.jpg?v=1773405168",
-   "link": "https://www.awin1.com/pclick.php?p=44466866186&a=3117788&m=121020",
-   "posted": "2026-12-08T16:47+00:00"
-  },
-  {
-   "number": 454,
-   "id": "awin:g37994561274011",
-   "title": "P.F. Candle Co. Teakwood And Tobacco",
-   "category": "Home & Kitchen",
-   "store": "Candles Direct",
-   "now": 24.0,
-   "was": 24.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/P.F.-Candle-Co.-Teakwood-And-Tobacco-Large-Room-And-Linen-Spray-1.jpg?v=1613685439",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fp-f-candle-co-teakwood-and-tobacco-large-room-and-linen-spray%3Fvariant%3D37994561274011",
-   "posted": "2026-12-08T11:47+00:00"
   }
  ]
 }
