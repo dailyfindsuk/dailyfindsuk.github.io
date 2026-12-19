@@ -1,6 +1,34 @@
 {
- "next_number": 599,
+ "next_number": 601,
  "deals": [
+  {
+   "number": 600,
+   "id": "awin:47184947705",
+   "title": "Collection Prestige Rose Bouquet No.5 50ml Extrait de Parfum",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 23.5,
+   "was": 45.0,
+   "ref": "RRP",
+   "discount": 48,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1787661418-75690400.png&feedId=53233&k=c8830b6760923aa378e16db17b9fb1f91c58ee01",
+   "link": "https://www.awin1.com/pclick.php?p=47184947705&a=3117788&m=22373",
+   "posted": "2026-12-19T11:47+00:00"
+  },
+  {
+   "number": 599,
+   "id": "awin:41751799251",
+   "title": "Meaco (U.K.) Limited MeacoDry Arete One 25L Dehumidifier / Air Purifier",
+   "category": "Home & Kitchen",
+   "store": "Meaco UK",
+   "now": 299.99,
+   "was": 299.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/1_AreteOne25L_WP_2034x2034_2d39cf23-c611-4b49-8618-3606a4092d99.png?v=1791988818",
+   "link": "https://www.awin1.com/pclick.php?p=41751799251&a=3117788&m=31711",
+   "posted": "2026-12-19T11:47+00:00"
+  },
   {
    "number": 598,
    "id": "awin:40224094174",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566232834-67761100.jpg&feedId=53233&k=80850f04204027f19a92051a0f6208875dc934a0",
    "link": "https://www.awin1.com/pclick.php?p=45865083788&a=3117788&m=22373",
    "posted": "2026-12-08T06:08+00:00"
-  },
-  {
-   "number": 450,
-   "id": "awin:g54979234562374",
-   "title": "Emporio Armani Mario AR70002 Men's Watch \u2013 43mm Black Dial Ceramic",
-   "category": "Gift Ideas",
-   "store": "Watch Enclave",
-   "now": 175.2,
-   "was": 175.2,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0955/5027/5910/files/emporio-armani-mario-chronograph-quartz-mens-watch-ar70002-7497852.webp?v=1779098570",
-   "link": "https://www.awin1.com/cread.php?awinmid=122382&awinaffid=3117788&ued=https%3A%2F%2Fwatchenclave.co.uk%2Fproducts%2Femporio-armani-ar70002%3Fvariant%3D54979234562374",
-   "posted": "2026-12-08T02:57+00:00"
-  },
-  {
-   "number": 449,
-   "id": "awin:42739083705",
-   "title": "Stila Gift of Grace Liquid Eyeliner and Make Up Perfecter Set",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 19.5,
-   "was": 30.0,
-   "ref": "RRP",
-   "discount": 35,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695740322-64554500.jpg&feedId=53233&k=60fdd3b919bb8e7df9dc865134ce901130b7d0a1",
-   "link": "https://www.awin1.com/pclick.php?p=42739083705&a=3117788&m=22373",
-   "posted": "2026-12-08T02:57+00:00"
   }
  ]
 }

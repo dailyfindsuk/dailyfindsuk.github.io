@@ -500,16 +500,13 @@
   "awin:27900252105",
   "awin:47114963264",
   "awin:42931845316",
-  "awin:40224094174"
+  "awin:40224094174",
+  "awin:41751799251",
+  "awin:47184947705"
  ],
- "next_category": 11,
- "last_post": "2026-12-19T07:47:45+00:00",
+ "next_category": 17,
+ "last_post": "2026-12-19T11:47:52+00:00",
  "videos": [
-  {
-   "t": "2026-12-12T00:52+00:00",
-   "title": "Cadbury Giant Christmas Selection Box",
-   "beauty": false
-  },
   {
    "t": "2026-12-12T04:33+00:00",
    "title": "Hugo Boss 1513755 Hero Men's Watch",
@@ -704,6 +701,11 @@
    "t": "2026-12-19T07:49+00:00",
    "title": "Sara Miller Mini Backpack - Midnight Leopard",
    "beauty": false
+  },
+  {
+   "t": "2026-12-19T11:49+00:00",
+   "title": "Meaco (U.K.) Limited MeacoDry Arete One 25L Dehumidifier / Air Purifier",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -731,6 +733,12 @@
    "number": 597,
    "title": "Sara Miller Mini Backpack - Midnight Leopard",
    "result": "v_inbox_file~v2.7720918512348203030 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-19T11:49+00:00",
+   "number": 599,
+   "title": "Meaco (U.K.) Limited MeacoDry Arete One 25L Dehumi",
+   "result": "v_inbox_file~v2.7720980665008719894 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ]
 }
