@@ -502,16 +502,14 @@
   "awin:42931845316",
   "awin:40224094174",
   "awin:41751799251",
-  "awin:47184947705"
+  "awin:47184947705",
+  "awin:g55793057300807",
+  "awin:43304773995",
+  "awin:46786096486"
  ],
- "next_category": 17,
- "last_post": "2026-12-19T11:47:52+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-19T14:58:47+00:00",
  "videos": [
-  {
-   "t": "2026-12-12T04:33+00:00",
-   "title": "Hugo Boss 1513755 Hero Men's Watch",
-   "beauty": false
-  },
   {
    "t": "2026-12-12T07:49+00:00",
    "title": "Vivanco 3m 8K Ultra HD High Speed HDMI Cable",
@@ -706,6 +704,11 @@
    "t": "2026-12-19T11:49+00:00",
    "title": "Meaco (U.K.) Limited MeacoDry Arete One 25L Dehumidifier / Air Purifier",
    "beauty": false
+  },
+  {
+   "t": "2026-12-19T14:59+00:00",
+   "title": "Sony Wireless Neckband Speaker - Black",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -739,6 +742,32 @@
    "number": 599,
    "title": "Meaco (U.K.) Limited MeacoDry Arete One 25L Dehumi",
    "result": "v_inbox_file~v2.7720980665008719894 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-19T14:59+00:00",
+   "number": 603,
+   "title": "Sony Wireless Neckband Speaker - Black",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261219145959516B35D9A1098FAD0567\"}}"
+  }
+ ],
+ "tiktok_retry": [
+  {
+   "id": "awin:46786096486",
+   "number": 603,
+   "title": "Sony Wireless Neckband Speaker - Black",
+   "now": 179.97,
+   "was": 179.97,
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=5661",
+   "store": "PRC Direct",
+   "link": "https://www.awin1.com/pclick.php?p=46786096486&a=3117788&m=3631",
+   "ref": "RRP",
+   "brand": "Sony",
+   "category": {
+    "name": "Home & Kitchen"
+   },
+   "queued": "2026-12-19T14:59+00:00",
+   "tries": 0
   }
  ]
 }
