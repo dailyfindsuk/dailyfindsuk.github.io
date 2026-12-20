@@ -514,16 +514,13 @@
   "awin:46781974893",
   "awin:39112684508",
   "awin:47184947850",
-  "awin:g43139020521643"
+  "awin:g43139020521643",
+  "awin:42931845781",
+  "awin:38446312979"
  ],
- "next_category": 19,
- "last_post": "2026-12-20T11:47:51+00:00",
+ "next_category": 23,
+ "last_post": "2026-12-20T15:14:35+00:00",
  "videos": [
-  {
-   "t": "2026-12-12T23:25+00:00",
-   "title": "Givenchy Amarige Pour Femme - 100ml Eau De Toilette Spray",
-   "beauty": true
-  },
   {
    "t": "2026-12-13T03:23+00:00",
    "title": "The Sleep People Standard Divan Base | Choose your Draws and Headboard - 2ft6 Small Single Bed (75cm x 190cm) / No Drawers / Plain",
@@ -718,6 +715,11 @@
    "t": "2026-12-20T11:49+00:00",
    "title": "Pandora Silver Double Candy Cane Heart Christmas Dangle Charm",
    "beauty": false
+  },
+  {
+   "t": "2026-12-20T15:15+00:00",
+   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / Navy",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -793,7 +795,32 @@
    "number": 612,
    "title": "Pandora Silver Double Candy Cane Heart Christmas D",
    "result": "v_inbox_file~v2.7721351756751325206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-20T15:15+00:00",
+   "number": 613,
+   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / N",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612201515441C3588CDFBE58AD92E61\"}}"
   }
  ],
- "tiktok_retry": []
+ "tiktok_retry": [
+  {
+   "id": "awin:42931845781",
+   "number": 613,
+   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / Navy",
+   "now": 299.4,
+   "was": 499.0,
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/delsey-82cm-spinner-suitcase-cadence-ivory-navy-818773-3219110548181-67087193833853.jpg?v=1775633337",
+   "store": "Case Luggage",
+   "link": "https://www.awin1.com/pclick.php?p=42931845781&a=3117788&m=121020",
+   "ref": "RRP",
+   "brand": "Delsey",
+   "category": {
+    "name": "Camping & Travel"
+   },
+   "queued": "2026-12-20T15:15+00:00",
+   "tries": 0
+  }
+ ]
 }
