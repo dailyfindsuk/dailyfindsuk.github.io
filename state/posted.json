@@ -509,16 +509,14 @@
   "awin:35808391706",
   "awin:g46710912323",
   "awin:35936703620",
-  "awin:43621260361"
+  "awin:43621260361",
+  "awin:35959235027",
+  "awin:46781974893",
+  "awin:39112684508"
  ],
- "next_category": 6,
- "last_post": "2026-12-19T22:36:00+00:00",
+ "next_category": 13,
+ "last_post": "2026-12-20T07:48:33+00:00",
  "videos": [
-  {
-   "t": "2026-12-12T16:49+00:00",
-   "title": "Playpress Shaun The Sheep Playset",
-   "beauty": false
-  },
   {
    "t": "2026-12-12T19:49+00:00",
    "title": "Bad Shirt Club I Was So Good Santa Came Twice Funny Christmas Jumper - Maroon / S",
@@ -713,6 +711,11 @@
    "t": "2026-12-19T22:37+00:00",
    "title": "Ralph Lauren Polo Cologne - 59ml Cologne Intense Spray",
    "beauty": true
+  },
+  {
+   "t": "2026-12-20T07:51+00:00",
+   "title": "Alphason Audio Visual Stand For TVs Up To 60``, Black Finish",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -770,26 +773,19 @@
    "number": 606,
    "title": "Ralph Lauren Polo Cologne - 59ml Cologne Intense S",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261219223711197C3C59654CDE508150\"}}"
+  },
+  {
+   "t": "2026-12-20T07:48+00:00",
+   "number": 606,
+   "title": "Ralph Lauren Polo Cologne - 59ml Cologne Intense S",
+   "result": "RETRY v_inbox_file~v2.7721289268966017046 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-20T07:51+00:00",
+   "number": 610,
+   "title": "Alphason Audio Visual Stand For TVs Up To 60``, Bl",
+   "result": "v_inbox_file~v2.7721289615684077590 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
- "tiktok_retry": [
-  {
-   "id": "awin:35936703620",
-   "number": 606,
-   "title": "Ralph Lauren Polo Cologne - 59ml Cologne Intense Spray",
-   "now": 45.15,
-   "was": 65.0,
-   "discount": 31,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1655302092-69286600.jpg&feedId=53233&k=e60eaa787ff90b81f142733d3ffefb9191074a7d",
-   "store": "Scentsational",
-   "link": "https://www.awin1.com/pclick.php?p=35936703620&a=3117788&m=22373",
-   "ref": "RRP",
-   "brand": "Ralph Lauren",
-   "category": {
-    "name": "Gifts for Him"
-   },
-   "queued": "2026-12-19T22:37+00:00",
-   "tries": 0
-  }
- ]
+ "tiktok_retry": []
 }
