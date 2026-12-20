@@ -516,16 +516,13 @@
   "awin:47184947850",
   "awin:g43139020521643",
   "awin:42931845781",
-  "awin:38446312979"
+  "awin:38446312979",
+  "awin:g43319331782807",
+  "awin:g41465386500155"
  ],
- "next_category": 23,
- "last_post": "2026-12-20T15:14:35+00:00",
+ "next_category": 0,
+ "last_post": "2026-12-20T19:47:59+00:00",
  "videos": [
-  {
-   "t": "2026-12-13T03:23+00:00",
-   "title": "The Sleep People Standard Divan Base | Choose your Draws and Headboard - 2ft6 Small Single Bed (75cm x 190cm) / No Drawers / Plain",
-   "beauty": false
-  },
   {
    "t": "2026-12-13T06:40+00:00",
    "title": "Delsey 76cm Expandable Spinner Suitcase - Shadow - Marina",
@@ -720,6 +717,11 @@
    "t": "2026-12-20T15:15+00:00",
    "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / Navy",
    "beauty": false
+  },
+  {
+   "t": "2026-12-20T19:49+00:00",
+   "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10ml + Born Lovely EDP 50ml & 10ml",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50",
@@ -801,6 +803,18 @@
    "number": 613,
    "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / N",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612201515441C3588CDFBE58AD92E61\"}}"
+  },
+  {
+   "t": "2026-12-20T19:47+00:00",
+   "number": 613,
+   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / N",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122019474581D466315AA6F1FDBBE9\"}}"
+  },
+  {
+   "t": "2026-12-20T19:49+00:00",
+   "number": 615,
+   "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10",
+   "result": "v_inbox_file~v2.7721473478251268118 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": [
@@ -820,7 +834,7 @@
     "name": "Camping & Travel"
    },
    "queued": "2026-12-20T15:15+00:00",
-   "tries": 0
+   "tries": 1
   }
  ]
 }
