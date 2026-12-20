@@ -518,16 +518,14 @@
   "awin:42931845781",
   "awin:38446312979",
   "awin:g43319331782807",
-  "awin:g41465386500155"
+  "awin:g41465386500155",
+  "awin:g41950117331125",
+  "awin:g57637219205504",
+  "awin:27900253333"
  ],
- "next_category": 0,
- "last_post": "2026-12-20T19:47:59+00:00",
+ "next_category": 6,
+ "last_post": "2026-12-20T22:54:44+00:00",
  "videos": [
-  {
-   "t": "2026-12-13T06:40+00:00",
-   "title": "Delsey 76cm Expandable Spinner Suitcase - Shadow - Marina",
-   "beauty": false
-  },
   {
    "t": "2026-12-13T11:49+00:00",
    "title": "Cadbury Christmas Chocolate Buttons Tube 72g (Box of 15)",
@@ -722,6 +720,11 @@
    "t": "2026-12-20T19:49+00:00",
    "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10ml + Born Lovely EDP 50ml & 10ml",
    "beauty": true
+  },
+  {
+   "t": "2026-12-20T22:56+00:00",
+   "title": "Cadbury I Love You Large Chocolate Gift Box",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -815,26 +818,38 @@
    "number": 615,
    "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10",
    "result": "v_inbox_file~v2.7721473478251268118 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-20T22:54+00:00",
+   "number": 613,
+   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / N",
+   "result": "RETRY v_inbox_file~v2.7721522661611882518 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-20T22:56+00:00",
+   "number": 619,
+   "title": "Cadbury I Love You Large Chocolate Gift Box",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261220225604EA463FF1A74DBF3ADD55\"}}"
   }
  ],
  "tiktok_retry": [
   {
-   "id": "awin:42931845781",
-   "number": 613,
-   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / Navy",
-   "now": 299.4,
-   "was": 499.0,
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/delsey-82cm-spinner-suitcase-cadence-ivory-navy-818773-3219110548181-67087193833853.jpg?v=1775633337",
-   "store": "Case Luggage",
-   "link": "https://www.awin1.com/pclick.php?p=42931845781&a=3117788&m=121020",
+   "id": "awin:27900253333",
+   "number": 619,
+   "title": "Cadbury I Love You Large Chocolate Gift Box",
+   "now": 20.0,
+   "was": 20.0,
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/z/c/zcgen20_-_i_love_you_cadbury_large_chocolate_gift_box.webp",
+   "store": "Cadbury Gifts Direct",
+   "link": "https://www.awin1.com/pclick.php?p=27900253333&a=3117788&m=736",
    "ref": "RRP",
-   "brand": "Delsey",
+   "brand": "",
    "category": {
-    "name": "Camping & Travel"
+    "name": "Christmas Gift Ideas"
    },
-   "queued": "2026-12-20T15:15+00:00",
-   "tries": 1
+   "queued": "2026-12-20T22:56+00:00",
+   "tries": 0
   }
  ]
 }

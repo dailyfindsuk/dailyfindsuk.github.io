@@ -1,6 +1,48 @@
 {
- "next_number": 617,
+ "next_number": 620,
  "deals": [
+  {
+   "number": 619,
+   "id": "awin:27900253333",
+   "title": "Cadbury I Love You Large Chocolate Gift Box",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 20.0,
+   "was": 20.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/z/c/zcgen20_-_i_love_you_cadbury_large_chocolate_gift_box.webp",
+   "link": "https://www.awin1.com/pclick.php?p=27900253333&a=3117788&m=736",
+   "posted": "2026-12-20T22:54+00:00"
+  },
+  {
+   "number": 618,
+   "id": "awin:g57637219205504",
+   "title": "Craftiosity The Sashiko Pincushion Craft Kit",
+   "category": "Gift Ideas",
+   "store": "Craftiosity",
+   "now": 26.95,
+   "was": 26.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/Sashiko_Pin_Cushions_1.png?v=1790774063",
+   "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Fthe-sashiko-pincushion-craft-kit%3Fvariant%3D57637219205504",
+   "posted": "2026-12-20T22:54+00:00"
+  },
+  {
+   "number": 617,
+   "id": "awin:g41950117331125",
+   "title": "Starlight Beds Spring and Memory Foam Mattress - 4ft Small Double Mattress (120cm x 190cm)",
+   "category": "Home & Kitchen",
+   "store": "The Sleep People",
+   "now": 79.19,
+   "was": 79.19,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0509/7337/6693/files/1123Debs.jpg?v=1728641536",
+   "link": "https://www.awin1.com/cread.php?awinmid=122648&awinaffid=3117788&ued=https%3A%2F%2Fwww.thesleeppeople.co.uk%2Fproducts%2Fstarlight-beds-spring-and-memory-foam-deluxe-finish-1123%3Fvariant%3D41950117331125",
+   "posted": "2026-12-20T22:54+00:00"
+  },
   {
    "number": 616,
    "id": "awin:g41465386500155",
@@ -2058,48 +2100,6 @@
    "image": "https://media.bunches.co.uk/products/xcnd24-1.jpg",
    "link": "https://www.awin1.com/pclick.php?p=46205562780&a=3117788&m=488",
    "posted": "2026-12-09T19:47+00:00"
-  },
-  {
-   "number": 469,
-   "id": "awin:43879445941",
-   "title": "Serapian Washbag - Evolution - Black Eclipse",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 330.0,
-   "was": 550.0,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/serapian-washbag-evolution-black-eclipse-770415-8052676026107-67086375715197.jpg?v=1775637437",
-   "link": "https://www.awin1.com/pclick.php?p=43879445941&a=3117788&m=121020",
-   "posted": "2026-12-09T19:47+00:00"
-  },
-  {
-   "number": 468,
-   "id": "awin:g55793056448839",
-   "title": "Bad Shirt Club I Was So Good Santa Came Twice Funny Christmas Jumper - Charcoal / S",
-   "category": "Christmas Gift Ideas",
-   "store": "Bad Shirt Club",
-   "now": 29.99,
-   "was": 29.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0900/7084/3719/files/i-was-so-good-santa-came-twice-funny-christmas-jumper-charcoal.jpg?v=1794504798",
-   "link": "https://www.awin1.com/cread.php?awinmid=66586&awinaffid=3117788&ued=https%3A%2F%2Fbadshirt.club%2Fproducts%2Fi-was-so-good-santa-came-twice-funny-christmas-jumper%3Fvariant%3D55793056448839",
-   "posted": "2026-12-09T16:47+00:00"
-  },
-  {
-   "number": 467,
-   "id": "awin:30630809639",
-   "title": "Kenneth Cole For Her - 100ml Eau De Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 28.5,
-   "was": 39.0,
-   "ref": "RRP",
-   "discount": 27,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695051154-61826200.jpg&feedId=53233&k=2df6bbd1ba89bd99c1ef283726d8e491b0f6b124",
-   "link": "https://www.awin1.com/pclick.php?p=30630809639&a=3117788&m=22373",
-   "posted": "2026-12-09T16:47+00:00"
   }
  ]
 }
