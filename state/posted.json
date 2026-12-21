@@ -523,16 +523,13 @@
   "awin:g57637219205504",
   "awin:27900253333",
   "awin:44331691818",
-  "awin:42931846555"
+  "awin:42931846555",
+  "awin:43958134498",
+  "awin:g43720073511063"
  ],
- "next_category": 9,
- "last_post": "2026-12-21T07:48:52+00:00",
+ "next_category": 18,
+ "last_post": "2026-12-21T11:48:10+00:00",
  "videos": [
-  {
-   "t": "2026-12-13T16:49+00:00",
-   "title": "Geepas 3-In-1 White Automatic Electric Rice Cooker and Steamer 0.6L",
-   "beauty": false
-  },
   {
    "t": "2026-12-13T19:48+00:00",
    "title": "Davidoff Cool Water for Men 200ml EDT-S",
@@ -727,6 +724,11 @@
    "t": "2026-12-21T07:50+00:00",
    "title": "Revlon Equave Summer Gift Set - Hydro Detangling Conditioner 200ml & Sun Protection Conditioner 100ml",
    "beauty": false
+  },
+  {
+   "t": "2026-12-21T11:49+00:00",
+   "title": "Geepas 1.2L Two-Speed Food Processor & Mini Chopper 400W",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -844,6 +846,12 @@
    "number": 620,
    "title": "Revlon Equave Summer Gift Set - Hydro Detangling C",
    "result": "v_inbox_file~v2.7721660914650335254 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-21T11:49+00:00",
+   "number": 622,
+   "title": "Geepas 1.2L Two-Speed Food Processor & Mini Choppe",
+   "result": "v_inbox_file~v2.7721722840021649430 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
