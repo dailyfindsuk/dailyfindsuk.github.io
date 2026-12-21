@@ -1,6 +1,34 @@
 {
- "next_number": 626,
+ "next_number": 628,
  "deals": [
+  {
+   "number": 627,
+   "id": "awin:37706420551",
+   "title": "Flowers & Plants Co Kentia Palm In a Pot",
+   "category": "Gift Ideas",
+   "store": "Flowers & Plants Co.",
+   "now": 39.99,
+   "was": 39.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/products/kentia-palm-in-a-pot-4528788.jpg?v=1775817203",
+   "link": "https://www.awin1.com/pclick.php?p=37706420551&a=3117788&m=20856",
+   "posted": "2026-12-21T19:48+00:00"
+  },
+  {
+   "number": 626,
+   "id": "awin:g37994553147547",
+   "title": "P.F. Candle Co. Sandalwood Rose",
+   "category": "Home & Kitchen",
+   "store": "Candles Direct",
+   "now": 28.0,
+   "was": 28.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/P.F.-Candle-Co.-Sandalwood-Rose-Reed-Diffuser-1.jpg?v=1613685388",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fp-f-candle-co-sandalwood-rose-reed-diffuser%3Fvariant%3D37994553147547",
+   "posted": "2026-12-21T19:48+00:00"
+  },
   {
    "number": 625,
    "id": "awin:g55222302867835",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037007.jpg?v=1709504754",
    "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fizod-3-piece-gift-set-eau-de-toilette-100ml-eau-de-toilette-15ml-body-spray-200ml%3Fvariant%3D43720078229655",
    "posted": "2026-12-10T06:28+00:00"
-  },
-  {
-   "number": 477,
-   "id": "awin:41886277844",
-   "title": "Abercrombie & Fitch Abercombie & Fitch First Instinct Pour Femme - 50ml Eau De Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 38.5,
-   "was": 50.0,
-   "ref": "RRP",
-   "discount": 23,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566238651-83522000.jpg&feedId=53233&k=cb28893f333b8d688cf706d024047ca8f49868e4",
-   "link": "https://www.awin1.com/pclick.php?p=41886277844&a=3117788&m=22373",
-   "posted": "2026-12-10T06:28+00:00"
-  },
-  {
-   "number": 476,
-   "id": "awin:g38031932784795",
-   "title": "Yankee Candle Black Cherry",
-   "category": "Home & Kitchen",
-   "store": "Candles Direct",
-   "now": 23.99,
-   "was": 23.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Yankee-Candle-Black-Cherry-Large-Jar-Candle-1.jpg?v=1739443138",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-black-cherry-large-jar-candle%3Fvariant%3D38031932784795",
-   "posted": "2026-12-10T01:46+00:00"
   }
  ]
 }

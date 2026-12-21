@@ -527,16 +527,13 @@
   "awin:43958134498",
   "awin:g43720073511063",
   "awin:44332808659",
-  "awin:g55222302867835"
+  "awin:g55222302867835",
+  "awin:g37994553147547",
+  "awin:37706420551"
  ],
- "next_category": 0,
- "last_post": "2026-12-21T16:47:43+00:00",
+ "next_category": 4,
+ "last_post": "2026-12-21T19:48:12+00:00",
  "videos": [
-  {
-   "t": "2026-12-13T23:16+00:00",
-   "title": "Joules Cabin Trolley Spinner Suitcase - Boat Club - Natural Blue",
-   "beauty": false
-  },
   {
    "t": "2026-12-14T02:41+00:00",
    "title": "Cadbury Snowy Fingers Christmas Biscuits Box of 20",
@@ -731,6 +728,11 @@
    "t": "2026-12-21T16:48+00:00",
    "title": "Daisy London Silver Plate Shrimps Double Heart Personalised Necklace",
    "beauty": false
+  },
+  {
+   "t": "2026-12-21T19:49+00:00",
+   "title": "Flowers & Plants Co Kentia Palm In a Pot",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -860,6 +862,18 @@
    "number": 625,
    "title": "Daisy London Silver Plate Shrimps Double Heart Per",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261221164850D62F867B6F92B8E1BAD7\"}}"
+  },
+  {
+   "t": "2026-12-21T19:47+00:00",
+   "number": 625,
+   "title": "Daisy London Silver Plate Shrimps Double Heart Per",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612211947484507D9A6279606029352\"}}"
+  },
+  {
+   "t": "2026-12-21T19:49+00:00",
+   "number": 627,
+   "title": "Flowers & Plants Co Kentia Palm In a Pot",
+   "result": "v_inbox_file~v2.7721846539395549206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": [
@@ -879,7 +893,7 @@
     "name": "Christmas Gift Ideas"
    },
    "queued": "2026-12-21T16:48+00:00",
-   "tries": 0
+   "tries": 1
   }
  ]
 }
