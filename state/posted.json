@@ -525,16 +525,13 @@
   "awin:44331691818",
   "awin:42931846555",
   "awin:43958134498",
-  "awin:g43720073511063"
+  "awin:g43720073511063",
+  "awin:44332808659",
+  "awin:g55222302867835"
  ],
- "next_category": 18,
- "last_post": "2026-12-21T11:48:10+00:00",
+ "next_category": 0,
+ "last_post": "2026-12-21T16:47:43+00:00",
  "videos": [
-  {
-   "t": "2026-12-13T19:48+00:00",
-   "title": "Davidoff Cool Water for Men 200ml EDT-S",
-   "beauty": true
-  },
   {
    "t": "2026-12-13T23:16+00:00",
    "title": "Joules Cabin Trolley Spinner Suitcase - Boat Club - Natural Blue",
@@ -729,6 +726,11 @@
    "t": "2026-12-21T11:49+00:00",
    "title": "Geepas 1.2L Two-Speed Food Processor & Mini Chopper 400W",
    "beauty": false
+  },
+  {
+   "t": "2026-12-21T16:48+00:00",
+   "title": "Daisy London Silver Plate Shrimps Double Heart Personalised Necklace",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -852,7 +854,32 @@
    "number": 622,
    "title": "Geepas 1.2L Two-Speed Food Processor & Mini Choppe",
    "result": "v_inbox_file~v2.7721722840021649430 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-21T16:48+00:00",
+   "number": 625,
+   "title": "Daisy London Silver Plate Shrimps Double Heart Per",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261221164850D62F867B6F92B8E1BAD7\"}}"
   }
  ],
- "tiktok_retry": []
+ "tiktok_retry": [
+  {
+   "id": "awin:g55222302867835",
+   "number": 625,
+   "title": "Daisy London Silver Plate Shrimps Double Heart Personalised Necklace",
+   "now": 139.0,
+   "was": 139.0,
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/daisy-london-silver-plate-shrimps-double-heart-personalised-necklace-1.jpg?v=1783515442",
+   "store": "Mococo Jewellery",
+   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fdaisy-london-silver-shrimps-double-heart-personalised-necklace%3Fvariant%3D55222302867835",
+   "ref": "RRP",
+   "brand": "Daisy London",
+   "category": {
+    "name": "Christmas Gift Ideas"
+   },
+   "queued": "2026-12-21T16:48+00:00",
+   "tries": 0
+  }
+ ]
 }
