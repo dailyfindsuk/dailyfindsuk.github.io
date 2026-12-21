@@ -529,16 +529,13 @@
   "awin:44332808659",
   "awin:g55222302867835",
   "awin:g37994553147547",
-  "awin:37706420551"
+  "awin:37706420551",
+  "awin:47191909805",
+  "awin:28876756715"
  ],
- "next_category": 4,
- "last_post": "2026-12-21T19:48:12+00:00",
+ "next_category": 6,
+ "last_post": "2026-12-21T23:17:54+00:00",
  "videos": [
-  {
-   "t": "2026-12-14T02:41+00:00",
-   "title": "Cadbury Snowy Fingers Christmas Biscuits Box of 20",
-   "beauty": false
-  },
   {
    "t": "2026-12-14T06:50+00:00",
    "title": "LG Go XG2 Portable Bluetooth Speaker - Black",
@@ -733,6 +730,11 @@
    "t": "2026-12-21T19:49+00:00",
    "title": "Flowers & Plants Co Kentia Palm In a Pot",
    "beauty": false
+  },
+  {
+   "t": "2026-12-21T23:18+00:00",
+   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50",
@@ -874,26 +876,38 @@
    "number": 627,
    "title": "Flowers & Plants Co Kentia Palm In a Pot",
    "result": "v_inbox_file~v2.7721846539395549206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-21T23:17+00:00",
+   "number": 625,
+   "title": "Daisy London Silver Plate Shrimps Double Heart Per",
+   "result": "RETRY v_inbox_file~v2.7721899977236219926 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-21T23:18+00:00",
+   "number": 628,
+   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612212318502248D2617E6227353CF1\"}}"
   }
  ],
  "tiktok_retry": [
   {
-   "id": "awin:g55222302867835",
-   "number": 625,
-   "title": "Daisy London Silver Plate Shrimps Double Heart Personalised Necklace",
-   "now": 139.0,
-   "was": 139.0,
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/daisy-london-silver-plate-shrimps-double-heart-personalised-necklace-1.jpg?v=1783515442",
-   "store": "Mococo Jewellery",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fdaisy-london-silver-shrimps-double-heart-personalised-necklace%3Fvariant%3D55222302867835",
+   "id": "awin:47191909805",
+   "number": 628,
+   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
+   "now": 15.0,
+   "was": 73.0,
+   "discount": 79,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1791287779-26301400.png&feedId=53233&k=a93c73b082134b6bd3dbd2c1db9d5ac1e071e545",
+   "store": "Scentsational",
+   "link": "https://www.awin1.com/pclick.php?p=47191909805&a=3117788&m=22373",
    "ref": "RRP",
-   "brand": "Daisy London",
+   "brand": "Davidoff",
    "category": {
-    "name": "Christmas Gift Ideas"
+    "name": "Gifts for Him"
    },
-   "queued": "2026-12-21T16:48+00:00",
-   "tries": 1
+   "queued": "2026-12-21T23:18+00:00",
+   "tries": 0
   }
  ]
 }
