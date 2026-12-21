@@ -521,16 +521,13 @@
   "awin:g41465386500155",
   "awin:g41950117331125",
   "awin:g57637219205504",
-  "awin:27900253333"
+  "awin:27900253333",
+  "awin:44331691818",
+  "awin:42931846555"
  ],
- "next_category": 6,
- "last_post": "2026-12-20T22:54:44+00:00",
+ "next_category": 9,
+ "last_post": "2026-12-21T07:48:52+00:00",
  "videos": [
-  {
-   "t": "2026-12-13T11:49+00:00",
-   "title": "Cadbury Christmas Chocolate Buttons Tube 72g (Box of 15)",
-   "beauty": false
-  },
   {
    "t": "2026-12-13T16:49+00:00",
    "title": "Geepas 3-In-1 White Automatic Electric Rice Cooker and Steamer 0.6L",
@@ -725,6 +722,11 @@
    "t": "2026-12-20T22:56+00:00",
    "title": "Cadbury I Love You Large Chocolate Gift Box",
    "beauty": false
+  },
+  {
+   "t": "2026-12-21T07:50+00:00",
+   "title": "Revlon Equave Summer Gift Set - Hydro Detangling Conditioner 200ml & Sun Protection Conditioner 100ml",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
@@ -830,26 +832,19 @@
    "number": 619,
    "title": "Cadbury I Love You Large Chocolate Gift Box",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261220225604EA463FF1A74DBF3ADD55\"}}"
-  }
- ],
- "tiktok_retry": [
+  },
   {
-   "id": "awin:27900253333",
+   "t": "2026-12-21T07:48+00:00",
    "number": 619,
    "title": "Cadbury I Love You Large Chocolate Gift Box",
-   "now": 20.0,
-   "was": 20.0,
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/z/c/zcgen20_-_i_love_you_cadbury_large_chocolate_gift_box.webp",
-   "store": "Cadbury Gifts Direct",
-   "link": "https://www.awin1.com/pclick.php?p=27900253333&a=3117788&m=736",
-   "ref": "RRP",
-   "brand": "",
-   "category": {
-    "name": "Christmas Gift Ideas"
-   },
-   "queued": "2026-12-20T22:56+00:00",
-   "tries": 0
+   "result": "RETRY v_inbox_file~v2.7721660338051614742 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-21T07:50+00:00",
+   "number": 620,
+   "title": "Revlon Equave Summer Gift Set - Hydro Detangling C",
+   "result": "v_inbox_file~v2.7721660914650335254 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
- ]
+ ],
+ "tiktok_retry": []
 }
