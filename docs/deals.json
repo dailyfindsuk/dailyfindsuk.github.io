@@ -1,6 +1,34 @@
 {
- "next_number": 635,
+ "next_number": 637,
  "deals": [
+  {
+   "number": 636,
+   "id": "awin:g42452717207767",
+   "title": "Starlight Beds\u00e2\u201e\u00a2 Black Wavy Memory Foam & Spring Mattress - 3ft Single Mattress (90cm by 190cm)",
+   "category": "Home & Kitchen",
+   "store": "Starlight Beds",
+   "now": 48.44,
+   "was": 48.44,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/products/dcd22461-5f46-4e8a-9c84-c36e98d5c800.jpg?v=1738686111",
+   "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fstarlight-beds-black-wavy-hypoallergenic-sprung-memory-foam-mattress%3Fvariant%3D42452717207767",
+   "posted": "2026-12-22T11:48+00:00"
+  },
+  {
+   "number": 635,
+   "id": "awin:g58603744985470",
+   "title": "Christmas Gnome Shaped Boxes Crystal Art Kit",
+   "category": "Christmas Gift Ideas",
+   "store": "Craft Buddy Shop",
+   "now": 20.99,
+   "was": 20.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/files/Christmas-Gnome-Shaped-Boxes-Crystal-Art-Kit-1.jpg?v=1796784071",
+   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fchristmas-gnome-boxes-crystal-art-shaped-box-kit%3Fvariant%3D58603744985470",
+   "posted": "2026-12-22T11:48+00:00"
+  },
   {
    "number": 634,
    "id": "awin:40224094173",
@@ -2071,34 +2099,6 @@
    "discount": 0,
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.bakerross.co.uk%2Fmedia%2Fcatalog%2Fproduct%2Fd%2Fe%2Fdesign-a-patchwork-wall-hanging-ev141i1.jpg&feedId=40405&k=0ab9fd506671918a258985eab3112611d8fcba3b",
    "link": "https://www.awin1.com/pclick.php?p=25867657649&a=3117788&m=1902",
-   "posted": "2026-12-10T19:47+00:00"
-  },
-  {
-   "number": 486,
-   "id": "awin:42931847141",
-   "title": "Joules Duffle - Boat Club - Natural Blue",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 25.5,
-   "was": 85.0,
-   "ref": "RRP",
-   "discount": 70,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-duffle-boat-club-natural-blue-814706-5060388017149-67087025996157.jpg?v=1775634979",
-   "link": "https://www.awin1.com/pclick.php?p=42931847141&a=3117788&m=121020",
-   "posted": "2026-12-10T19:47+00:00"
-  },
-  {
-   "number": 485,
-   "id": "awin:28876754781",
-   "title": "Philosophy Ultimate Miracle Worker Pearl Mask Rejuvenation Serum 25ml + 12 pouches.",
-   "category": "Beauty & Fragrance",
-   "store": "Scentsational",
-   "now": 16.95,
-   "was": 50.0,
-   "ref": "RRP",
-   "discount": 66,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695739685-80488800.jpg&feedId=53233&k=503bfeee15687229150f37bf0c93e0105d8a2a80",
-   "link": "https://www.awin1.com/pclick.php?p=28876754781&a=3117788&m=22373",
    "posted": "2026-12-10T19:47+00:00"
   }
  ]

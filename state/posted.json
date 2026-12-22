@@ -536,16 +536,13 @@
   "awin:g42919516340405",
   "awin:43207486128",
   "awin:44466866018",
-  "awin:40224094173"
+  "awin:40224094173",
+  "awin:g58603744985470",
+  "awin:g42452717207767"
  ],
- "next_category": 23,
- "last_post": "2026-12-22T07:48:58+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-22T11:48:13+00:00",
  "videos": [
-  {
-   "t": "2026-12-14T16:49+00:00",
-   "title": "Goldwell DualSenses Blonde & Highlights 60 Second Treatment - 500ml",
-   "beauty": true
-  },
   {
    "t": "2026-12-14T19:49+00:00",
    "title": "Cadbury Family Easter Egg Chocolate Gift",
@@ -740,22 +737,15 @@
    "t": "2026-12-22T07:50+00:00",
    "title": "Playpress London Landmarks Pop-out Playset",
    "beauty": false
+  },
+  {
+   "t": "2026-12-22T11:49+00:00",
+   "title": "Christmas Gnome Shaped Boxes Crystal Art Kit",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-19T14:59+00:00",
-   "number": 603,
-   "title": "Sony Wireless Neckband Speaker - Black",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261219145959516B35D9A1098FAD0567\"}}"
-  },
-  {
-   "t": "2026-12-19T19:48+00:00",
-   "number": 603,
-   "title": "Sony Wireless Neckband Speaker - Black",
-   "result": "RETRY v_inbox_file~v2.7721104041400584195 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-19T19:50+00:00",
    "number": 605,
@@ -893,6 +883,18 @@
    "number": 634,
    "title": "Playpress London Landmarks Pop-out Playset",
    "result": "v_inbox_file~v2.7722032272852994070 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-22T11:47+00:00",
+   "number": 628,
+   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222114756AA5C5933C1385EB8BCE0\"}}"
+  },
+  {
+   "t": "2026-12-22T11:49+00:00",
+   "number": 635,
+   "title": "Christmas Gnome Shaped Boxes Crystal Art Kit",
+   "result": "v_inbox_file~v2.7722093853255354390 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": [
@@ -912,7 +914,7 @@
     "name": "Gifts for Him"
    },
    "queued": "2026-12-21T23:18+00:00",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
