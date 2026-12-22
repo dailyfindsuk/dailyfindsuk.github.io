@@ -544,16 +544,13 @@
   "awin:g55781579489607",
   "awin:38878027980",
   "awin:43615866884",
-  "awin:g55885171458427"
+  "awin:g55885171458427",
+  "awin:39363090502",
+  "awin:44746785856"
  ],
- "next_category": 0,
- "last_post": "2026-12-22T18:18:59+00:00",
+ "next_category": 4,
+ "last_post": "2026-12-22T21:44:18+00:00",
  "videos": [
-  {
-   "t": "2026-12-15T07:49+00:00",
-   "title": "1980s Vintage D'Orlan Jewel Floral Swarovski Crystal Necklace",
-   "beauty": false
-  },
   {
    "t": "2026-12-15T10:51+00:00",
    "title": "Mococo Personalised Silver Engravable Spinner Necklace",
@@ -748,28 +745,15 @@
    "t": "2026-12-22T18:20+00:00",
    "title": "Mococo Personalised Silver Heart Beaded Bracelet",
    "beauty": false
+  },
+  {
+   "t": "2026-12-22T21:45+00:00",
+   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-20T07:51+00:00",
-   "number": 610,
-   "title": "Alphason Audio Visual Stand For TVs Up To 60``, Bl",
-   "result": "v_inbox_file~v2.7721289615684077590 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-20T11:49+00:00",
-   "number": 612,
-   "title": "Pandora Silver Double Candy Cane Heart Christmas D",
-   "result": "v_inbox_file~v2.7721351756751325206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-20T15:15+00:00",
-   "number": 613,
-   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / N",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612201515441C3588CDFBE58AD92E61\"}}"
-  },
   {
    "t": "2026-12-20T19:47+00:00",
    "number": 613,
@@ -901,27 +885,27 @@
    "number": 642,
    "title": "Mococo Personalised Silver Heart Beaded Bracelet",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612221820116EF5EEDC5E85F1ED5E53\"}}"
+  },
+  {
+   "t": "2026-12-22T21:43+00:00",
+   "number": 639,
+   "title": "Bad Shirt Club You Should See the Size of My Sack!",
+   "result": "RETRY v_inbox_file~v2.7722246673309190147 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-22T21:43+00:00",
+   "number": 642,
+   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122221435078B18912491C704D4810\"}}"
+  },
+  {
+   "t": "2026-12-22T21:45+00:00",
+   "number": 643,
+   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222214529B52582E0972C9012C02E\"}}"
   }
  ],
  "tiktok_retry": [
-  {
-   "id": "awin:g55781579489607",
-   "number": 639,
-   "title": "Bad Shirt Club You Should See the Size of My Sack! Funny Christmas Jumper - Maroon / S",
-   "now": 29.99,
-   "was": 29.99,
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0900/7084/3719/files/you-should-see-the-size-of-my-sack-funny-christmas-jumper-maroon.jpg?v=1794506132",
-   "store": "Bad Shirt Club",
-   "link": "https://www.awin1.com/cread.php?awinmid=66586&awinaffid=3117788&ued=https%3A%2F%2Fbadshirt.club%2Fproducts%2Fyou-should-see-the-size-of-my-sack-funny-christmas-jumper%3Fvariant%3D55781579489607",
-   "ref": "RRP",
-   "brand": "Bad Shirt Club",
-   "category": {
-    "name": "Christmas Gift Ideas"
-   },
-   "queued": "2026-12-22T15:21+00:00",
-   "tries": 1
-  },
   {
    "id": "awin:g55885171458427",
    "number": 642,
@@ -938,6 +922,24 @@
     "name": "Christmas Gift Ideas"
    },
    "queued": "2026-12-22T18:20+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:39363090502",
+   "number": 643,
+   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
+   "now": 24.97,
+   "was": 24.97,
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=20616",
+   "store": "PRC Direct",
+   "link": "https://www.awin1.com/pclick.php?p=39363090502&a=3117788&m=3631",
+   "ref": "RRP",
+   "brand": "KitchenAid",
+   "category": {
+    "name": "Home & Kitchen"
+   },
+   "queued": "2026-12-22T21:45+00:00",
    "tries": 0
   }
  ]
