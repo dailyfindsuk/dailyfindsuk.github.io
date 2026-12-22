@@ -541,16 +541,14 @@
   "awin:g42452717207767",
   "awin:g54979234824518",
   "awin:46345997763",
-  "awin:g55781579489607"
+  "awin:g55781579489607",
+  "awin:38878027980",
+  "awin:43615866884",
+  "awin:g55885171458427"
  ],
- "next_category": 7,
- "last_post": "2026-12-22T15:19:58+00:00",
+ "next_category": 0,
+ "last_post": "2026-12-22T18:18:59+00:00",
  "videos": [
-  {
-   "t": "2026-12-15T04:10+00:00",
-   "title": "Rains Book Daypack Large W3 - Lagoon 124",
-   "beauty": false
-  },
   {
    "t": "2026-12-15T07:49+00:00",
    "title": "1980s Vintage D'Orlan Jewel Floral Swarovski Crystal Necklace",
@@ -745,22 +743,15 @@
    "t": "2026-12-22T15:21+00:00",
    "title": "Bad Shirt Club You Should See the Size of My Sack! Funny Christmas Jumper - Maroon / S",
    "beauty": false
+  },
+  {
+   "t": "2026-12-22T18:20+00:00",
+   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-19T22:37+00:00",
-   "number": 606,
-   "title": "Ralph Lauren Polo Cologne - 59ml Cologne Intense S",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261219223711197C3C59654CDE508150\"}}"
-  },
-  {
-   "t": "2026-12-20T07:48+00:00",
-   "number": 606,
-   "title": "Ralph Lauren Polo Cologne - 59ml Cologne Intense S",
-   "result": "RETRY v_inbox_file~v2.7721289268966017046 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-20T07:51+00:00",
    "number": 610,
@@ -898,6 +889,18 @@
    "number": 639,
    "title": "Bad Shirt Club You Should See the Size of My Sack!",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612221521002427F0E8AC6460D387D8\"}}"
+  },
+  {
+   "t": "2026-12-22T18:18+00:00",
+   "number": 639,
+   "title": "Bad Shirt Club You Should See the Size of My Sack!",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222181825623ABAEFF8799C021193\"}}"
+  },
+  {
+   "t": "2026-12-22T18:20+00:00",
+   "number": 642,
+   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612221820116EF5EEDC5E85F1ED5E53\"}}"
   }
  ],
  "tiktok_retry": [
@@ -917,6 +920,24 @@
     "name": "Christmas Gift Ideas"
    },
    "queued": "2026-12-22T15:21+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:g55885171458427",
+   "number": 642,
+   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
+   "now": 49.0,
+   "was": 49.0,
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/MOCPSEC0041.webp?v=1795443395",
+   "store": "Mococo Jewellery",
+   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-silver-engravable-heart-bracelet%3Fvariant%3D55885171458427",
+   "ref": "RRP",
+   "brand": "Mococo",
+   "category": {
+    "name": "Christmas Gift Ideas"
+   },
+   "queued": "2026-12-22T18:20+00:00",
    "tries": 0
   }
  ]

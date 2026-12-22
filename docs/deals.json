@@ -1,6 +1,48 @@
 {
- "next_number": 640,
+ "next_number": 643,
  "deals": [
+  {
+   "number": 642,
+   "id": "awin:g55885171458427",
+   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
+   "category": "Christmas Gift Ideas",
+   "store": "Mococo Jewellery",
+   "now": 49.0,
+   "was": 49.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/MOCPSEC0041.webp?v=1795443395",
+   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-silver-engravable-heart-bracelet%3Fvariant%3D55885171458427",
+   "posted": "2026-12-22T18:18+00:00"
+  },
+  {
+   "number": 641,
+   "id": "awin:43615866884",
+   "title": "Bunches Gin Selection Box",
+   "category": "Christmas Gift Ideas",
+   "store": "Bunches.co.uk",
+   "now": 27.45,
+   "was": 27.45,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://media.bunches.co.uk/products/h21080-1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=43615866884&a=3117788&m=488",
+   "posted": "2026-12-22T18:18+00:00"
+  },
+  {
+   "number": 640,
+   "id": "awin:38878027980",
+   "title": "Meaco Extend your current warranty to a total of 5 years",
+   "category": "Home & Kitchen",
+   "store": "Meaco UK",
+   "now": 60.0,
+   "was": 60.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0371%2F8378%2F3043%2Fproducts%2F5yw.png%3Fv%3D1597827340&feedId=83874&k=9c2a01b35012727c0780a15a74a4aedd56903b76",
+   "link": "https://www.awin1.com/pclick.php?p=38878027980&a=3117788&m=31711",
+   "posted": "2026-12-22T18:18+00:00"
+  },
   {
    "number": 639,
    "id": "awin:g55781579489607",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/products/dcd22461-5f46-4e8a-9c84-c36e98d5c800.jpg?v=1738686111",
    "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fstarlight-beds-black-wavy-hypoallergenic-sprung-memory-foam-mattress%3Fvariant%3D42452717174999",
    "posted": "2026-12-11T07:47+00:00"
-  },
-  {
-   "number": 492,
-   "id": "awin:g51881597763966",
-   "title": "Craft Buddy Christmas Crystal Art Small LED Frame Set of 2",
-   "category": "Christmas Gift Ideas",
-   "store": "Craft Buddy Shop",
-   "now": 17.99,
-   "was": 17.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/files/Christmas-Crystal-Art-Small-LED-Frame-Set-12.png?v=1731318138",
-   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fchristmas-crystal-art-small-led-frame-set-of-2%3Fvariant%3D51881597763966",
-   "posted": "2026-12-11T07:47+00:00"
-  },
-  {
-   "number": 491,
-   "id": "awin:44332808650",
-   "title": "Samsonite 81cm Spinner Suitcase - C-Lite - Mystic Plum",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 281.4,
-   "was": 469.0,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_122862_mystic_plum_m.jpg?v=1776414410",
-   "link": "https://www.awin1.com/pclick.php?p=44332808650&a=3117788&m=121020",
-   "posted": "2026-12-11T04:47+00:00"
-  },
-  {
-   "number": 490,
-   "id": "awin:29509817615",
-   "title": "Cadbury Heroes Chocolate Advent Calendar 230g (Box of 6)",
-   "category": "Christmas Gift Ideas",
-   "store": "Cadbury Gifts Direct",
-   "now": 46.74,
-   "was": 46.74,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/0/7/07622201793821_u1ra_s02.webp",
-   "link": "https://www.awin1.com/pclick.php?p=29509817615&a=3117788&m=736",
-   "posted": "2026-12-11T04:47+00:00"
   }
  ]
 }
