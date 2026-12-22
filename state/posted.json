@@ -531,16 +531,14 @@
   "awin:g37994553147547",
   "awin:37706420551",
   "awin:47191909805",
-  "awin:28876756715"
+  "awin:28876756715",
+  "awin:g44903308427415",
+  "awin:g42919516340405",
+  "awin:43207486128"
  ],
- "next_category": 6,
- "last_post": "2026-12-21T23:17:54+00:00",
+ "next_category": 18,
+ "last_post": "2026-12-22T02:43:19+00:00",
  "videos": [
-  {
-   "t": "2026-12-14T06:50+00:00",
-   "title": "LG Go XG2 Portable Bluetooth Speaker - Black",
-   "beauty": false
-  },
   {
    "t": "2026-12-14T11:49+00:00",
    "title": "Cadbury Chocolate Selection Box Bar Post Box",
@@ -735,22 +733,15 @@
    "t": "2026-12-21T23:18+00:00",
    "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
    "beauty": true
+  },
+  {
+   "t": "2026-12-22T02:44+00:00",
+   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2)",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-18T15:46+00:00",
-   "number": 591,
-   "title": "Nomination Reindeer",
-   "result": "v_inbox_file~v2.7720670797257705494 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-18T19:49+00:00",
-   "number": 594,
-   "title": "Calvin Klein Euphoria For Men - 50ml Eau De Toilet",
-   "result": "v_inbox_file~v2.7720733328497264662 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-18T23:10+00:00",
    "number": 595,
@@ -888,6 +879,18 @@
    "number": 628,
    "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612212318502248D2617E6227353CF1\"}}"
+  },
+  {
+   "t": "2026-12-22T02:43+00:00",
+   "number": 628,
+   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222024301606F1E62B13D2643D116\"}}"
+  },
+  {
+   "t": "2026-12-22T02:44+00:00",
+   "number": 632,
+   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222024416406E3F4A238EBF461534\"}}"
   }
  ],
  "tiktok_retry": [
@@ -907,6 +910,24 @@
     "name": "Gifts for Him"
    },
    "queued": "2026-12-21T23:18+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:43207486128",
+   "number": 632,
+   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2)",
+   "now": 40.0,
+   "was": 40.0,
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/g/i/giant_selection_box_25_twin_lifestyle.jpg",
+   "store": "Cadbury Gifts Direct",
+   "link": "https://www.awin1.com/pclick.php?p=43207486128&a=3117788&m=736",
+   "ref": "RRP",
+   "brand": "",
+   "category": {
+    "name": "Christmas Gift Ideas"
+   },
+   "queued": "2026-12-22T02:44+00:00",
    "tries": 0
   }
  ]

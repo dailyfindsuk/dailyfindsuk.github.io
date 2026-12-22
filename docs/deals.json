@@ -1,6 +1,48 @@
 {
- "next_number": 630,
+ "next_number": 633,
  "deals": [
+  {
+   "number": 632,
+   "id": "awin:43207486128",
+   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2)",
+   "category": "Christmas Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 40.0,
+   "was": 40.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/g/i/giant_selection_box_25_twin_lifestyle.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=43207486128&a=3117788&m=736",
+   "posted": "2026-12-22T02:43+00:00"
+  },
+  {
+   "number": 631,
+   "id": "awin:g42919516340405",
+   "title": "The Sleep People Standard Divan Base | Choose your Draws and Headboard - 3ft Single Bed (90cm x 190cm) / 2 Drawers / Vertical Lined",
+   "category": "Home & Kitchen",
+   "store": "The Sleep People",
+   "now": 210.0,
+   "was": 210.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0509/7337/6693/files/FABRIC-HB-APOLLO-DARTFORD_1024x1024_2x_51638917-fb46-4c44-bed9-10117e7cc9ef.webp?v=1687445880",
+   "link": "https://www.awin1.com/cread.php?awinmid=122648&awinaffid=3117788&ued=https%3A%2F%2Fwww.thesleeppeople.co.uk%2Fproducts%2Fstandard-divan-base-choose-your-draws-and-headboard%3Fvariant%3D42919516340405",
+   "posted": "2026-12-22T02:43+00:00"
+  },
+  {
+   "number": 630,
+   "id": "awin:g44903308427415",
+   "title": "Gisada Ambassador Women Gift Set EDP 50ml + Shower Gel 100ml",
+   "category": "Christmas Gift Ideas",
+   "store": "The Beauty Store UK",
+   "now": 55.52,
+   "was": 55.52,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037704.jpg?v=1733615273",
+   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fgisada-ambassador-women-2-piece-gift-set-eau-de-parfum-50ml-shower-gel-100ml%3Fvariant%3D44903308427415",
+   "posted": "2026-12-22T02:43+00:00"
+  },
   {
    "number": 629,
    "id": "awin:28876756715",
@@ -2058,48 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1634562492-92798700.jpg&feedId=53233&k=9c0df7fb7997bc03f23b3aceb78784652f025624",
    "link": "https://www.awin1.com/pclick.php?p=46196778652&a=3117788&m=22373",
    "posted": "2026-12-10T16:47+00:00"
-  },
-  {
-   "number": 482,
-   "id": "awin:44746785859",
-   "title": "Angel Barocco Square Leather Portable Jewellery Box",
-   "category": "Gift Ideas",
-   "store": "Angel Barocco",
-   "now": 38.0,
-   "was": 38.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0659/8642/9155/files/portable_jewellery_blue.webp?v=1774045090",
-   "link": "https://www.awin1.com/pclick.php?p=44746785859&a=3117788&m=70252",
-   "posted": "2026-12-10T09:45+00:00"
-  },
-  {
-   "number": 481,
-   "id": "awin:38859358244",
-   "title": "Paco Rabanne Ultraviolet Liquid Metal Pour Femme - 80ml Eau De Toilette Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 60.0,
-   "was": 90.0,
-   "ref": "RRP",
-   "discount": 33,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566234393-11228000.jpg&feedId=53233&k=efb80318d6f7ba3c0d62e83616a633bc3f0b6c19",
-   "link": "https://www.awin1.com/pclick.php?p=38859358244&a=3117788&m=22373",
-   "posted": "2026-12-10T09:45+00:00"
-  },
-  {
-   "number": 480,
-   "id": "awin:46583737047",
-   "title": "Geepas Two-Slice Deep Fill Toastie and Sandwich Grill",
-   "category": "Home & Kitchen",
-   "store": "Geepas",
-   "now": 16.99,
-   "was": 16.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/GSM36533UK_-.1.jpg?v=1717595160",
-   "link": "https://www.awin1.com/pclick.php?p=46583737047&a=3117788&m=46851",
-   "posted": "2026-12-10T09:45+00:00"
   }
  ]
 }
