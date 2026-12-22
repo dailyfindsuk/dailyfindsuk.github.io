@@ -534,16 +534,13 @@
   "awin:28876756715",
   "awin:g44903308427415",
   "awin:g42919516340405",
-  "awin:43207486128"
+  "awin:43207486128",
+  "awin:44466866018",
+  "awin:40224094173"
  ],
- "next_category": 18,
- "last_post": "2026-12-22T02:43:19+00:00",
+ "next_category": 23,
+ "last_post": "2026-12-22T07:48:58+00:00",
  "videos": [
-  {
-   "t": "2026-12-14T11:49+00:00",
-   "title": "Cadbury Chocolate Selection Box Bar Post Box",
-   "beauty": false
-  },
   {
    "t": "2026-12-14T16:49+00:00",
    "title": "Goldwell DualSenses Blonde & Highlights 60 Second Treatment - 500ml",
@@ -738,28 +735,15 @@
    "t": "2026-12-22T02:44+00:00",
    "title": "Cadbury Giant Christmas Selection Box (Bundle of 2)",
    "beauty": false
+  },
+  {
+   "t": "2026-12-22T07:50+00:00",
+   "title": "Playpress London Landmarks Pop-out Playset",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-18T23:10+00:00",
-   "number": 595,
-   "title": "Cadbury Large Christmas Chocolate Hamper",
-   "result": "v_inbox_file~v2.7720784724485998614 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-19T07:49+00:00",
-   "number": 597,
-   "title": "Sara Miller Mini Backpack - Midnight Leopard",
-   "result": "v_inbox_file~v2.7720918512348203030 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-19T11:49+00:00",
-   "number": 599,
-   "title": "Meaco (U.K.) Limited MeacoDry Arete One 25L Dehumi",
-   "result": "v_inbox_file~v2.7720980665008719894 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-19T14:59+00:00",
    "number": 603,
@@ -891,6 +875,24 @@
    "number": 632,
    "title": "Cadbury Giant Christmas Selection Box (Bundle of 2",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222024416406E3F4A238EBF461534\"}}"
+  },
+  {
+   "t": "2026-12-22T07:47+00:00",
+   "number": 628,
+   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222074755406E3F4A238EBF5FBFAC\"}}"
+  },
+  {
+   "t": "2026-12-22T07:48+00:00",
+   "number": 632,
+   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2",
+   "result": "RETRY v_inbox_file~v2.7722032003595438102 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-22T07:50+00:00",
+   "number": 634,
+   "title": "Playpress London Landmarks Pop-out Playset",
+   "result": "v_inbox_file~v2.7722032272852994070 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": [
@@ -910,25 +912,7 @@
     "name": "Gifts for Him"
    },
    "queued": "2026-12-21T23:18+00:00",
-   "tries": 1
-  },
-  {
-   "id": "awin:43207486128",
-   "number": 632,
-   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2)",
-   "now": 40.0,
-   "was": 40.0,
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/g/i/giant_selection_box_25_twin_lifestyle.jpg",
-   "store": "Cadbury Gifts Direct",
-   "link": "https://www.awin1.com/pclick.php?p=43207486128&a=3117788&m=736",
-   "ref": "RRP",
-   "brand": "",
-   "category": {
-    "name": "Christmas Gift Ideas"
-   },
-   "queued": "2026-12-22T02:44+00:00",
-   "tries": 0
+   "tries": 2
   }
  ]
 }
