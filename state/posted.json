@@ -546,16 +546,13 @@
   "awin:43615866884",
   "awin:g55885171458427",
   "awin:39363090502",
-  "awin:44746785856"
+  "awin:44746785856",
+  "awin:46456594465",
+  "awin:40846894359"
  ],
- "next_category": 4,
- "last_post": "2026-12-22T21:44:18+00:00",
+ "next_category": 6,
+ "last_post": "2026-12-23T01:28:52+00:00",
  "videos": [
-  {
-   "t": "2026-12-15T10:51+00:00",
-   "title": "Mococo Personalised Silver Engravable Spinner Necklace",
-   "beauty": false
-  },
   {
    "t": "2026-12-15T14:09+00:00",
    "title": "Serapian Washbag - Stepan Sustainable - Black Eclipse",
@@ -750,28 +747,15 @@
    "t": "2026-12-22T21:45+00:00",
    "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
    "beauty": false
+  },
+  {
+   "t": "2026-12-23T01:30+00:00",
+   "title": "Oscar De La Renta Oscar For Men - Gift Set With 100ml Eau De Toilette Spray + 200ml Shower Gel",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-20T19:47+00:00",
-   "number": 613,
-   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / N",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122019474581D466315AA6F1FDBBE9\"}}"
-  },
-  {
-   "t": "2026-12-20T19:49+00:00",
-   "number": 615,
-   "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10",
-   "result": "v_inbox_file~v2.7721473478251268118 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-20T22:54+00:00",
-   "number": 613,
-   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / N",
-   "result": "RETRY v_inbox_file~v2.7721522661611882518 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-20T22:56+00:00",
    "number": 619,
@@ -903,27 +887,27 @@
    "number": 643,
    "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222214529B52582E0972C9012C02E\"}}"
+  },
+  {
+   "t": "2026-12-23T01:28+00:00",
+   "number": 642,
+   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
+   "result": "RETRY v_inbox_file~v2.7722304394842310678 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-23T01:28+00:00",
+   "number": 643,
+   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223012834EE4D4B131C2BF576C349\"}}"
+  },
+  {
+   "t": "2026-12-23T01:30+00:00",
+   "number": 645,
+   "title": "Oscar De La Renta Oscar For Men - Gift Set With 10",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223013009B911B9678D4AA88E619B\"}}"
   }
  ],
  "tiktok_retry": [
-  {
-   "id": "awin:g55885171458427",
-   "number": 642,
-   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
-   "now": 49.0,
-   "was": 49.0,
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/MOCPSEC0041.webp?v=1795443395",
-   "store": "Mococo Jewellery",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-silver-engravable-heart-bracelet%3Fvariant%3D55885171458427",
-   "ref": "RRP",
-   "brand": "Mococo",
-   "category": {
-    "name": "Christmas Gift Ideas"
-   },
-   "queued": "2026-12-22T18:20+00:00",
-   "tries": 1
-  },
   {
    "id": "awin:39363090502",
    "number": 643,
@@ -940,6 +924,24 @@
     "name": "Home & Kitchen"
    },
    "queued": "2026-12-22T21:45+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:46456594465",
+   "number": 645,
+   "title": "Oscar De La Renta Oscar For Men - Gift Set With 100ml Eau De Toilette Spray + 200ml Shower Gel",
+   "now": 32.0,
+   "was": 45.0,
+   "discount": 29,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566239304-50005500.jpg&feedId=53233&k=4dbc9356fd2ce58dbc611982e1008b29bb764286",
+   "store": "Scentsational",
+   "link": "https://www.awin1.com/pclick.php?p=46456594465&a=3117788&m=22373",
+   "ref": "RRP",
+   "brand": "Oscar",
+   "category": {
+    "name": "Gifts for Him"
+   },
+   "queued": "2026-12-23T01:30+00:00",
    "tries": 0
   }
  ]
