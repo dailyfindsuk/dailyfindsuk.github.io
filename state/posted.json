@@ -550,16 +550,13 @@
   "awin:46456594465",
   "awin:40846894359",
   "awin:g44858533478551",
-  "awin:g37975403987099"
+  "awin:g37975403987099",
+  "awin:40267777676",
+  "awin:46781974890"
  ],
- "next_category": 13,
- "last_post": "2026-12-23T07:49:11+00:00",
+ "next_category": 22,
+ "last_post": "2026-12-23T11:48:30+00:00",
  "videos": [
-  {
-   "t": "2026-12-15T19:51+00:00",
-   "title": "Valentino Gold For Women - 100ml Eau De Parfum Spray",
-   "beauty": true
-  },
   {
    "t": "2026-12-16T03:18+00:00",
    "title": "Bunches Retro Sweets Hamper",
@@ -754,22 +751,15 @@
    "t": "2026-12-23T07:50+00:00",
    "title": "WoodWick Vanilla Bean",
    "beauty": false
+  },
+  {
+   "t": "2026-12-23T11:49+00:00",
+   "title": "Oreo Dairy Milk Chocolate & Oreo Biscuits Selection Box 681g",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-21T11:49+00:00",
-   "number": 622,
-   "title": "Geepas 1.2L Two-Speed Food Processor & Mini Choppe",
-   "result": "v_inbox_file~v2.7721722840021649430 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-21T16:48+00:00",
-   "number": 625,
-   "title": "Daisy London Silver Plate Shrimps Double Heart Per",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261221164850D62F867B6F92B8E1BAD7\"}}"
-  },
   {
    "t": "2026-12-21T19:47+00:00",
    "number": 625,
@@ -907,6 +897,18 @@
    "number": 648,
    "title": "WoodWick Vanilla Bean",
    "result": "v_inbox_file~v2.7722403366080448534 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-23T11:48+00:00",
+   "number": 643,
+   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612231148024507D9A627960697A310\"}}"
+  },
+  {
+   "t": "2026-12-23T11:49+00:00",
+   "number": 649,
+   "title": "Oreo Dairy Milk Chocolate & Oreo Biscuits Selectio",
+   "result": "v_inbox_file~v2.7722464158352001046 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": [
@@ -926,7 +928,7 @@
     "name": "Home & Kitchen"
    },
    "queued": "2026-12-22T21:45+00:00",
-   "tries": 2
+   "tries": 3
   }
  ]
 }
