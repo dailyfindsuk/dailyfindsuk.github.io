@@ -552,16 +552,13 @@
   "awin:g44858533478551",
   "awin:g37975403987099",
   "awin:40267777676",
-  "awin:46781974890"
+  "awin:46781974890",
+  "awin:27900253337",
+  "awin:40163013352"
  ],
- "next_category": 22,
- "last_post": "2026-12-23T11:48:30+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-23T15:14:49+00:00",
  "videos": [
-  {
-   "t": "2026-12-16T03:18+00:00",
-   "title": "Bunches Retro Sweets Hamper",
-   "beauty": false
-  },
   {
    "t": "2026-12-16T06:36+00:00",
    "title": "Emporio Armani Tazio AR6088 Men's Watch \u2013 46mm Navy Dial Stainless Steel",
@@ -756,16 +753,15 @@
    "t": "2026-12-23T11:49+00:00",
    "title": "Oreo Dairy Milk Chocolate & Oreo Biscuits Selection Box 681g",
    "beauty": false
+  },
+  {
+   "t": "2026-12-23T15:16+00:00",
+   "title": "Cadbury Birthday Large Chocolate Gift Box",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-21T19:47+00:00",
-   "number": 625,
-   "title": "Daisy London Silver Plate Shrimps Double Heart Per",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612211947484507D9A6279606029352\"}}"
-  },
   {
    "t": "2026-12-21T19:49+00:00",
    "number": 627,
@@ -909,26 +905,32 @@
    "number": 649,
    "title": "Oreo Dairy Milk Chocolate & Oreo Biscuits Selectio",
    "result": "v_inbox_file~v2.7722464158352001046 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-23T15:16+00:00",
+   "number": 651,
+   "title": "Cadbury Birthday Large Chocolate Gift Box",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223151559FD354915D4A140D2CD83\"}}"
   }
  ],
  "tiktok_retry": [
   {
-   "id": "awin:39363090502",
-   "number": 643,
-   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
-   "now": 24.97,
-   "was": 24.97,
+   "id": "awin:27900253337",
+   "number": 651,
+   "title": "Cadbury Birthday Large Chocolate Gift Box",
+   "now": 20.0,
+   "was": 20.0,
    "discount": 0,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=20616",
-   "store": "PRC Direct",
-   "link": "https://www.awin1.com/pclick.php?p=39363090502&a=3117788&m=3631",
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/z/c/zcgen20_-_happy_birthday_cadbury_large_chocolate_gift_box.webp",
+   "store": "Cadbury Gifts Direct",
+   "link": "https://www.awin1.com/pclick.php?p=27900253337&a=3117788&m=736",
    "ref": "RRP",
-   "brand": "KitchenAid",
+   "brand": "",
    "category": {
-    "name": "Home & Kitchen"
+    "name": "Christmas Gift Ideas"
    },
-   "queued": "2026-12-22T21:45+00:00",
-   "tries": 3
+   "queued": "2026-12-23T15:16+00:00",
+   "tries": 0
   }
  ]
 }
