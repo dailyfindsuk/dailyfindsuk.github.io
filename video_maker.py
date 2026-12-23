@@ -215,6 +215,10 @@ def big_hook(deal):
     brand = re.sub(r"[^A-Z0-9&' ]", "", brand).strip()
     if len(brand) > 14:
         brand = brand.split()[0][:14]
+    # Shop-name words that aren't brands ("Flowers & Plants Co" -> "FLOWERS" on a palm tree)
+    if brand.split()[0] in {"FLOWERS", "PLANTS", "CANDLES", "THE", "CHRISTMAS", "GIFT", "GIFTS",
+                            "SET", "LARGE", "MINI", "NEW", "PERSONALISED", "VINTAGE", "1980S"}:
+        brand = ""
     now = deal["now"]
     price = f"£{now:.0f}" if abs(now - round(now)) < 0.01 else f"£{now:.2f}"
     if deal["discount"] >= 40 and brand:
@@ -229,7 +233,9 @@ def big_hook(deal):
         return "GIFT FOR HER SORTED?"
     if "Him" in cat:
         return "GIFT FOR HIM SORTED?"
-    return f"{brand} FOR {price}?" if brand and now <= 60 else "GIFT IDEA SORTED?"
+    if now <= 60:
+        return f"{brand} FOR {price}?" if brand else f"GIFT FOR {price}?"
+    return "GIFT IDEA SORTED?"
 
 
 def fit_font(d, text, max_w, start=120, low=60):

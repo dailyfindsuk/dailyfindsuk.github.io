@@ -808,11 +808,28 @@ def video_ok(deal, state):
     week = (now - datetime.timedelta(days=VIDEO_BRAND_GAP_DAYS)).strftime("%Y-%m-%dT%H:%M")
     day = (now - datetime.timedelta(hours=BEAUTY_VIDEO_GAP_HOURS)).strftime("%Y-%m-%dT%H:%M")
     hist = video_history(state)
-    if NO_VIDEO_RE.search(deal.get("title") or ""):
-        return False
     if brand_used(deal, [v["title"] for v in hist if v["t"] >= week]):
         return False
     if is_beauty(deal) and any(v["beauty"] and v["t"] >= day for v in hist):
+        return False
+    return True
+
+
+# TikTok's audience (mostly women 18-34) wants gifts, beauty and jewellery; appliances,
+# furniture and beds flop there but do well on YouTube. So these still go to YouTube
+# Shorts and Instagram, just not to TikTok.
+TIKTOK_SKIP_RE = re.compile(
+    r"\b(washing machine|washer|dryer|dishwasher|fridge|freezer|oven|cooker|hob|microwave|"
+    r"dehumidifier|humidifier|air purifier|vacuum|hoover|carpet cleaner|spot ?wash|steam mop|"
+    r"food processor|chopper|blender|rice cooker|tv stand|tv unit|av stand|audio visual stand|"
+    r"sofa|wardrobe|chest of drawers|desk|cabinet|cable|adapter|adaptor|charger|router)\b", re.I)
+
+
+def tiktok_ok(deal):
+    t = deal.get("title") or ""
+    if NO_VIDEO_RE.search(t) or TIKTOK_SKIP_RE.search(t):
+        return False
+    if not deal.get("discount") and (deal.get("now") or 0) > 150:   # pricey with no saving
         return False
     return True
 
@@ -1238,9 +1255,11 @@ def cmd_run(cfg, dry_run, count=None):
         site_builder.add_deals(done)   # gives each deal its #number for videos
         site_builder.build_site()
         print(f"Website updated with {len(done)} new deal(s).")
-        video = next((d for d in done if video_ok(d, state)), None)
+        ok = [d for d in done if video_ok(d, state)]
+        # Prefer a deal that suits TikTok too; otherwise still make the video for YouTube/Instagram.
+        video = next((d for d in ok if tiktok_ok(d)), ok[0] if ok else None)
         if video:
-            if post_videos(video) is False:
+            if post_videos(video, tiktok_too=tiktok_ok(video)) is False:
                 queue_tiktok_retry(state, video)
             log_video(state, video)
         else:
@@ -1288,13 +1307,15 @@ def instagram_caption(deal):
             + " ".join(tags))
 
 
-def post_videos(deal):
+def post_videos(deal, tiktok_too=True):
     """One video per run, shared as a YouTube Short, an Instagram Reel and a TikTok.
     Each is skipped quietly when not connected; failures never stop the pins.
     Returns False if the TikTok draft failed (so it can be retried next run)."""
     yt = bool(os.environ.get("YT_REFRESH_TOKEN"))
     ig = bool(os.environ.get("IG_ACCESS_TOKEN"))
-    tt = bool(os.environ.get("TIKTOK_REFRESH_TOKEN"))
+    tt = bool(os.environ.get("TIKTOK_REFRESH_TOKEN")) and tiktok_too
+    if not tiktok_too:
+        print("TikTok skipped for this deal (appliance/furniture/bed or pricey with no saving).")
     if not (yt or ig or tt):
         return
     try:
