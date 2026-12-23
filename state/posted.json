@@ -556,16 +556,13 @@
   "awin:27900253337",
   "awin:40163013352",
   "awin:g47934089855295",
-  "awin:47264015591"
+  "awin:47264015591",
+  "awin:44617385948",
+  "awin:g56120678646142"
  ],
- "next_category": 5,
- "last_post": "2026-12-23T18:15:38+00:00",
+ "next_category": 7,
+ "last_post": "2026-12-23T21:39:23+00:00",
  "videos": [
-  {
-   "t": "2026-12-16T09:35+00:00",
-   "title": "P.F. Candle Co. Amber And Moss",
-   "beauty": false
-  },
   {
    "t": "2026-12-16T16:51+00:00",
    "title": "Fry's Collection Milk & Dark Chocolate Gift Bag",
@@ -760,28 +757,15 @@
    "t": "2026-12-23T18:16+00:00",
    "title": "Hugo Boss 1513975 Associate Men's Watch",
    "beauty": false
+  },
+  {
+   "t": "2026-12-23T21:40+00:00",
+   "title": "Rochas Girl Life EDP Refillable Spray 150ml",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-21T23:18+00:00",
-   "number": 628,
-   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612212318502248D2617E6227353CF1\"}}"
-  },
-  {
-   "t": "2026-12-22T02:43+00:00",
-   "number": 628,
-   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222024301606F1E62B13D2643D116\"}}"
-  },
-  {
-   "t": "2026-12-22T02:44+00:00",
-   "number": 632,
-   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222024416406E3F4A238EBF461534\"}}"
-  },
   {
    "t": "2026-12-22T07:47+00:00",
    "number": 628,
@@ -913,6 +897,24 @@
    "number": 653,
    "title": "Hugo Boss 1513975 Associate Men's Watch",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223181651B0B2A0B94F65FAF70D5D\"}}"
+  },
+  {
+   "t": "2026-12-23T21:38+00:00",
+   "number": 651,
+   "title": "Cadbury Birthday Large Chocolate Gift Box",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223213832251B9A5B4D511C7D4119\"}}"
+  },
+  {
+   "t": "2026-12-23T21:39+00:00",
+   "number": 653,
+   "title": "Hugo Boss 1513975 Associate Men's Watch",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122321390169EB1C03AD449663B942\"}}"
+  },
+  {
+   "t": "2026-12-23T21:40+00:00",
+   "number": 655,
+   "title": "Rochas Girl Life EDP Refillable Spray 150ml",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122321403702F9D7FCE8D7462EAE3D\"}}"
   }
  ],
  "tiktok_retry": [
@@ -932,7 +934,7 @@
     "name": "Christmas Gift Ideas"
    },
    "queued": "2026-12-23T15:16+00:00",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "awin:g47934089855295",
@@ -950,6 +952,24 @@
     "name": "Gift Ideas"
    },
    "queued": "2026-12-23T18:16+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:44617385948",
+   "number": 655,
+   "title": "Rochas Girl Life EDP Refillable Spray 150ml",
+   "now": 40.95,
+   "was": 120.0,
+   "discount": 66,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1755684981-12066800.png&feedId=53233&k=1a77fe360da525139652742460465f24c5df9473",
+   "store": "Scentsational",
+   "link": "https://www.awin1.com/pclick.php?p=44617385948&a=3117788&m=22373",
+   "ref": "RRP",
+   "brand": "Rochas",
+   "category": {
+    "name": "Beauty & Fragrance"
+   },
+   "queued": "2026-12-23T21:40+00:00",
    "tries": 0
   }
  ]
