@@ -1,6 +1,34 @@
 {
- "next_number": 653,
+ "next_number": 655,
  "deals": [
+  {
+   "number": 654,
+   "id": "awin:47264015591",
+   "title": "Issey Miyake L'eau D'issey Pour Homme 125ml Eau De Parfum Spray",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 39.75,
+   "was": 114.0,
+   "ref": "RRP",
+   "discount": 65,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1787148977-07827600.png&feedId=53233&k=c1b771f34c034e7e92a1ee737ed5a7b867f62a27",
+   "link": "https://www.awin1.com/pclick.php?p=47264015591&a=3117788&m=22373",
+   "posted": "2026-12-23T18:15+00:00"
+  },
+  {
+   "number": 653,
+   "id": "awin:g47934089855295",
+   "title": "Hugo Boss 1513975 Associate Men's Watch",
+   "category": "Gift Ideas",
+   "store": "WATCH & WATCH",
+   "now": 250.0,
+   "was": 250.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/hugo-boss-1513975-associate-mens-watch-237923.jpg?v=1711821553",
+   "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fhugo-boss-1513975-associate-mens-watch%3Fvariant%3D47934089855295",
+   "posted": "2026-12-23T18:15+00:00"
+  },
   {
    "number": 652,
    "id": "awin:40163013352",
@@ -2071,34 +2099,6 @@
    "discount": 0,
    "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/hugo-boss-1513755-hero-mens-watch-253972.jpg?v=1711821552",
    "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fhugo-boss-1513755-hero-mens-watch%3Fvariant%3D47866721206591",
-   "posted": "2026-12-12T04:32+00:00"
-  },
-  {
-   "number": 504,
-   "id": "awin:46424957183",
-   "title": "Chloe Nomade Pour Femme - 50ml Eau De Toilette Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 49.5,
-   "was": 65.0,
-   "ref": "RRP",
-   "discount": 24,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1646917691-31080200.jpg&feedId=53233&k=3de4556b11047188dfa35b0f5efda0ef2f819552",
-   "link": "https://www.awin1.com/pclick.php?p=46424957183&a=3117788&m=22373",
-   "posted": "2026-12-12T04:32+00:00"
-  },
-  {
-   "number": 503,
-   "id": "awin:38878027984",
-   "title": "Meaco 20L Low Energy Water Tank",
-   "category": "Home & Kitchen",
-   "store": "Meaco UK",
-   "now": 25.0,
-   "was": 25.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/UK_LowEnergy20L_watertank_700x700_66c3a287-02a9-482a-b3bd-96db35f80efd.jpg?v=1742913180",
-   "link": "https://www.awin1.com/pclick.php?p=38878027984&a=3117788&m=31711",
    "posted": "2026-12-12T04:32+00:00"
   }
  ]

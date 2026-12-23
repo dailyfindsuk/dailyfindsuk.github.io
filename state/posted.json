@@ -554,16 +554,13 @@
   "awin:40267777676",
   "awin:46781974890",
   "awin:27900253337",
-  "awin:40163013352"
+  "awin:40163013352",
+  "awin:g47934089855295",
+  "awin:47264015591"
  ],
- "next_category": 1,
- "last_post": "2026-12-23T15:14:49+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-23T18:15:38+00:00",
  "videos": [
-  {
-   "t": "2026-12-16T06:36+00:00",
-   "title": "Emporio Armani Tazio AR6088 Men's Watch \u2013 46mm Navy Dial Stainless Steel",
-   "beauty": false
-  },
   {
    "t": "2026-12-16T09:35+00:00",
    "title": "P.F. Candle Co. Amber And Moss",
@@ -758,22 +755,15 @@
    "t": "2026-12-23T15:16+00:00",
    "title": "Cadbury Birthday Large Chocolate Gift Box",
    "beauty": false
+  },
+  {
+   "t": "2026-12-23T18:16+00:00",
+   "title": "Hugo Boss 1513975 Associate Men's Watch",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-21T19:49+00:00",
-   "number": 627,
-   "title": "Flowers & Plants Co Kentia Palm In a Pot",
-   "result": "v_inbox_file~v2.7721846539395549206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-21T23:17+00:00",
-   "number": 625,
-   "title": "Daisy London Silver Plate Shrimps Double Heart Per",
-   "result": "RETRY v_inbox_file~v2.7721899977236219926 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-21T23:18+00:00",
    "number": 628,
@@ -911,6 +901,18 @@
    "number": 651,
    "title": "Cadbury Birthday Large Chocolate Gift Box",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223151559FD354915D4A140D2CD83\"}}"
+  },
+  {
+   "t": "2026-12-23T18:15+00:00",
+   "number": 651,
+   "title": "Cadbury Birthday Large Chocolate Gift Box",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223181505A6ED5BD89279AC1DEFCF\"}}"
+  },
+  {
+   "t": "2026-12-23T18:16+00:00",
+   "number": 653,
+   "title": "Hugo Boss 1513975 Associate Men's Watch",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223181651B0B2A0B94F65FAF70D5D\"}}"
   }
  ],
  "tiktok_retry": [
@@ -930,6 +932,24 @@
     "name": "Christmas Gift Ideas"
    },
    "queued": "2026-12-23T15:16+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:g47934089855295",
+   "number": 653,
+   "title": "Hugo Boss 1513975 Associate Men's Watch",
+   "now": 250.0,
+   "was": 250.0,
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/hugo-boss-1513975-associate-mens-watch-237923.jpg?v=1711821553",
+   "store": "WATCH & WATCH",
+   "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fhugo-boss-1513975-associate-mens-watch%3Fvariant%3D47934089855295",
+   "ref": "RRP",
+   "brand": "Hugo Boss",
+   "category": {
+    "name": "Gift Ideas"
+   },
+   "queued": "2026-12-23T18:16+00:00",
    "tries": 0
   }
  ]
