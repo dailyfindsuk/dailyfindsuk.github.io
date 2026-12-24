@@ -562,16 +562,13 @@
   "awin:41472908033",
   "awin:39112683733",
   "awin:39112685302",
-  "awin:47207488434"
+  "awin:47207488434",
+  "awin:g57659033190784",
+  "awin:47264015574"
  ],
- "next_category": 1,
- "last_post": "2026-12-24T07:49:49+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-24T11:48:22+00:00",
  "videos": [
-  {
-   "t": "2026-12-16T23:19+00:00",
-   "title": "Craftiosity The Beaded Trivet Craft Kit",
-   "beauty": false
-  },
   {
    "t": "2026-12-17T07:51+00:00",
    "title": "Bric's 78cm Expandable Large Spinner Suitcase - Nausicaa - Grey Blue",
@@ -766,22 +763,15 @@
    "t": "2026-12-24T07:51+00:00",
    "title": "Shark HydroVac Cordless Hard Floor Cleaner - Charcoal Grey",
    "beauty": false
+  },
+  {
+   "t": "2026-12-24T11:49+00:00",
+   "title": "Craftiosity The Clay Monster Pencil Toppers Little Makers Kit",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-22T18:20+00:00",
-   "number": 642,
-   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612221820116EF5EEDC5E85F1ED5E53\"}}"
-  },
-  {
-   "t": "2026-12-22T21:43+00:00",
-   "number": 639,
-   "title": "Bad Shirt Club You Should See the Size of My Sack!",
-   "result": "RETRY v_inbox_file~v2.7722246673309190147 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-22T21:43+00:00",
    "number": 642,
@@ -919,6 +909,18 @@
    "number": 659,
    "title": "Shark HydroVac Cordless Hard Floor Cleaner - Charc",
    "result": "v_inbox_file~v2.7722774804792625174 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-24T11:47+00:00",
+   "number": 655,
+   "title": "Rochas Girl Life EDP Refillable Spray 150ml",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122411475559DD4A21D67E49A96BD4\"}}"
+  },
+  {
+   "t": "2026-12-24T11:49+00:00",
+   "number": 661,
+   "title": "Craftiosity The Clay Monster Pencil Toppers Little",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612241149320D12446A9F46638D25DF\"}}"
   }
  ],
  "tiktok_retry": [
@@ -938,7 +940,25 @@
     "name": "Beauty & Fragrance"
    },
    "queued": "2026-12-23T21:40+00:00",
-   "tries": 2
+   "tries": 3
+  },
+  {
+   "id": "awin:g57659033190784",
+   "number": 661,
+   "title": "Craftiosity The Clay Monster Pencil Toppers Little Makers Kit",
+   "now": 12.95,
+   "was": 12.95,
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/lm-monster-toppers.jpg?v=1783334201",
+   "store": "Craftiosity",
+   "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Fthe-clay-monster-pencil-toppers-kit%3Fvariant%3D57659033190784",
+   "ref": "RRP",
+   "brand": "Craftiosity",
+   "category": {
+    "name": "Gift Ideas"
+   },
+   "queued": "2026-12-24T11:49+00:00",
+   "tries": 0
   }
  ]
 }
