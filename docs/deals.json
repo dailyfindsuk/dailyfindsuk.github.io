@@ -1,6 +1,34 @@
 {
- "next_number": 657,
+ "next_number": 659,
  "deals": [
+  {
+   "number": 658,
+   "id": "awin:39112683733",
+   "title": "Vivanco Fixed Wallmount for Up to 55 TV`s",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 34.99,
+   "was": 34.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=14656",
+   "link": "https://www.awin1.com/pclick.php?p=39112683733&a=3117788&m=3631",
+   "posted": "2026-12-24T01:35+00:00"
+  },
+  {
+   "number": 657,
+   "id": "awin:41472908033",
+   "title": "Baker Ross Lino Block Printing Ink Set 100ml (Pack of 5) 5 colours - Red, Yellow, Blue, Black & White",
+   "category": "Baby & Kids",
+   "store": "Baker Ross",
+   "now": 12.95,
+   "was": 12.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.bakerross.co.uk/media/catalog/product/f/n/fn514e-a_1.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=41472908033&a=3117788&m=1902",
+   "posted": "2026-12-24T01:35+00:00"
+  },
   {
    "number": 656,
    "id": "awin:g56120678646142",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796894262-52692700.png&feedId=53233&k=6f90dde6ff659f644cf7ce6b4fbd20f2a5f2510f",
    "link": "https://www.awin1.com/pclick.php?p=47114963267&a=3117788&m=22373",
    "posted": "2026-12-12T11:13+00:00"
-  },
-  {
-   "number": 508,
-   "id": "awin:39112685167",
-   "title": "Vivanco 3m 8K Ultra HD High Speed HDMI Cable",
-   "category": "Home & Kitchen",
-   "store": "PRC Direct",
-   "now": 29.95,
-   "was": 29.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=14655",
-   "link": "https://www.awin1.com/pclick.php?p=39112685167&a=3117788&m=3631",
-   "posted": "2026-12-12T07:47+00:00"
-  },
-  {
-   "number": 507,
-   "id": "awin:g55837903061371",
-   "title": "Mococo Personalised Gold Engravable Bar Bracelet",
-   "category": "Christmas Gift Ideas",
-   "store": "Mococo Jewellery",
-   "now": 45.0,
-   "was": 45.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/Mococo_bar_bracelet.webp?v=1795441071",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-silver-engravable-bar-bracelet-copy%3Fvariant%3D55837903061371",
-   "posted": "2026-12-12T07:47+00:00"
   }
  ]
 }

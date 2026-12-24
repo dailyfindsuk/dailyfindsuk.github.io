@@ -558,16 +558,13 @@
   "awin:g47934089855295",
   "awin:47264015591",
   "awin:44617385948",
-  "awin:g56120678646142"
+  "awin:g56120678646142",
+  "awin:41472908033",
+  "awin:39112683733"
  ],
- "next_category": 7,
- "last_post": "2026-12-23T21:39:23+00:00",
+ "next_category": 11,
+ "last_post": "2026-12-24T01:35:19+00:00",
  "videos": [
-  {
-   "t": "2026-12-16T16:51+00:00",
-   "title": "Fry's Collection Milk & Dark Chocolate Gift Bag",
-   "beauty": false
-  },
   {
    "t": "2026-12-16T19:51+00:00",
    "title": "Louis Cardin Gold For Women - 100ml Eau De Parfum Spray",
@@ -762,34 +759,15 @@
    "t": "2026-12-23T21:40+00:00",
    "title": "Rochas Girl Life EDP Refillable Spray 150ml",
    "beauty": true
+  },
+  {
+   "t": "2026-12-24T01:36+00:00",
+   "title": "Baker Ross Lino Block Printing Ink Set 100ml (Pack of 5) 5 colours - Red, Yellow, Blue, Black & White",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-22T07:47+00:00",
-   "number": 628,
-   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222074755406E3F4A238EBF5FBFAC\"}}"
-  },
-  {
-   "t": "2026-12-22T07:48+00:00",
-   "number": 632,
-   "title": "Cadbury Giant Christmas Selection Box (Bundle of 2",
-   "result": "RETRY v_inbox_file~v2.7722032003595438102 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-22T07:50+00:00",
-   "number": 634,
-   "title": "Playpress London Landmarks Pop-out Playset",
-   "result": "v_inbox_file~v2.7722032272852994070 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-22T11:47+00:00",
-   "number": 628,
-   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222114756AA5C5933C1385EB8BCE0\"}}"
-  },
   {
    "t": "2026-12-22T11:49+00:00",
    "number": 635,
@@ -915,45 +893,33 @@
    "number": 655,
    "title": "Rochas Girl Life EDP Refillable Spray 150ml",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122321403702F9D7FCE8D7462EAE3D\"}}"
+  },
+  {
+   "t": "2026-12-24T01:32+00:00",
+   "number": 651,
+   "title": "Cadbury Birthday Large Chocolate Gift Box",
+   "result": "RETRY v_inbox_file~v2.7722677008702031894 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-24T01:34+00:00",
+   "number": 653,
+   "title": "Hugo Boss 1513975 Associate Men's Watch",
+   "result": "RETRY v_inbox_file~v2.7722677224607877143 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-24T01:35+00:00",
+   "number": 655,
+   "title": "Rochas Girl Life EDP Refillable Spray 150ml",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122401350002A55144F731CF738D5E\"}}"
+  },
+  {
+   "t": "2026-12-24T01:36+00:00",
+   "number": 657,
+   "title": "Baker Ross Lino Block Printing Ink Set 100ml (Pack",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261224013620117F4D3543A54D9FFD99\"}}"
   }
  ],
  "tiktok_retry": [
-  {
-   "id": "awin:27900253337",
-   "number": 651,
-   "title": "Cadbury Birthday Large Chocolate Gift Box",
-   "now": 20.0,
-   "was": 20.0,
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/z/c/zcgen20_-_happy_birthday_cadbury_large_chocolate_gift_box.webp",
-   "store": "Cadbury Gifts Direct",
-   "link": "https://www.awin1.com/pclick.php?p=27900253337&a=3117788&m=736",
-   "ref": "RRP",
-   "brand": "",
-   "category": {
-    "name": "Christmas Gift Ideas"
-   },
-   "queued": "2026-12-23T15:16+00:00",
-   "tries": 2
-  },
-  {
-   "id": "awin:g47934089855295",
-   "number": 653,
-   "title": "Hugo Boss 1513975 Associate Men's Watch",
-   "now": 250.0,
-   "was": 250.0,
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0812/4465/1839/files/hugo-boss-1513975-associate-mens-watch-237923.jpg?v=1711821553",
-   "store": "WATCH & WATCH",
-   "link": "https://www.awin1.com/cread.php?awinmid=78380&awinaffid=3117788&ued=https%3A%2F%2Fwatchandwatch.co.uk%2Fproducts%2Fhugo-boss-1513975-associate-mens-watch%3Fvariant%3D47934089855295",
-   "ref": "RRP",
-   "brand": "Hugo Boss",
-   "category": {
-    "name": "Gift Ideas"
-   },
-   "queued": "2026-12-23T18:16+00:00",
-   "tries": 1
-  },
   {
    "id": "awin:44617385948",
    "number": 655,
@@ -970,6 +936,24 @@
     "name": "Beauty & Fragrance"
    },
    "queued": "2026-12-23T21:40+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:41472908033",
+   "number": 657,
+   "title": "Baker Ross Lino Block Printing Ink Set 100ml (Pack of 5) 5 colours - Red, Yellow, Blue, Black & White",
+   "now": 12.95,
+   "was": 12.95,
+   "discount": 0,
+   "image": "https://www.bakerross.co.uk/media/catalog/product/f/n/fn514e-a_1.jpg",
+   "store": "Baker Ross",
+   "link": "https://www.awin1.com/pclick.php?p=41472908033&a=3117788&m=1902",
+   "ref": "RRP",
+   "brand": "Baker Ross",
+   "category": {
+    "name": "Baby & Kids"
+   },
+   "queued": "2026-12-24T01:36+00:00",
    "tries": 0
   }
  ]
