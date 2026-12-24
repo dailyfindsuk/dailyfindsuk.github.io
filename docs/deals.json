@@ -1,6 +1,34 @@
 {
- "next_number": 668,
+ "next_number": 670,
  "deals": [
+  {
+   "number": 669,
+   "id": "awin:46306002757",
+   "title": "Samsonite 55cm Easy Access Cabin Suitcase - Restackd - Glacier",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 153.0,
+   "was": 255.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_150703_glacier_m.jpg?v=1791890744",
+   "link": "https://www.awin1.com/pclick.php?p=46306002757&a=3117788&m=121020",
+   "posted": "2026-12-24T21:38+00:00"
+  },
+  {
+   "number": 668,
+   "id": "awin:46216566699",
+   "title": "Paloma Picasso 50ml EDT Spray",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 17.5,
+   "was": 49.0,
+   "ref": "RRP",
+   "discount": 64,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1789043538-98629300.png&feedId=53233&k=8f6060953662f3ca8a669f8f230dcdf1c53aec6e",
+   "link": "https://www.awin1.com/pclick.php?p=46216566699&a=3117788&m=22373",
+   "posted": "2026-12-24T21:38+00:00"
+  },
   {
    "number": 667,
    "id": "awin:45990528419",
@@ -2072,34 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1786370423-05260200.png&feedId=53233&k=ee853e92c47f347c7dc5dc0a79b69ca82897a14e",
    "link": "https://www.awin1.com/pclick.php?p=45579694524&a=3117788&m=22373",
    "posted": "2026-12-13T06:39+00:00"
-  },
-  {
-   "number": 519,
-   "id": "awin:g42919515488437",
-   "title": "The Sleep People Standard Divan Base | Choose your Draws and Headboard - 2ft6 Small Single Bed (75cm x 190cm) / No Drawers / Plain",
-   "category": "Home & Kitchen",
-   "store": "The Sleep People",
-   "now": 160.0,
-   "was": 160.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0509/7337/6693/files/regent-headboard_1024x1024_b4a85472-34b2-48c2-970b-88b7383aa813.jpg?v=1687445879",
-   "link": "https://www.awin1.com/cread.php?awinmid=122648&awinaffid=3117788&ued=https%3A%2F%2Fwww.thesleeppeople.co.uk%2Fproducts%2Fstandard-divan-base-choose-your-draws-and-headboard%3Fvariant%3D42919515488437",
-   "posted": "2026-12-13T03:19+00:00"
-  },
-  {
-   "number": 518,
-   "id": "awin:46234142611",
-   "title": "Avant Skincare Overnight Hydration Ritual Gift Set + Signature Bag",
-   "category": "Christmas Gift Ideas",
-   "store": "Avant Skincare",
-   "now": 189.0,
-   "was": 245.0,
-   "ref": "was",
-   "discount": 23,
-   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AVK345_Avant_-_Overnight_Hydration_Ritual_679523393632_-_2_1.jpg?v=1796385258",
-   "link": "https://www.awin1.com/pclick.php?p=46234142611&a=3117788&m=19244",
-   "posted": "2026-12-13T03:19+00:00"
   }
  ]
 }

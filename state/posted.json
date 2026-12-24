@@ -569,16 +569,13 @@
   "awin:37453199457",
   "awin:g42452715864279",
   "awin:g46710602307",
-  "awin:45990528419"
+  "awin:45990528419",
+  "awin:46216566699",
+  "awin:46306002757"
  ],
- "next_category": 5,
- "last_post": "2026-12-24T17:56:57+00:00",
+ "next_category": 8,
+ "last_post": "2026-12-24T21:38:22+00:00",
  "videos": [
-  {
-   "t": "2026-12-17T14:43+00:00",
-   "title": "Yankee Candle Cliffside Sunrise",
-   "beauty": false
-  },
   {
    "t": "2026-12-17T18:29+00:00",
    "title": "Angel Barocco Lava Design Pearl Ring",
@@ -773,16 +770,15 @@
    "t": "2026-12-24T17:58+00:00",
    "title": "1980s Vintage D'Orlan Clip-On Earrings",
    "beauty": false
+  },
+  {
+   "t": "2026-12-24T21:39+00:00",
+   "title": "Paloma Picasso 50ml EDT Spray",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-22T21:45+00:00",
-   "number": 643,
-   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261222214529B52582E0972C9012C02E\"}}"
-  },
   {
    "t": "2026-12-23T01:28+00:00",
    "number": 642,
@@ -926,7 +922,32 @@
    "number": 661,
    "title": "Craftiosity The Clay Monster Pencil Toppers Little",
    "result": "RETRY v_inbox_file~v2.7722887583118198807 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-24T21:39+00:00",
+   "number": 668,
+   "title": "Paloma Picasso 50ml EDT Spray",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612242139213B56E67DFED6FB36798D\"}}"
   }
  ],
- "tiktok_retry": []
+ "tiktok_retry": [
+  {
+   "id": "awin:46216566699",
+   "number": 668,
+   "title": "Paloma Picasso 50ml EDT Spray",
+   "now": 17.5,
+   "was": 49.0,
+   "discount": 64,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1789043538-98629300.png&feedId=53233&k=8f6060953662f3ca8a669f8f230dcdf1c53aec6e",
+   "store": "Scentsational",
+   "link": "https://www.awin1.com/pclick.php?p=46216566699&a=3117788&m=22373",
+   "ref": "RRP",
+   "brand": "Paloma Picasso",
+   "category": {
+    "name": "Beauty & Fragrance"
+   },
+   "queued": "2026-12-24T21:39+00:00",
+   "tries": 0
+  }
+ ]
 }
