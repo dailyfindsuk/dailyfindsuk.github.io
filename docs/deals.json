@@ -1,6 +1,34 @@
 {
- "next_number": 666,
+ "next_number": 668,
  "deals": [
+  {
+   "number": 667,
+   "id": "awin:45990528419",
+   "title": "Calvin Klein One Shock For Men - 200ml Eau De Toilette Spray",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 29.95,
+   "was": 48.0,
+   "ref": "RRP",
+   "discount": 38,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1790164094-59794600.png&feedId=53233&k=3f86e9a3e598613e4e41c399834769a755c50034",
+   "link": "https://www.awin1.com/pclick.php?p=45990528419&a=3117788&m=22373",
+   "posted": "2026-12-24T17:56+00:00"
+  },
+  {
+   "number": 666,
+   "id": "awin:g46710602307",
+   "title": "1980s Vintage D'Orlan Clip-On Earrings",
+   "category": "Gift Ideas",
+   "store": "Susan Caplan",
+   "now": 165.0,
+   "was": 165.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/1011/7126/files/WER000726_0.jpg?v=1783004779",
+   "link": "https://www.awin1.com/cread.php?awinmid=128663&awinaffid=3117788&ued=https%3A%2F%2Fsusancaplan.co.uk%2Fproducts%2F1980s-vintage-dorlan-decorative-star-clip-on-earrings%3Fvariant%3D46710602307",
+   "posted": "2026-12-24T17:56+00:00"
+  },
   {
    "number": 665,
    "id": "awin:g42452715864279",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AVK345_Avant_-_Overnight_Hydration_Ritual_679523393632_-_2_1.jpg?v=1796385258",
    "link": "https://www.awin1.com/pclick.php?p=46234142611&a=3117788&m=19244",
    "posted": "2026-12-13T03:19+00:00"
-  },
-  {
-   "number": 517,
-   "id": "awin:47114963269",
-   "title": "Ralph Lauren Big Pony No1 Pour Homme - 100ml Eau De Toilette Spray",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 21.0,
-   "was": 62.0,
-   "ref": "RRP",
-   "discount": 66,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1761118329-43961500.jpg&feedId=53233&k=52b0f5de80a301e9a1e3674b5960efe7024eff92",
-   "link": "https://www.awin1.com/pclick.php?p=47114963269&a=3117788&m=22373",
-   "posted": "2026-12-13T03:19+00:00"
-  },
-  {
-   "number": 516,
-   "id": "awin:31685887185",
-   "title": "Bunches The Birthday Bag",
-   "category": "Gift Ideas",
-   "store": "Bunches.co.uk",
-   "now": 27.75,
-   "was": 27.75,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://media.bunches.co.uk/products/h83095-2.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=31685887185&a=3117788&m=488",
-   "posted": "2026-12-12T23:23+00:00"
   }
  ]
 }
