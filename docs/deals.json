@@ -1,6 +1,48 @@
 {
- "next_number": 663,
+ "next_number": 666,
  "deals": [
+  {
+   "number": 665,
+   "id": "awin:g42452715864279",
+   "title": "Starlight Beds | Hybrid Value Mattress - 4ft Small Double Mattress (120cm by 190cm)",
+   "category": "Home & Kitchen",
+   "store": "Starlight Beds",
+   "now": 73.09,
+   "was": 73.09,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/files/Untitled-1_e7256846-a8d5-42be-b98c-00830608b3ea.jpg?v=1755789611",
+   "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fstarlightbeds-value-hybrid-mattress%3Fvariant%3D42452715864279",
+   "posted": "2026-12-24T15:08+00:00"
+  },
+  {
+   "number": 664,
+   "id": "awin:37453199457",
+   "title": "Geepas 360 Ceramic Frizz-Free Hair Straightener and Styler",
+   "category": "Home & Kitchen",
+   "store": "Geepas",
+   "now": 19.99,
+   "was": 19.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/GEEPASGHS86015UKHairStraightener_01_CO01.jpg?v=1713778120",
+   "link": "https://www.awin1.com/pclick.php?p=37453199457&a=3117788&m=46851",
+   "posted": "2026-12-24T15:08+00:00"
+  },
+  {
+   "number": 663,
+   "id": "awin:46121337149",
+   "title": "Lolita Lempicka Mon Premier 100ml EDP",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 29.95,
+   "was": 79.0,
+   "ref": "RRP",
+   "discount": 62,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1782298492-74126300.png&feedId=53233&k=3c28edbae7812514bf9482b6f439fd497ad60a0f",
+   "link": "https://www.awin1.com/pclick.php?p=46121337149&a=3117788&m=22373",
+   "posted": "2026-12-24T15:08+00:00"
+  },
   {
    "number": 662,
    "id": "awin:47264015574",
@@ -2058,48 +2100,6 @@
    "image": "https://media.bunches.co.uk/products/h83095-2.jpg",
    "link": "https://www.awin1.com/pclick.php?p=31685887185&a=3117788&m=488",
    "posted": "2026-12-12T23:23+00:00"
-  },
-  {
-   "number": 515,
-   "id": "awin:47114963257",
-   "title": "Givenchy Amarige Pour Femme - 100ml Eau De Toilette Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 52.0,
-   "was": 120.0,
-   "ref": "RRP",
-   "discount": 57,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1677162246-86758300.jpg&feedId=53233&k=3b803e7a6b6416329a0dee13279ce6da1e0032a0",
-   "link": "https://www.awin1.com/pclick.php?p=47114963257&a=3117788&m=22373",
-   "posted": "2026-12-12T23:23+00:00"
-  },
-  {
-   "number": 514,
-   "id": "awin:g37985647657115",
-   "title": "WoodWick Warm Woods",
-   "category": "Home & Kitchen",
-   "store": "Candles Direct",
-   "now": 21.99,
-   "was": 21.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/WoodWick-Warm-Woods-Ellipse-Jar-Candle-1_0cfb1b15-77b7-4a8e-a777-203e2b14e9de.jpg?v=1739443019",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-warm-woods-ellipse-jar-candle%3Fvariant%3D37985647657115",
-   "posted": "2026-12-12T19:47+00:00"
-  },
-  {
-   "number": 513,
-   "id": "awin:g55793056514375",
-   "title": "Bad Shirt Club I Was So Good Santa Came Twice Funny Christmas Jumper - Maroon / S",
-   "category": "Christmas Gift Ideas",
-   "store": "Bad Shirt Club",
-   "now": 29.99,
-   "was": 29.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0900/7084/3719/files/i-was-so-good-santa-came-twice-funny-christmas-jumper-maroon.jpg?v=1794504798",
-   "link": "https://www.awin1.com/cread.php?awinmid=66586&awinaffid=3117788&ued=https%3A%2F%2Fbadshirt.club%2Fproducts%2Fi-was-so-good-santa-came-twice-funny-christmas-jumper%3Fvariant%3D55793056514375",
-   "posted": "2026-12-12T19:47+00:00"
   }
  ]
 }
