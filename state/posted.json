@@ -581,16 +581,13 @@
   "awin:g42919516176565",
   "awin:47289798402",
   "awin:41400418483",
-  "awin:45896113769"
+  "awin:45896113769",
+  "awin:g53632537428295",
+  "awin:47281947216"
  ],
- "next_category": 1,
- "last_post": "2026-12-25T15:15:19+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-25T19:18:45+00:00",
  "videos": [
-  {
-   "t": "2026-12-18T15:46+00:00",
-   "title": "Nomination Reindeer",
-   "beauty": false
-  },
   {
    "t": "2026-12-18T19:49+00:00",
    "title": "Calvin Klein Euphoria For Men - 50ml Eau De Toilette Spray",
@@ -785,16 +782,15 @@
    "t": "2026-12-25T15:16+00:00",
    "title": "Hisense Full-Size Dishwasher - White - 14 Place Settings",
    "beauty": false
+  },
+  {
+   "t": "2026-12-25T19:20+00:00",
+   "title": "Armaf Club De Nuit Intense Men 105ml Eau de Toilette Spray",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T07:48+00:00",
-   "number": 643,
-   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223074801CE31D56F3135C18BD2D6\"}}"
-  },
   {
    "t": "2026-12-23T07:48+00:00",
    "number": 645,
@@ -938,6 +934,12 @@
    "number": 673,
    "title": "ChloBo Silver Mini Rice Open Heart Ring - Small",
    "result": "v_inbox_file~v2.7723145873508550678 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-25T19:20+00:00",
+   "number": 681,
+   "title": "Armaf Club De Nuit Intense Men 105ml Eau de Toilet",
+   "result": "v_inbox_file~v2.7723323263287527446 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
