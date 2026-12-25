@@ -573,16 +573,13 @@
   "awin:46216566699",
   "awin:46306002757",
   "awin:37706420533",
-  "awin:46321244987"
+  "awin:46321244987",
+  "awin:42931847160",
+  "awin:g39343551053995"
  ],
- "next_category": 1,
- "last_post": "2026-12-25T01:25:48+00:00",
+ "next_category": 4,
+ "last_post": "2026-12-25T07:50:03+00:00",
  "videos": [
-  {
-   "t": "2026-12-17T22:17+00:00",
-   "title": "Lancaster Age-Defying Protocol 4 Piece Gift Set: Toner 30ml - Anti-Wr",
-   "beauty": false
-  },
   {
    "t": "2026-12-18T07:51+00:00",
    "title": "Samsonite 75cm Spinner Suitcase - Stackd - Navy",
@@ -777,22 +774,15 @@
    "t": "2026-12-25T01:26+00:00",
    "title": "Samsung 5.0ch All-in-One Soundbar, Q-Symphony,Dolby Atmos - Black",
    "beauty": false
+  },
+  {
+   "t": "2026-12-25T07:51+00:00",
+   "title": "ChloBo Silver Mini Rice Open Heart Ring - Small",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T01:28+00:00",
-   "number": 643,
-   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223012834EE4D4B131C2BF576C349\"}}"
-  },
-  {
-   "t": "2026-12-23T01:30+00:00",
-   "number": 645,
-   "title": "Oscar De La Renta Oscar For Men - Gift Set With 10",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223013009B911B9678D4AA88E619B\"}}"
-  },
   {
    "t": "2026-12-23T07:48+00:00",
    "number": 643,
@@ -930,26 +920,19 @@
    "number": 668,
    "title": "Paloma Picasso 50ml EDT Spray",
    "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261225012515E950E419BE976083473C\"}}"
-  }
- ],
- "tiktok_retry": [
+  },
   {
-   "id": "awin:46216566699",
+   "t": "2026-12-25T07:49+00:00",
    "number": 668,
    "title": "Paloma Picasso 50ml EDT Spray",
-   "now": 17.5,
-   "was": 49.0,
-   "discount": 64,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1789043538-98629300.png&feedId=53233&k=8f6060953662f3ca8a669f8f230dcdf1c53aec6e",
-   "store": "Scentsational",
-   "link": "https://www.awin1.com/pclick.php?p=46216566699&a=3117788&m=22373",
-   "ref": "RRP",
-   "brand": "Paloma Picasso",
-   "category": {
-    "name": "Beauty & Fragrance"
-   },
-   "queued": "2026-12-24T21:39+00:00",
-   "tries": 1
+   "result": "RETRY v_inbox_file~v2.7723144863478417430 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-25T07:51+00:00",
+   "number": 673,
+   "title": "ChloBo Silver Mini Rice Open Heart Ring - Small",
+   "result": "v_inbox_file~v2.7723145873508550678 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
- ]
+ ],
+ "tiktok_retry": []
 }
