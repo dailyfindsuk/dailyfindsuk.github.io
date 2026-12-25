@@ -571,16 +571,13 @@
   "awin:g46710602307",
   "awin:45990528419",
   "awin:46216566699",
-  "awin:46306002757"
+  "awin:46306002757",
+  "awin:37706420533",
+  "awin:46321244987"
  ],
- "next_category": 8,
- "last_post": "2026-12-24T21:38:22+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-25T01:25:48+00:00",
  "videos": [
-  {
-   "t": "2026-12-17T18:29+00:00",
-   "title": "Angel Barocco Lava Design Pearl Ring",
-   "beauty": false
-  },
   {
    "t": "2026-12-17T22:17+00:00",
    "title": "Lancaster Age-Defying Protocol 4 Piece Gift Set: Toner 30ml - Anti-Wr",
@@ -775,16 +772,15 @@
    "t": "2026-12-24T21:39+00:00",
    "title": "Paloma Picasso 50ml EDT Spray",
    "beauty": true
+  },
+  {
+   "t": "2026-12-25T01:26+00:00",
+   "title": "Samsung 5.0ch All-in-One Soundbar, Q-Symphony,Dolby Atmos - Black",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T01:28+00:00",
-   "number": 642,
-   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
-   "result": "RETRY v_inbox_file~v2.7722304394842310678 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-23T01:28+00:00",
    "number": 643,
@@ -928,6 +924,12 @@
    "number": 668,
    "title": "Paloma Picasso 50ml EDT Spray",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612242139213B56E67DFED6FB36798D\"}}"
+  },
+  {
+   "t": "2026-12-25T01:25+00:00",
+   "number": 668,
+   "title": "Paloma Picasso 50ml EDT Spray",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261225012515E950E419BE976083473C\"}}"
   }
  ],
  "tiktok_retry": [
@@ -947,7 +949,7 @@
     "name": "Beauty & Fragrance"
    },
    "queued": "2026-12-24T21:39+00:00",
-   "tries": 0
+   "tries": 1
   }
  ]
 }
