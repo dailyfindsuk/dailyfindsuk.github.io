@@ -1,6 +1,48 @@
 {
- "next_number": 674,
+ "next_number": 677,
  "deals": [
+  {
+   "number": 676,
+   "id": "awin:g42919516176565",
+   "title": "The Sleep People Standard Divan Base | Choose your Draws and Headboard - 3ft Single Bed (90cm x 190cm) / No Drawers / Horizontal Lined",
+   "category": "Home & Kitchen",
+   "store": "The Sleep People",
+   "now": 170.0,
+   "was": 170.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0509/7337/6693/files/FABRIC-HB-APOLLO-DUNDEE_1024x1024_2x_ecfb892d-c007-4d90-87d9-f647484656cb.webp?v=1687445879",
+   "link": "https://www.awin1.com/cread.php?awinmid=122648&awinaffid=3117788&ued=https%3A%2F%2Fwww.thesleeppeople.co.uk%2Fproducts%2Fstandard-divan-base-choose-your-draws-and-headboard%3Fvariant%3D42919516176565",
+   "posted": "2026-12-25T11:48+00:00"
+  },
+  {
+   "number": 675,
+   "id": "awin:46121337214",
+   "title": "DKNY Nectar Love 30ml EDP-S",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 14.5,
+   "was": 47.0,
+   "ref": "RRP",
+   "discount": 69,
+   "image": "https://www.scentsational.com/images/products/1793708928-83442100.png",
+   "link": "https://www.awin1.com/pclick.php?p=46121337214&a=3117788&m=22373",
+   "posted": "2026-12-25T11:48+00:00"
+  },
+  {
+   "number": 674,
+   "id": "awin:47289798405",
+   "title": "Diesel D By Diesel For Men - 100ml Eau De Toilette Spray",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 28.95,
+   "was": 83.0,
+   "ref": "RRP",
+   "discount": 65,
+   "image": "https://www.scentsational.com/images/products/1749740172-02032000.png",
+   "link": "https://www.awin1.com/pclick.php?p=47289798405&a=3117788&m=22373",
+   "posted": "2026-12-25T11:48+00:00"
+  },
   {
    "number": 673,
    "id": "awin:g39343551053995",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/Playful_Iris-Fold_Greeting_Cards.png?v=1796324853",
    "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Firis-folding-cards-little-makers-kit%3Fvariant%3D60766075224448",
    "posted": "2026-12-13T19:47+00:00"
-  },
-  {
-   "number": 526,
-   "id": "awin:44269371741",
-   "title": "Louis Cardin Fickle Noir For Women - 100ml Eau De Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 26.95,
-   "was": 35.0,
-   "ref": "RRP",
-   "discount": 23,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695720726-46997800.jpg&feedId=53233&k=d9664570848494d106c38e9fb8a60e1983ed0e4d",
-   "link": "https://www.awin1.com/pclick.php?p=44269371741&a=3117788&m=22373",
-   "posted": "2026-12-13T16:47+00:00"
-  },
-  {
-   "number": 525,
-   "id": "awin:37453199448",
-   "title": "Geepas 3-In-1 White Automatic Electric Rice Cooker and Steamer 0.6L",
-   "category": "Home & Kitchen",
-   "store": "Geepas",
-   "now": 24.99,
-   "was": 24.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/66185929-ee22-4ca5-8b59-90fa5161b047.jpg?v=1772017372",
-   "link": "https://www.awin1.com/pclick.php?p=37453199448&a=3117788&m=46851",
-   "posted": "2026-12-13T16:47+00:00"
-  },
-  {
-   "number": 524,
-   "id": "awin:g43575064592539",
-   "title": "Yankee Candle Red Apple Wreath",
-   "category": "Christmas Decor",
-   "store": "Candles Direct",
-   "now": 19.99,
-   "was": 19.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/files/Red-Apple-Wreath-Medium-Jar-2236211.jpg?v=1777370556",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-red-apple-wreath-signature-medium-jar-candle-1630011e%3Fvariant%3D43575064592539",
-   "posted": "2026-12-13T11:47+00:00"
   }
  ]
 }
