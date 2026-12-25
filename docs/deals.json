@@ -1,6 +1,48 @@
 {
- "next_number": 677,
+ "next_number": 680,
  "deals": [
+  {
+   "number": 679,
+   "id": "awin:45896113769",
+   "title": "Hisense Full-Size Dishwasher - White - 14 Place Settings",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 329.0,
+   "was": 329.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=47329",
+   "link": "https://www.awin1.com/pclick.php?p=45896113769&a=3117788&m=3631",
+   "posted": "2026-12-25T15:15+00:00"
+  },
+  {
+   "number": 678,
+   "id": "awin:41400418483",
+   "title": "Playpress The Globe Theatre",
+   "category": "Baby & Kids",
+   "store": "PlayPress Toys UK",
+   "now": 12.0,
+   "was": 12.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/56TheGlobeTheatrePlaysetAll.jpg?v=1748029276",
+   "link": "https://www.awin1.com/pclick.php?p=41400418483&a=3117788&m=101445",
+   "posted": "2026-12-25T15:15+00:00"
+  },
+  {
+   "number": 677,
+   "id": "awin:47289798402",
+   "title": "Jimmy Choo For Women - 40ml Eau de Toilette Spray",
+   "category": "Gifts for Her",
+   "store": "Scentsational",
+   "now": 21.95,
+   "was": 41.0,
+   "ref": "RRP",
+   "discount": 46,
+   "image": "https://www.scentsational.com/images/products/1694530818-14890100.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=47289798402&a=3117788&m=22373",
+   "posted": "2026-12-25T15:15+00:00"
+  },
   {
    "number": 676,
    "id": "awin:g42919516176565",
@@ -2058,48 +2100,6 @@
    "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1793379175-86766700.png&feedId=53233&k=5e2e81af835a3b537b890664ff093d47cafb33d3",
    "link": "https://www.awin1.com/pclick.php?p=46121337215&a=3117788&m=22373",
    "posted": "2026-12-13T23:12+00:00"
-  },
-  {
-   "number": 529,
-   "id": "awin:g43720089239703",
-   "title": "Armani Giorgio Red Lip Collector's Limited Edition Gift Set",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 112.08,
-   "was": 112.08,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10014282.jpg?v=1709505612",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fgiorgio-armani-red-lip-colletor-s-limited-edition-shade-400-cosmetic-set-gift-set%3Fvariant%3D43720089239703",
-   "posted": "2026-12-13T23:12+00:00"
-  },
-  {
-   "number": 528,
-   "id": "awin:47123343528",
-   "title": "Davidoff Cool Water for Men 200ml EDT-S",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 32.0,
-   "was": 89.0,
-   "ref": "RRP",
-   "discount": 64,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796835391-91942600.png&feedId=53233&k=cded9d97a8c8450ac14ff3394b16618841b4bb69",
-   "link": "https://www.awin1.com/pclick.php?p=47123343528&a=3117788&m=22373",
-   "posted": "2026-12-13T19:47+00:00"
-  },
-  {
-   "number": 527,
-   "id": "awin:g60766075224448",
-   "title": "Craftiosity Iris Folding Cards Little Makers Kit",
-   "category": "Gift Ideas",
-   "store": "Craftiosity",
-   "now": 12.95,
-   "was": 12.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/Playful_Iris-Fold_Greeting_Cards.png?v=1796324853",
-   "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Firis-folding-cards-little-makers-kit%3Fvariant%3D60766075224448",
-   "posted": "2026-12-13T19:47+00:00"
   }
  ]
 }
