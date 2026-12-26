@@ -592,16 +592,13 @@
   "awin:40846894366",
   "awin:g37994551738523",
   "awin:44466866190",
-  "awin:35481263436"
+  "awin:35481263436",
+  "awin:44746785862",
+  "awin:47038481368"
  ],
- "next_category": 1,
- "last_post": "2026-12-26T15:41:22+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-26T19:48:02+00:00",
  "videos": [
-  {
-   "t": "2026-12-19T14:59+00:00",
-   "title": "Sony Wireless Neckband Speaker - Black",
-   "beauty": false
-  },
   {
    "t": "2026-12-19T19:50+00:00",
    "title": "1980s Vintage Monet Butterfly Brooch",
@@ -796,16 +793,15 @@
    "t": "2026-12-26T15:42+00:00",
    "title": "Bric's Trama Shopping Bag - Volterra - Ocean Blue",
    "beauty": false
+  },
+  {
+   "t": "2026-12-26T19:49+00:00",
+   "title": "Angel Barocco Leather Portable Jewellery Box",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T11:48+00:00",
-   "number": 643,
-   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612231148024507D9A627960697A310\"}}"
-  },
   {
    "t": "2026-12-23T11:49+00:00",
    "number": 649,
@@ -949,6 +945,12 @@
    "number": 689,
    "title": "Bric's Trama Shopping Bag - Volterra - Ocean Blue",
    "result": "v_inbox_file~v2.7723638235947386902 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-26T19:49+00:00",
+   "number": 691,
+   "title": "Angel Barocco Leather Portable Jewellery Box",
+   "result": "v_inbox_file~v2.7723701886515382294 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
