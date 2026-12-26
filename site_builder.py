@@ -13,6 +13,7 @@ and viewers can type that number into the site's search box.
 import datetime
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -144,7 +145,9 @@ def head(title, desc):
             f'<a href="{INSTAGRAM}" rel="noopener" target="_blank">Instagram</a>'
             f'<a href="{PINTEREST}" rel="noopener" target="_blank">Pinterest</a>'
             f'<a href="privacy.html">Privacy</a>'
-            f'<a class="amz" href="{amazon_link()}" rel="sponsored noopener" target="_blank">'
+            # Via our /amazon jump page: on Android it opens the Amazon app directly WITH our tag,
+            # so app purchases still count (Amazon's own "Open in app" banner may drop the tag).
+            f'<a class="amz" href="amazon/" rel="sponsored noopener">'
             f'Amazon deals 🔥</a></nav></div></header>')
 
 
@@ -274,6 +277,25 @@ SCRIPT = """
 HIDDEN_FILE = ROOT / "state" / "hidden.txt"
 
 
+# Christmas products: shown from October to Christmas Eve, then kept off the site,
+# the videos and the pins until next autumn. ("Santa Maria Novella" is a perfume brand.)
+XMAS_RE = re.compile(
+    r"\b(christmas|xmas|advent calendar|advent|festive|santa(?! maria)|reindeer|snowman|snowy|"
+    r"stocking|selection box|bauble|baubles|nativity|gingerbread|candy cane|grinch|elf|"
+    r"wreath|tinsel|mistletoe|yule)\b", re.I)
+XMAS_BOARDS = {"Christmas Gift Ideas": "Gift Ideas", "Christmas Decor": None}
+
+
+def christmas_over(today=None):
+    """25 Dec to 30 Sep: Christmas things look out of date."""
+    today = today or datetime.date.today()
+    return not (today.month in (10, 11) or (today.month == 12 and today.day <= 24))
+
+
+def is_christmassy(deal):
+    return bool(XMAS_RE.search(deal.get("title") or ""))
+
+
 def hidden_numbers():
     """Deal numbers listed in state/hidden.txt (one per line) are left off the website."""
     if not HIDDEN_FILE.exists():
@@ -310,6 +332,11 @@ def top5_strip():
 def index_page(data):
     hide = hidden_numbers()
     deals = [x for x in data["deals"] if x.get("number") not in hide]
+    if christmas_over():
+        # After Christmas: drop Christmas products and decorations, and show the
+        # Christmas gift board's other deals (perfume sets etc.) under Gift Ideas.
+        deals = [dict(x, category=XMAS_BOARDS.get(x["category"], x["category"])) for x in deals
+                 if not is_christmassy(x) and XMAS_BOARDS.get(x["category"], "") is not None]
     cats = []
     for x in deals:
         if x["category"] not in cats:

@@ -12,6 +12,7 @@ import collections
 import colorsys
 import io
 import math
+import datetime
 import re
 import subprocess
 import textwrap
@@ -191,6 +192,26 @@ def price_tag(text, scale):
 
 # ---------- frame drawing ----------
 
+def gift_words(deal, today=None):
+    """Say "gift" only in the Nov-Dec gift season, or on the Valentine's / Mother's /
+    Father's Day boards in their own season. After Christmas it reads out of date."""
+    today = today or datetime.date.today()
+    if today.month in (11,) or (today.month == 12 and today.day <= 24):
+        return True
+    cat = deal.get("category") if isinstance(deal.get("category"), dict) else {}
+    return bool(cat.get("gift") and (cat.get("season") or cat.get("active_from")))
+
+
+# Board names shown on the video outside the gift season ("GIFTS FOR HIM" -> "FOR HIM").
+OFF_SEASON_LABEL = {"Gift Ideas": "Top Finds", "Gifts for Him": "For Him", "Gifts for Her": "For Her",
+                    "Christmas Gift Ideas": "Top Finds"}
+
+
+def board_label(deal):
+    name = deal["category"]["name"] if isinstance(deal.get("category"), dict) else str(deal.get("category") or "")
+    return name if gift_words(deal) else OFF_SEASON_LABEL.get(name, name)
+
+
 def hook_text(deal):
     """Big first-second headline: the saving for deals, the budget for gift ideas."""
     if deal["discount"]:
@@ -201,12 +222,13 @@ def hook_text(deal):
                           r"air fryer|microwave|mattress|radiator|washing|dryer|iron)\b", deal["title"].lower())
     if appliance:
         return "HOME ESSENTIAL"            # appliances aren't gifts
+    gift = gift_words(deal)
     if now > 100:
-        return "GIFT IDEA"                 # "under £200" reads oddly for £192
+        return "GIFT IDEA" if gift else "TOP FIND"   # "under £200" reads oddly for £192
     for cap in (10, 15, 20, 25, 30, 40, 50, 60, 75, 100):
         if now <= cap:
-            return f"GIFT UNDER £{cap}"
-    return "GIFT IDEA"
+            return f"GIFT UNDER £{cap}" if gift else f"ONLY £{now:.0f}" if now < 10 else f"UNDER £{cap}"
+    return "GIFT IDEA" if gift else "TOP FIND"
 
 
 def big_hook(deal):
@@ -229,6 +251,11 @@ def big_hook(deal):
     if deal["discount"]:
         return f"{brand} FOR {price}?!" if brand else f"{int(deal['discount'])}% OFF?!"
     cat = deal["category"]["name"] if isinstance(deal.get("category"), dict) else ""
+    if not gift_words(deal):
+        # After Christmas: no "gift" talk, just the find and the price.
+        if now <= 60:
+            return f"{brand} FOR {price}?" if brand else f"ONLY {price}?"
+        return f"{brand}: WORTH IT?" if brand else "WORTH THE MONEY?"
     if "Her" in cat:
         return "GIFT FOR HER SORTED?"
     if "Him" in cat:
@@ -314,7 +341,7 @@ def draw_frame(t, deal, base, product, logo):
     hy = 300
     d.rounded_rectangle([70, hy - 10, 70 + hw + 70, hy + 96], 53, fill=GOLD)
     d.text((105, hy + 43), hook, font=hf, fill=(58, 38, 0), anchor="lm")
-    sub = deal["category"]["name"].upper() + (f"  ·  #{num}" if num else "")
+    sub = board_label(deal).upper() + (f"  ·  #{num}" if num else "")
     d.text((72, hy + 140), sub, font=font(36, False), fill=SOFT, anchor="lm")
 
     # Product card: full size from frame one, slow zoom throughout

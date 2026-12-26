@@ -822,7 +822,8 @@ TIKTOK_SKIP_RE = re.compile(
     r"\b(washing machine|washer|dryer|dishwasher|fridge|freezer|oven|cooker|hob|microwave|"
     r"dehumidifier|humidifier|air purifier|vacuum|hoover|carpet cleaner|spot ?wash|steam mop|"
     r"food processor|chopper|blender|rice cooker|tv stand|tv unit|av stand|audio visual stand|"
-    r"sofa|wardrobe|chest of drawers|desk|cabinet|cable|adapter|adaptor|charger|router)\b", re.I)
+    r"sofa|wardrobe|chest of drawers|desk|cabinet|cable|adapter|adaptor|charger|router|"
+    r"baker ross|lino|printing ink)\b", re.I)
 
 
 def tiktok_ok(deal):
@@ -867,8 +868,10 @@ def find_deals(cfg, state, wanted):
             print(f"[{cat['name']}] search failed: {e}")
             continue
         taken = recent_titles_3d + [d["title"] for d in deals]
+        xmas_over = site_builder.christmas_over()
         candidates = [c for c in candidates
-                      if not brand_used(c, taken) and not TRADE_PACK_RE.search(c["title"])]
+                      if not brand_used(c, taken) and not TRADE_PACK_RE.search(c["title"])
+                      and not (xmas_over and site_builder.is_christmassy(c))]
         for c in candidates:
             c["category"] = cat
         if need_video:
@@ -933,6 +936,19 @@ FOR_HER = word_re(["women", "womens", "women's", "her", "ladies", "femme", "pour
 FOR_KIDS = word_re(["kids", "kid's", "children", "childrens", "children's", "child", "baby",
                     "toddler", "boys", "girls", "junior"])
 PRICE_BANDS = [10, 15, 20, 30, 50, 75, 100, 150, 200]
+
+
+def gift_words(deal, today=None):
+    """Say "gift" in captions and videos? In the Nov-Dec gift season, and on the
+    Valentine's / Mother's / Father's Day boards in their own season."""
+    today = today or datetime.date.today()
+    cat = deal.get("category") if isinstance(deal.get("category"), dict) else {}
+    seasonal = cat.get("gift") and (cat.get("season") or cat.get("active_from"))
+    return gift_season(today) or bool(seasonal)
+
+
+def no_saving_head(deal):
+    return "🎁 Gift idea" if gift_words(deal) else "✨ Top find"
 
 
 def gift_season(today):
@@ -1275,7 +1291,7 @@ def youtube_text(deal):
         head = f"{deal['discount']}% off {deal['title']}"
         price = f"Now £{deal['now']:.2f} ({deal.get('ref', 'was')} £{deal['was']:.2f}) at {deal['store']}."
     else:
-        head = f"Gift idea: {deal['title']}"
+        head = f"{no_saving_head(deal)[2:]}: {deal['title']}"
         price = f"£{deal['now']:.2f} at {deal['store']}."
     # "UK deal" up front: tells viewers (and YouTube) these are UK shops with UK delivery.
     title = "🇬🇧 UK deal: " + head[:76].rstrip(" ,.-") + " #Shorts"
@@ -1295,7 +1311,7 @@ def instagram_caption(deal):
         head = f"{deal['discount']}% off: {deal['title']}"
         price = f"Now £{deal['now']:.2f} ({deal.get('ref', 'was')} £{deal['was']:.2f}) at {deal['store']}."
     else:
-        head = f"🎁 Gift idea: {deal['title']}"
+        head = f"{no_saving_head(deal)}: {deal['title']}"
         price = f"£{deal['now']:.2f} at {deal['store']}."
     # Instagram allows at most 5 hashtags: the board's 3 topic tags + 2 of ours.
     tags = [t for t in deal["category"].get("hashtags", "").split() if t.startswith("#")]
@@ -1394,6 +1410,9 @@ def retry_tiktok(state):
     keep = []
     cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=2)).isoformat()
     for item in queue:
+        if not tiktok_ok(item) or (site_builder.christmas_over() and site_builder.is_christmassy(item)):
+            print(f"TikTok retry dropped (not a TikTok deal): #{item.get('number')}")
+            continue
         if item.get("queued", "") < cutoff or item.get("tries", 0) >= 3:
             print(f"TikTok retry dropped: #{item.get('number')}")
             continue

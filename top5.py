@@ -89,7 +89,8 @@ MIN_DISCOUNT = 25
 def qualifies(d):
     t = d.get("title") or ""
     return (d.get("discount", 0) >= MIN_DISCOUNT and not dealbot.TRADE_PACK_RE.search(t)
-            and not dealbot.NO_VIDEO_RE.search(t) and not WEAK_RE.search(t))
+            and not dealbot.NO_VIDEO_RE.search(t) and not WEAK_RE.search(t)
+            and not (site_builder.christmas_over() and site_builder.is_christmassy(d)))
 
 
 def pick(rows):
