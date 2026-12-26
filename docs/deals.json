@@ -1,6 +1,48 @@
 {
- "next_number": 686,
+ "next_number": 689,
  "deals": [
+  {
+   "number": 688,
+   "id": "awin:g37994551738523",
+   "title": "P.F. Candle Co. Pinon",
+   "category": "Home & Kitchen",
+   "store": "Candles Direct",
+   "now": 13.0,
+   "was": 13.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/P.F.-Candle-Co.-Pinon-Incense-Sticks-1.jpg?v=1613685363",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fp-f-candle-co-pinon-incense-sticks%3Fvariant%3D37994551738523",
+   "posted": "2026-12-26T11:47+00:00"
+  },
+  {
+   "number": 687,
+   "id": "awin:40846894366",
+   "title": "Avant Skincare Hi-Retinol Restoring and Lifting Serum",
+   "category": "Beauty & Fragrance",
+   "store": "Avant Skincare",
+   "now": 61.0,
+   "was": 87.0,
+   "ref": "was",
+   "discount": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV0225060762540454Hi-RetinolRestoringandLiftingSerum-_1.jpg?v=1757927317",
+   "link": "https://www.awin1.com/pclick.php?p=40846894366&a=3117788&m=19244",
+   "posted": "2026-12-26T11:47+00:00"
+  },
+  {
+   "number": 686,
+   "id": "awin:41886277843",
+   "title": "Reporter For Men - 75ml Eau De Toilette Spray",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 26.0,
+   "was": 36.0,
+   "ref": "RRP",
+   "discount": 28,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1709296074-55827800.jpg&feedId=53233&k=5410fb669a9eddbdc3bae919b10c519cf96c40f6",
+   "link": "https://www.awin1.com/pclick.php?p=41886277843&a=3117788&m=22373",
+   "posted": "2026-12-26T11:47+00:00"
+  },
   {
    "number": 685,
    "id": "awin:g54979235938630",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/products/505508_STANDARD__000_20191227-1_bb58eb78-aed3-4f6a-9b90-7f8803039208-861183.jpg?v=1707133275",
    "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fforever-flowerz-happy-hydrangeas-bumper-kit%3Fvariant%3D33330293702715",
    "posted": "2026-12-14T11:47+00:00"
-  },
-  {
-   "number": 538,
-   "id": "awin:46424957176",
-   "title": "Rochas Mademoiselle In Black For Women - 50ml Eau De Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 24.95,
-   "was": 36.0,
-   "ref": "RRP",
-   "discount": 31,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1625066677-39320900.jpg&feedId=53233&k=c2711634a72ede85071267d6f1eef8e0a785d426",
-   "link": "https://www.awin1.com/pclick.php?p=46424957176&a=3117788&m=22373",
-   "posted": "2026-12-14T11:47+00:00"
-  },
-  {
-   "number": 537,
-   "id": "awin:43529249600",
-   "title": "LG Go XG2 Portable Bluetooth Speaker - Black",
-   "category": "Home & Kitchen",
-   "store": "PRC Direct",
-   "now": 59.0,
-   "was": 59.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=41368",
-   "link": "https://www.awin1.com/pclick.php?p=43529249600&a=3117788&m=3631",
-   "posted": "2026-12-14T06:48+00:00"
-  },
-  {
-   "number": 536,
-   "id": "awin:g43720078262423",
-   "title": "Top Gun Rivet 3 Piece Gift Set: Eau de Toilette 100ml - Hair  Body Wash 100ml -",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 12.83,
-   "was": 12.83,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037043.jpg?v=1709504757",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Ftop-gun-rivet-3-piece-gift-set-eau-de-toilette-100ml-hair-body-wash-100ml-aftershave-balm-100ml%3Fvariant%3D43720078262423",
-   "posted": "2026-12-14T06:48+00:00"
   }
  ]
 }

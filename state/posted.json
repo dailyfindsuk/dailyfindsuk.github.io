@@ -587,16 +587,14 @@
   "awin:32067604341",
   "awin:41387524552",
   "awin:39112685006",
-  "awin:g54979235938630"
+  "awin:g54979235938630",
+  "awin:41886277843",
+  "awin:40846894366",
+  "awin:g37994551738523"
  ],
- "next_category": 4,
- "last_post": "2026-12-26T07:48:03+00:00",
+ "next_category": 11,
+ "last_post": "2026-12-26T11:47:59+00:00",
  "videos": [
-  {
-   "t": "2026-12-19T07:49+00:00",
-   "title": "Sara Miller Mini Backpack - Midnight Leopard",
-   "beauty": false
-  },
   {
    "t": "2026-12-19T11:49+00:00",
    "title": "Meaco (U.K.) Limited MeacoDry Arete One 25L Dehumidifier / Air Purifier",
@@ -791,16 +789,15 @@
    "t": "2026-12-26T07:49+00:00",
    "title": "Beko AeroPerfect CIMY91X 60cm Built In Single Multi - function Oven - Stainless Steel",
    "beauty": false
+  },
+  {
+   "t": "2026-12-26T11:49+00:00",
+   "title": "P.F. Candle Co. Pinon",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T07:48+00:00",
-   "number": 645,
-   "title": "Oscar De La Renta Oscar For Men - Gift Set With 10",
-   "result": "RETRY v_inbox_file~v2.7722402841209505814 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-23T07:50+00:00",
    "number": 648,
@@ -944,6 +941,12 @@
    "number": 681,
    "title": "Armaf Club De Nuit Intense Men 105ml Eau de Toilet",
    "result": "v_inbox_file~v2.7723323263287527446 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-26T11:49+00:00",
+   "number": 688,
+   "title": "P.F. Candle Co. Pinon",
+   "result": "v_inbox_file~v2.7723578189666371606 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
