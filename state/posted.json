@@ -594,16 +594,13 @@
   "awin:44466866190",
   "awin:35481263436",
   "awin:44746785862",
-  "awin:47038481368"
+  "awin:47038481368",
+  "awin:33523277249",
+  "awin:g37975402676379"
  ],
- "next_category": 5,
- "last_post": "2026-12-26T19:48:02+00:00",
+ "next_category": 11,
+ "last_post": "2026-12-26T23:05:54+00:00",
  "videos": [
-  {
-   "t": "2026-12-19T19:50+00:00",
-   "title": "1980s Vintage Monet Butterfly Brooch",
-   "beauty": false
-  },
   {
    "t": "2026-12-19T22:37+00:00",
    "title": "Ralph Lauren Polo Cologne - 59ml Cologne Intense Spray",
@@ -798,16 +795,15 @@
    "t": "2026-12-26T19:49+00:00",
    "title": "Angel Barocco Leather Portable Jewellery Box",
    "beauty": false
+  },
+  {
+   "t": "2026-12-26T23:07+00:00",
+   "title": "Goldwell DualSenses Colour 60 Second Treatment 500ml",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W50",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T11:49+00:00",
-   "number": 649,
-   "title": "Oreo Dairy Milk Chocolate & Oreo Biscuits Selectio",
-   "result": "v_inbox_file~v2.7722464158352001046 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-23T15:16+00:00",
    "number": 651,
@@ -951,6 +947,12 @@
    "number": 691,
    "title": "Angel Barocco Leather Portable Jewellery Box",
    "result": "v_inbox_file~v2.7723701886515382294 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-26T23:07+00:00",
+   "number": 693,
+   "title": "Goldwell DualSenses Colour 60 Second Treatment 500",
+   "result": "v_inbox_file~v2.7723753018411485206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
