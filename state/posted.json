@@ -605,16 +605,13 @@
   "awin:47005665820",
   "awin:38878027985",
   "awin:37453199456",
-  "awin:29722987807"
+  "awin:29722987807",
+  "awin:43147910860",
+  "awin:43487950238"
  ],
- "next_category": 4,
- "last_post": "2026-12-27T18:29:15+00:00",
+ "next_category": 6,
+ "last_post": "2026-12-27T22:26:44+00:00",
  "videos": [
-  {
-   "t": "2026-12-20T19:49+00:00",
-   "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10ml + Born Lovely EDP 50ml & 10ml",
-   "beauty": true
-  },
   {
    "t": "2026-12-20T22:56+00:00",
    "title": "Cadbury I Love You Large Chocolate Gift Box",
@@ -809,22 +806,15 @@
    "t": "2026-12-27T18:30+00:00",
    "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
    "beauty": false
+  },
+  {
+   "t": "2026-12-27T22:27+00:00",
+   "title": "American Crew Pomade For Men 85g",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T21:39+00:00",
-   "number": 653,
-   "title": "Hugo Boss 1513975 Associate Men's Watch",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122321390169EB1C03AD449663B942\"}}"
-  },
-  {
-   "t": "2026-12-23T21:40+00:00",
-   "number": 655,
-   "title": "Rochas Girl Life EDP Refillable Spray 150ml",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122321403702F9D7FCE8D7462EAE3D\"}}"
-  },
   {
    "t": "2026-12-24T01:32+00:00",
    "number": 651,
@@ -962,25 +952,37 @@
    "number": 703,
    "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261227183023FFAB6CD3D0FB0A66262A\"}}"
+  },
+  {
+   "t": "2026-12-27T22:26+00:00",
+   "number": 703,
+   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
+   "result": "RETRY v_inbox_file~v2.7724113463518152726 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-27T22:27+00:00",
+   "number": 704,
+   "title": "American Crew Pomade For Men 85g",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612272227563E8018679AA04D667082\"}}"
   }
  ],
  "tiktok_retry": [
   {
-   "id": "awin:29722987807",
-   "number": 703,
-   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
-   "now": 11.49,
-   "was": 11.49,
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/d/cdm_850g_mob_opt_no_roundel.jpg",
-   "store": "Cadbury Gifts Direct",
-   "link": "https://www.awin1.com/pclick.php?p=29722987807&a=3117788&m=736",
+   "id": "awin:43147910860",
+   "number": 704,
+   "title": "American Crew Pomade For Men 85g",
+   "now": 13.7,
+   "was": 18.99,
+   "discount": 28,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1769172971-18825600.png&feedId=53233&k=f1c44c380bb1d72360b50159fdef6f05584fc74e",
+   "store": "Scentsational",
+   "link": "https://www.awin1.com/pclick.php?p=43147910860&a=3117788&m=22373",
    "ref": "RRP",
-   "brand": "",
+   "brand": "American Crew",
    "category": {
-    "name": "Gift Ideas"
+    "name": "Gifts for Him"
    },
-   "queued": "2026-12-27T18:30+00:00",
+   "queued": "2026-12-27T22:27+00:00",
    "tries": 0
   }
  ]
