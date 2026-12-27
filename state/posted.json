@@ -599,16 +599,13 @@
   "awin:g37975402676379",
   "awin:46535933485",
   "awin:45565422785",
-  "awin:g42452719796439"
+  "awin:g42452719796439",
+  "awin:g33344408453179",
+  "awin:35586432514"
  ],
- "next_category": 1,
- "last_post": "2026-12-27T07:47:56+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-27T11:47:52+00:00",
  "videos": [
-  {
-   "t": "2026-12-20T07:51+00:00",
-   "title": "Alphason Audio Visual Stand For TVs Up To 60``, Black Finish",
-   "beauty": false
-  },
   {
    "t": "2026-12-20T11:49+00:00",
    "title": "Pandora Silver Double Candy Cane Heart Christmas Dangle Charm",
@@ -803,16 +800,15 @@
    "t": "2026-12-27T07:49+00:00",
    "title": "Starlight Beds\u00e2\u201e\u00a2 Dual-Sided Open Coil Spring Mattress \u2013 7-inch Deep - 3ft Single Mattress (90cm by 190cm)",
    "beauty": false
+  },
+  {
+   "t": "2026-12-27T11:49+00:00",
+   "title": "Craft Buddy Ornamental Metal Flowers with Shimmer Stones - 328 Pieces - Summer",
+   "beauty": false
   }
  ],
- "top5_week": "2026-W50",
+ "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T15:16+00:00",
-   "number": 651,
-   "title": "Cadbury Birthday Large Chocolate Gift Box",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223151559FD354915D4A140D2CD83\"}}"
-  },
   {
    "t": "2026-12-23T18:15+00:00",
    "number": 651,
@@ -956,6 +952,12 @@
    "number": 693,
    "title": "Goldwell DualSenses Colour 60 Second Treatment 500",
    "result": "v_inbox_file~v2.7723753018411485206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-27T11:49+00:00",
+   "number": 698,
+   "title": "Craft Buddy Ornamental Metal Flowers with Shimmer ",
+   "result": "v_inbox_file~v2.7723949279701829654 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
