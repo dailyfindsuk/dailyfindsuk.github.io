@@ -603,16 +603,13 @@
   "awin:g33344408453179",
   "awin:35586432514",
   "awin:47005665820",
-  "awin:38878027985"
+  "awin:38878027985",
+  "awin:37453199456",
+  "awin:29722987807"
  ],
- "next_category": 11,
- "last_post": "2026-12-27T14:50:28+00:00",
+ "next_category": 4,
+ "last_post": "2026-12-27T18:29:15+00:00",
  "videos": [
-  {
-   "t": "2026-12-20T15:15+00:00",
-   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / Navy",
-   "beauty": false
-  },
   {
    "t": "2026-12-20T19:49+00:00",
    "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10ml + Born Lovely EDP 50ml & 10ml",
@@ -807,22 +804,15 @@
    "t": "2026-12-27T14:51+00:00",
    "title": "Meaco DD8L Zambezi Water Tank",
    "beauty": false
+  },
+  {
+   "t": "2026-12-27T18:30+00:00",
+   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-23T18:16+00:00",
-   "number": 653,
-   "title": "Hugo Boss 1513975 Associate Men's Watch",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223181651B0B2A0B94F65FAF70D5D\"}}"
-  },
-  {
-   "t": "2026-12-23T21:38+00:00",
-   "number": 651,
-   "title": "Cadbury Birthday Large Chocolate Gift Box",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261223213832251B9A5B4D511C7D4119\"}}"
-  },
   {
    "t": "2026-12-23T21:39+00:00",
    "number": 653,
@@ -960,25 +950,37 @@
    "number": 701,
    "title": "Meaco DD8L Zambezi Water Tank",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261227145138D62F867B6F92B818DFFC\"}}"
+  },
+  {
+   "t": "2026-12-27T18:28+00:00",
+   "number": 701,
+   "title": "Meaco DD8L Zambezi Water Tank",
+   "result": "RETRY v_inbox_file~v2.7724052169011365910 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-27T18:30+00:00",
+   "number": 703,
+   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261227183023FFAB6CD3D0FB0A66262A\"}}"
   }
  ],
  "tiktok_retry": [
   {
-   "id": "awin:38878027985",
-   "number": 701,
-   "title": "Meaco DD8L Zambezi Water Tank",
-   "now": 25.0,
-   "was": 25.0,
+   "id": "awin:29722987807",
+   "number": 703,
+   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
+   "now": 11.49,
+   "was": 11.49,
    "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/UK_DD8Lzambezi_watertank_700x700_15c55b3a-6451-4127-b107-1456cd145c4b.jpg?v=1742913185",
-   "store": "Meaco UK",
-   "link": "https://www.awin1.com/pclick.php?p=38878027985&a=3117788&m=31711",
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/d/cdm_850g_mob_opt_no_roundel.jpg",
+   "store": "Cadbury Gifts Direct",
+   "link": "https://www.awin1.com/pclick.php?p=29722987807&a=3117788&m=736",
    "ref": "RRP",
-   "brand": "Meaco",
+   "brand": "",
    "category": {
-    "name": "Home & Kitchen"
+    "name": "Gift Ideas"
    },
-   "queued": "2026-12-27T14:51+00:00",
+   "queued": "2026-12-27T18:30+00:00",
    "tries": 0
   }
  ]

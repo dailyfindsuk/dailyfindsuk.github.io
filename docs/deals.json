@@ -1,6 +1,34 @@
 {
- "next_number": 702,
+ "next_number": 704,
  "deals": [
+  {
+   "number": 703,
+   "id": "awin:29722987807",
+   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
+   "category": "Gift Ideas",
+   "store": "Cadbury Gifts Direct",
+   "now": 11.49,
+   "was": 11.49,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/d/cdm_850g_mob_opt_no_roundel.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=29722987807&a=3117788&m=736",
+   "posted": "2026-12-27T18:29+00:00"
+  },
+  {
+   "number": 702,
+   "id": "awin:37453199456",
+   "title": "Geepas 7-Speed White Turbo Hand Mixer With Whisk Attachment",
+   "category": "Home & Kitchen",
+   "store": "Geepas",
+   "now": 14.99,
+   "was": 14.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/GHM43012-WT-1.jpg?v=1723460275",
+   "link": "https://www.awin1.com/pclick.php?p=37453199456&a=3117788&m=46851",
+   "posted": "2026-12-27T18:29+00:00"
+  },
   {
    "number": 701,
    "id": "awin:38878027985",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/serapian-washbag-stepan-sustainable-black-eclipse-black-eclipse-800310-8052676018768-67086387380605.jpg?v=1775637431",
    "link": "https://www.awin1.com/pclick.php?p=43879445950&a=3117788&m=121020",
    "posted": "2026-12-15T14:05+00:00"
-  },
-  {
-   "number": 553,
-   "id": "awin:47114965834",
-   "title": "Hugo Boss Ma Vie 30ml EDP-S",
-   "category": "Beauty & Fragrance",
-   "store": "Scentsational",
-   "now": 17.5,
-   "was": 56.0,
-   "ref": "RRP",
-   "discount": 69,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796836589-22339200.png&feedId=53233&k=3deddb1a5ec2313df84016e163c70ce21c42b3a3",
-   "link": "https://www.awin1.com/pclick.php?p=47114965834&a=3117788&m=22373",
-   "posted": "2026-12-15T14:05+00:00"
-  },
-  {
-   "number": 552,
-   "id": "awin:g55838334288251",
-   "title": "Mococo Personalised Silver Engravable Spinner Necklace",
-   "category": "Christmas Gift Ideas",
-   "store": "Mococo Jewellery",
-   "now": 55.0,
-   "was": 55.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/SilverEngravedDiscNecklace.webp?v=1795446082",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-silver-engravable-spinner-necklace%3Fvariant%3D55838334288251",
-   "posted": "2026-12-15T10:48+00:00"
   }
  ]
 }
