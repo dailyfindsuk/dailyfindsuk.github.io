@@ -1,6 +1,34 @@
 {
- "next_number": 700,
+ "next_number": 702,
  "deals": [
+  {
+   "number": 701,
+   "id": "awin:38878027985",
+   "title": "Meaco DD8L Zambezi Water Tank",
+   "category": "Home & Kitchen",
+   "store": "Meaco UK",
+   "now": 25.0,
+   "was": 25.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/UK_DD8Lzambezi_watertank_700x700_15c55b3a-6451-4127-b107-1456cd145c4b.jpg?v=1742913185",
+   "link": "https://www.awin1.com/pclick.php?p=38878027985&a=3117788&m=31711",
+   "posted": "2026-12-27T14:50+00:00"
+  },
+  {
+   "number": 700,
+   "id": "awin:47005665820",
+   "title": "Medicube PDRN Pink Collagen Glow Jelly Mist Serum 100ml",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 13.0,
+   "was": 34.0,
+   "ref": "RRP",
+   "discount": 62,
+   "image": "https://www.scentsational.com/images/products/1796046016-30525700.png",
+   "link": "https://www.awin1.com/pclick.php?p=47005665820&a=3117788&m=22373",
+   "posted": "2026-12-27T14:50+00:00"
+  },
   {
    "number": 699,
    "id": "awin:35586432514",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/SilverEngravedDiscNecklace.webp?v=1795446082",
    "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-silver-engravable-spinner-necklace%3Fvariant%3D55838334288251",
    "posted": "2026-12-15T10:48+00:00"
-  },
-  {
-   "number": 551,
-   "id": "awin:45990528410",
-   "title": "Calvin Klein Obsession For Men - 125ml Eau De Toilette Spray",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 19.95,
-   "was": 80.0,
-   "ref": "RRP",
-   "discount": 75,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1621525367-76532700.jpg&feedId=53233&k=a273955041e0273d2ec388b735e4231d3b3092f7",
-   "link": "https://www.awin1.com/pclick.php?p=45990528410&a=3117788&m=22373",
-   "posted": "2026-12-15T10:48+00:00"
-  },
-  {
-   "number": 550,
-   "id": "awin:g14520645746777",
-   "title": "1980s Vintage D'Orlan Jewel Floral Swarovski Crystal Necklace",
-   "category": "Gift Ideas",
-   "store": "Susan Caplan",
-   "now": 355.0,
-   "was": 355.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/1011/7126/products/WNL001329.jpg?v=1742316023",
-   "link": "https://www.awin1.com/cread.php?awinmid=128663&awinaffid=3117788&ued=https%3A%2F%2Fsusancaplan.co.uk%2Fproducts%2F1980s-vintage-dorlan-jewel-floral-swarovski-crystal-necklace%3Fvariant%3D14520645746777",
-   "posted": "2026-12-15T07:47+00:00"
   }
  ]
 }
