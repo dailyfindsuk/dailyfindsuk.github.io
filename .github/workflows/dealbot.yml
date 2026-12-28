@@ -72,6 +72,8 @@ jobs:
           BOT_SCHEDULED: ${{ inputs.scheduled }}
         run: python dealbot.py ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Save list of posted items
+        # Save even if the bot step failed (e.g. pins skipped), so nothing is posted twice.
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "dealbot"
           git config user.email "dealbot@users.noreply.github.com"
