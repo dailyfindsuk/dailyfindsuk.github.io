@@ -1,6 +1,34 @@
 {
- "next_number": 706,
+ "next_number": 708,
  "deals": [
+  {
+   "number": 707,
+   "id": "awin:40224094171",
+   "title": "Playpress RNLI Lifeboat House",
+   "category": "Baby & Kids",
+   "store": "PlayPress Toys UK",
+   "now": 15.0,
+   "was": 15.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/main-goty.jpg?v=1708434555",
+   "link": "https://www.awin1.com/pclick.php?p=40224094171&a=3117788&m=101445",
+   "posted": "2026-12-28T15:37+00:00"
+  },
+  {
+   "number": 706,
+   "id": "awin:46306002759",
+   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glacier",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 153.0,
+   "was": 255.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_150705_glacier_m.jpg?v=1791891669",
+   "link": "https://www.awin1.com/pclick.php?p=46306002759&a=3117788&m=121020",
+   "posted": "2026-12-28T15:37+00:00"
+  },
   {
    "number": 705,
    "id": "awin:43487950238",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0900/7084/3719/files/you-should-see-the-size-of-my-sack-funny-christmas-jumper-purple.jpg?v=1794506132",
    "link": "https://www.awin1.com/cread.php?awinmid=66586&awinaffid=3117788&ued=https%3A%2F%2Fbadshirt.club%2Fproducts%2Fyou-should-see-the-size-of-my-sack-funny-christmas-jumper%3Fvariant%3D55781579555143",
    "posted": "2026-12-16T03:14+00:00"
-  },
-  {
-   "number": 557,
-   "id": "awin:37876534935",
-   "title": "Valentino Gold For Women - 100ml Eau De Parfum Spray",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 60.0,
-   "was": 80.0,
-   "ref": "RRP",
-   "discount": 25,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566234087-41937100.jpg&feedId=53233&k=22591ac875999d299af7fc15e5143b8feb6d726c",
-   "link": "https://www.awin1.com/pclick.php?p=37876534935&a=3117788&m=22373",
-   "posted": "2026-12-15T19:47+00:00"
-  },
-  {
-   "number": 556,
-   "id": "awin:43154614738",
-   "title": "MeacoDry ABC 10L Dehumidifier",
-   "category": "Home & Kitchen",
-   "store": "Meaco UK",
-   "now": 129.99,
-   "was": 129.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0371/8378/3043/files/MeacoDry_ABC_10L_Silver.jpg?v=1755080389",
-   "link": "https://www.awin1.com/pclick.php?p=43154614738&a=3117788&m=31711",
-   "posted": "2026-12-15T19:47+00:00"
   }
  ]
 }

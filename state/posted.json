@@ -607,16 +607,13 @@
   "awin:37453199456",
   "awin:29722987807",
   "awin:43147910860",
-  "awin:43487950238"
+  "awin:43487950238",
+  "awin:46306002759",
+  "awin:40224094171"
  ],
- "next_category": 6,
- "last_post": "2026-12-27T22:26:44+00:00",
+ "next_category": 10,
+ "last_post": "2026-12-28T15:37:05+00:00",
  "videos": [
-  {
-   "t": "2026-12-20T22:56+00:00",
-   "title": "Cadbury I Love You Large Chocolate Gift Box",
-   "beauty": false
-  },
   {
    "t": "2026-12-21T07:50+00:00",
    "title": "Revlon Equave Summer Gift Set - Hydro Detangling Conditioner 200ml & Sun Protection Conditioner 100ml",
@@ -811,22 +808,15 @@
    "t": "2026-12-27T22:27+00:00",
    "title": "American Crew Pomade For Men 85g",
    "beauty": false
+  },
+  {
+   "t": "2026-12-28T15:38+00:00",
+   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glacier",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-24T01:32+00:00",
-   "number": 651,
-   "title": "Cadbury Birthday Large Chocolate Gift Box",
-   "result": "RETRY v_inbox_file~v2.7722677008702031894 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-24T01:34+00:00",
-   "number": 653,
-   "title": "Hugo Boss 1513975 Associate Men's Watch",
-   "result": "RETRY v_inbox_file~v2.7722677224607877143 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-24T01:35+00:00",
    "number": 655,
@@ -964,6 +954,18 @@
    "number": 704,
    "title": "American Crew Pomade For Men 85g",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612272227563E8018679AA04D667082\"}}"
+  },
+  {
+   "t": "2026-12-28T15:36+00:00",
+   "number": 704,
+   "title": "American Crew Pomade For Men 85g",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261228153653496FADBC92E0B24F5350\"}}"
+  },
+  {
+   "t": "2026-12-28T15:38+00:00",
+   "number": 706,
+   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glaci",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612281538077BEA1BD70D5E72501A3D\"}}"
   }
  ],
  "tiktok_retry": [
@@ -983,6 +985,24 @@
     "name": "Gifts for Him"
    },
    "queued": "2026-12-27T22:27+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:46306002759",
+   "number": 706,
+   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glacier",
+   "now": 153.0,
+   "was": 255.0,
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_150705_glacier_m.jpg?v=1791891669",
+   "store": "Case Luggage",
+   "link": "https://www.awin1.com/pclick.php?p=46306002759&a=3117788&m=121020",
+   "ref": "RRP",
+   "brand": "Samsonite",
+   "category": {
+    "name": "Camping & Travel"
+   },
+   "queued": "2026-12-28T15:38+00:00",
    "tries": 0
   }
  ]
