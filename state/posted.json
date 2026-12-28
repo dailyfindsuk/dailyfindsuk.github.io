@@ -611,16 +611,13 @@
   "awin:46306002759",
   "awin:40224094171",
   "awin:37706420543",
-  "awin:42931846823"
+  "awin:42931846823",
+  "awin:g42452719960279",
+  "awin:47289798411"
  ],
- "next_category": 15,
- "last_post": "2026-12-28T19:48:53+00:00",
+ "next_category": 3,
+ "last_post": "2026-12-28T23:22:09+00:00",
  "videos": [
-  {
-   "t": "2026-12-21T11:49+00:00",
-   "title": "Geepas 1.2L Two-Speed Food Processor & Mini Chopper 400W",
-   "beauty": false
-  },
   {
    "t": "2026-12-21T16:48+00:00",
    "title": "Daisy London Silver Plate Shrimps Double Heart Personalised Necklace",
@@ -815,28 +812,15 @@
    "t": "2026-12-28T19:49+00:00",
    "title": "Sara Miller Small Zip Around Purse - Smokey Blue Birds",
    "beauty": false
+  },
+  {
+   "t": "2026-12-28T23:23+00:00",
+   "title": "DKNY Be Delicious Women 30ml EDP Spray",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-24T07:49+00:00",
-   "number": 657,
-   "title": "Baker Ross Lino Block Printing Ink Set 100ml (Pack",
-   "result": "RETRY v_inbox_file~v2.7722773777301604374 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-24T07:51+00:00",
-   "number": 659,
-   "title": "Shark HydroVac Cordless Hard Floor Cleaner - Charc",
-   "result": "v_inbox_file~v2.7722774804792625174 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-24T11:47+00:00",
-   "number": 655,
-   "title": "Rochas Girl Life EDP Refillable Spray 150ml",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026122411475559DD4A21D67E49A96BD4\"}}"
-  },
   {
    "t": "2026-12-24T11:49+00:00",
    "number": 661,
@@ -968,27 +952,27 @@
    "number": 709,
    "title": "Sara Miller Small Zip Around Purse - Smokey Blue B",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261228194956482DDDBBF6C4F4901FA1\"}}"
+  },
+  {
+   "t": "2026-12-28T23:21+00:00",
+   "number": 706,
+   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glaci",
+   "result": "RETRY v_inbox_file~v2.7724498503225018390 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-28T23:21+00:00",
+   "number": 709,
+   "title": "Sara Miller Small Zip Around Purse - Smokey Blue B",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261228232152B6EDA24C5207A3CA6F05\"}}"
+  },
+  {
+   "t": "2026-12-28T23:23+00:00",
+   "number": 711,
+   "title": "DKNY Be Delicious Women 30ml EDP Spray",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612282323125A49A3E673B4D5C77D3C\"}}"
   }
  ],
  "tiktok_retry": [
-  {
-   "id": "awin:46306002759",
-   "number": 706,
-   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glacier",
-   "now": 153.0,
-   "was": 255.0,
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_150705_glacier_m.jpg?v=1791891669",
-   "store": "Case Luggage",
-   "link": "https://www.awin1.com/pclick.php?p=46306002759&a=3117788&m=121020",
-   "ref": "RRP",
-   "brand": "Samsonite",
-   "category": {
-    "name": "Camping & Travel"
-   },
-   "queued": "2026-12-28T15:38+00:00",
-   "tries": 1
-  },
   {
    "id": "awin:42931846823",
    "number": 709,
@@ -1005,6 +989,24 @@
     "name": "Gifts for Her"
    },
    "queued": "2026-12-28T19:49+00:00",
+   "tries": 1
+  },
+  {
+   "id": "awin:47289798411",
+   "number": 711,
+   "title": "DKNY Be Delicious Women 30ml EDP Spray",
+   "now": 16.0,
+   "was": 47.0,
+   "discount": 66,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1776334576-94187800.png&feedId=53233&k=9e4613560107050a022a7b5be3031754bdcb2562",
+   "store": "Scentsational",
+   "link": "https://www.awin1.com/pclick.php?p=47289798411&a=3117788&m=22373",
+   "ref": "RRP",
+   "brand": "DKNY",
+   "category": {
+    "name": "Gifts for Her"
+   },
+   "queued": "2026-12-28T23:23+00:00",
    "tries": 0
   }
  ]
