@@ -915,8 +915,8 @@ def pin_token():
         timeout=30,
     )
     if r.status_code != 200:
-        sys.exit(f"Pinterest token refresh failed ({r.status_code}): {r.text}\n"
-                 "The refresh token may have expired. Run: python dealbot.py --auth")
+        raise RuntimeError(f"Pinterest token refresh failed ({r.status_code}): {r.text}\n"
+                           "The refresh token may have expired. Run: python dealbot.py --auth")
     return r.json()["access_token"]
 
 
@@ -1252,15 +1252,25 @@ def cmd_run(cfg, dry_run, count=None):
     if not ready:
         save_state(state)
         return
-    token = pin_token()
+    # A Pinterest login problem only skips the pins: the website, YouTube, Instagram
+    # and TikTok still go out, and the run is marked failed at the end so GitHub emails you.
+    pin_error = None
+    try:
+        token = pin_token()
+    except (RuntimeError, requests.RequestException) as e:
+        pin_error, token = str(e), None
+        print(f"PINTEREST SKIPPED: {pin_error}")
     done = []
     number = site_builder.next_number()
     for d in ready:
         d["number"] = number   # shown on the pin image and the website
         number += 1
         try:
-            pin = post_pin(token, d)
-            print(f"Posted pin {pin.get('id')}: {d['title'][:60]}")
+            if token is None:
+                print(f"No pin (Pinterest login problem), still posting elsewhere: {d['title'][:60]}")
+            else:
+                pin = post_pin(token, d)
+                print(f"Posted pin {pin.get('id')}: {d['title'][:60]}")
             state["posted"].append(d["id"])
             state["last_post"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
             done.append(d)
@@ -1282,6 +1292,8 @@ def cmd_run(cfg, dry_run, count=None):
             print("No deal this run suits a video (beds, repeats), so no video this time.")
         save_tiktok_log(state)
         save_state(state)
+    if pin_error:
+        sys.exit("Pins skipped this run, everything else posted. " + pin_error)
 
 
 def youtube_text(deal):
