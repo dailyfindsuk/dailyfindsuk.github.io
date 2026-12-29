@@ -618,16 +618,13 @@
   "awin:47289798403",
   "awin:47114963263",
   "awin:g42919515553973",
-  "awin:41751799275"
+  "awin:41751799275",
+  "awin:47218903985",
+  "awin:44953080278"
  ],
- "next_category": 1,
- "last_post": "2026-12-29T07:48:33+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-29T11:48:33+00:00",
  "videos": [
-  {
-   "t": "2026-12-21T23:18+00:00",
-   "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
-   "beauty": true
-  },
   {
    "t": "2026-12-22T02:44+00:00",
    "title": "Cadbury Giant Christmas Selection Box (Bundle of 2)",
@@ -822,22 +819,15 @@
    "t": "2026-12-29T07:49+00:00",
    "title": "Meaco (U.K.) Limited MeacoDry Arete Two 20L Dehumidifier / Air Purifier",
    "beauty": false
+  },
+  {
+   "t": "2026-12-29T11:49+00:00",
+   "title": "Bunches Stephanotis Plant",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-25T01:25+00:00",
-   "number": 668,
-   "title": "Paloma Picasso 50ml EDT Spray",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261225012515E950E419BE976083473C\"}}"
-  },
-  {
-   "t": "2026-12-25T07:49+00:00",
-   "number": 668,
-   "title": "Paloma Picasso 50ml EDT Spray",
-   "result": "RETRY v_inbox_file~v2.7723144863478417430 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-25T07:51+00:00",
    "number": 673,
@@ -975,6 +965,18 @@
    "number": 711,
    "title": "DKNY Be Delicious Women 30ml EDP Spray",
    "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612290748053B0261185F6F6D0603C0\"}}"
+  },
+  {
+   "t": "2026-12-29T11:47+00:00",
+   "number": 711,
+   "title": "DKNY Be Delicious Women 30ml EDP Spray",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261229114756742892E20B187D32A7E3\"}}"
+  },
+  {
+   "t": "2026-12-29T11:49+00:00",
+   "number": 717,
+   "title": "Bunches Stephanotis Plant",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261229114937AC791AFE32F33239FC3B\"}}"
   }
  ],
  "tiktok_retry": [
@@ -994,7 +996,25 @@
     "name": "Gifts for Her"
    },
    "queued": "2026-12-28T23:23+00:00",
-   "tries": 2
+   "tries": 3
+  },
+  {
+   "id": "awin:47218903985",
+   "number": 717,
+   "title": "Bunches Stephanotis Plant",
+   "now": 28.95,
+   "was": 28.95,
+   "discount": 0,
+   "image": "https://media.bunches.co.uk/products/pstep-1.jpg",
+   "store": "Bunches.co.uk",
+   "link": "https://www.awin1.com/pclick.php?p=47218903985&a=3117788&m=488",
+   "ref": "RRP",
+   "brand": "Bunches",
+   "category": {
+    "name": "Gift Ideas"
+   },
+   "queued": "2026-12-29T11:49+00:00",
+   "tries": 0
   }
  ]
 }
