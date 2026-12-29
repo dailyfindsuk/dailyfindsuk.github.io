@@ -615,16 +615,14 @@
   "awin:g42452719960279",
   "awin:47289798411",
   "awin:g47944844017983",
-  "awin:47289798403"
+  "awin:47289798403",
+  "awin:47114963263",
+  "awin:g42919515553973",
+  "awin:41751799275"
  ],
- "next_category": 5,
- "last_post": "2026-12-29T02:38:14+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-29T07:48:33+00:00",
  "videos": [
-  {
-   "t": "2026-12-21T19:49+00:00",
-   "title": "Flowers & Plants Co Kentia Palm In a Pot",
-   "beauty": false
-  },
   {
    "t": "2026-12-21T23:18+00:00",
    "title": "Davidoff Cool Water Man Aftershave Splash 125ml",
@@ -819,16 +817,15 @@
    "t": "2026-12-29T02:39+00:00",
    "title": "Burberry BU9381 The City Chronograph Mens Watch",
    "beauty": false
+  },
+  {
+   "t": "2026-12-29T07:49+00:00",
+   "title": "Meaco (U.K.) Limited MeacoDry Arete Two 20L Dehumidifier / Air Purifier",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-24T21:39+00:00",
-   "number": 668,
-   "title": "Paloma Picasso 50ml EDT Spray",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612242139213B56E67DFED6FB36798D\"}}"
-  },
   {
    "t": "2026-12-25T01:25+00:00",
    "number": 668,
@@ -972,6 +969,12 @@
    "number": 711,
    "title": "DKNY Be Delicious Women 30ml EDP Spray",
    "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261229023757D3F2D684C179C0F2DC00\"}}"
+  },
+  {
+   "t": "2026-12-29T07:48+00:00",
+   "number": 711,
+   "title": "DKNY Be Delicious Women 30ml EDP Spray",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612290748053B0261185F6F6D0603C0\"}}"
   }
  ],
  "tiktok_retry": [
@@ -991,7 +994,7 @@
     "name": "Gifts for Her"
    },
    "queued": "2026-12-28T23:23+00:00",
-   "tries": 1
+   "tries": 2
   }
  ]
 }
