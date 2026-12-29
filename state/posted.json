@@ -613,16 +613,13 @@
   "awin:37706420543",
   "awin:42931846823",
   "awin:g42452719960279",
-  "awin:47289798411"
+  "awin:47289798411",
+  "awin:g47944844017983",
+  "awin:47289798403"
  ],
- "next_category": 3,
- "last_post": "2026-12-28T23:22:09+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-29T02:38:14+00:00",
  "videos": [
-  {
-   "t": "2026-12-21T16:48+00:00",
-   "title": "Daisy London Silver Plate Shrimps Double Heart Personalised Necklace",
-   "beauty": false
-  },
   {
    "t": "2026-12-21T19:49+00:00",
    "title": "Flowers & Plants Co Kentia Palm In a Pot",
@@ -817,22 +814,15 @@
    "t": "2026-12-28T23:23+00:00",
    "title": "DKNY Be Delicious Women 30ml EDP Spray",
    "beauty": true
+  },
+  {
+   "t": "2026-12-29T02:39+00:00",
+   "title": "Burberry BU9381 The City Chronograph Mens Watch",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-24T11:49+00:00",
-   "number": 661,
-   "title": "Craftiosity The Clay Monster Pencil Toppers Little",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612241149320D12446A9F46638D25DF\"}}"
-  },
-  {
-   "t": "2026-12-24T15:08+00:00",
-   "number": 661,
-   "title": "Craftiosity The Clay Monster Pencil Toppers Little",
-   "result": "RETRY v_inbox_file~v2.7722887583118198807 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-24T21:39+00:00",
    "number": 668,
@@ -970,27 +960,21 @@
    "number": 711,
    "title": "DKNY Be Delicious Women 30ml EDP Spray",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612282323125A49A3E673B4D5C77D3C\"}}"
+  },
+  {
+   "t": "2026-12-29T02:37+00:00",
+   "number": 709,
+   "title": "Sara Miller Small Zip Around Purse - Smokey Blue B",
+   "result": "RETRY v_inbox_file~v2.7724549124867000342 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-29T02:37+00:00",
+   "number": 711,
+   "title": "DKNY Be Delicious Women 30ml EDP Spray",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261229023757D3F2D684C179C0F2DC00\"}}"
   }
  ],
  "tiktok_retry": [
-  {
-   "id": "awin:42931846823",
-   "number": 709,
-   "title": "Sara Miller Small Zip Around Purse - Smokey Blue Birds",
-   "now": 28.0,
-   "was": 40.0,
-   "discount": 30,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/sara-miller-london-small-zip-around-purse-smokey-blue-birds-smokey-blue-birds-753845-5060388012854-67085036945789.jpg?v=1775632952",
-   "store": "Case Luggage",
-   "link": "https://www.awin1.com/pclick.php?p=42931846823&a=3117788&m=121020",
-   "ref": "RRP",
-   "brand": "Sara Miller",
-   "category": {
-    "name": "Gifts for Her"
-   },
-   "queued": "2026-12-28T19:49+00:00",
-   "tries": 1
-  },
   {
    "id": "awin:47289798411",
    "number": 711,
@@ -1007,7 +991,7 @@
     "name": "Gifts for Her"
    },
    "queued": "2026-12-28T23:23+00:00",
-   "tries": 0
+   "tries": 1
   }
  ]
 }
