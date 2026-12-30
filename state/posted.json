@@ -638,16 +638,13 @@
   "awin:42931846551",
   "awin:45887845060",
   "awin:g58658831565184",
-  "awin:45884855999"
+  "awin:45884855999",
+  "awin:31744921933",
+  "awin:37453199465"
  ],
- "next_category": 5,
- "last_post": "2026-12-30T18:44:49+00:00",
+ "next_category": 11,
+ "last_post": "2026-12-30T22:32:30+00:00",
  "videos": [
-  {
-   "t": "2026-12-23T11:49+00:00",
-   "title": "Oreo Dairy Milk Chocolate & Oreo Biscuits Selection Box 681g",
-   "beauty": false
-  },
   {
    "t": "2026-12-23T15:16+00:00",
    "title": "Cadbury Birthday Large Chocolate Gift Box",
@@ -842,16 +839,15 @@
    "t": "2026-12-30T18:46+00:00",
    "title": "Calvin Klein Defy For Men - Gift Set With 50ml EDT Spray and 100ml Shower Gel",
    "beauty": true
+  },
+  {
+   "t": "2026-12-30T22:34+00:00",
+   "title": "Geepas 1.7L Rapid-Boil Cordless White Electric Kettle",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-27T18:28+00:00",
-   "number": 701,
-   "title": "Meaco DD8L Zambezi Water Tank",
-   "result": "RETRY v_inbox_file~v2.7724052169011365910 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-27T18:30+00:00",
    "number": 703,
@@ -995,6 +991,12 @@
    "number": 736,
    "title": "Calvin Klein Defy For Men - Gift Set With 50ml EDT",
    "result": "v_inbox_file~v2.7725170097970530326 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-30T22:34+00:00",
+   "number": 738,
+   "title": "Geepas 1.7L Rapid-Boil Cordless White Electric Ket",
+   "result": "v_inbox_file~v2.7725228559647803414 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []

@@ -1,6 +1,34 @@
 {
- "next_number": 737,
+ "next_number": 739,
  "deals": [
+  {
+   "number": 738,
+   "id": "awin:37453199465",
+   "title": "Geepas 1.7L Rapid-Boil Cordless White Electric Kettle",
+   "category": "Home & Kitchen",
+   "store": "Geepas",
+   "now": 14.99,
+   "was": 14.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/products/s-l1600_21_d29edaac-8973-4521-9542-2356bd86913a.jpg?v=1666953058",
+   "link": "https://www.awin1.com/pclick.php?p=37453199465&a=3117788&m=46851",
+   "posted": "2026-12-30T22:32+00:00"
+  },
+  {
+   "number": 737,
+   "id": "awin:31744921933",
+   "title": "Paco Rabanne Ultrared - 50ml Eau De Parfum Spray",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 40.0,
+   "was": 100.0,
+   "ref": "RRP",
+   "discount": 60,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1566243936-06568400.jpg&feedId=53233&k=7a6ddb2599ed501276d6522fcbc3d55cb1165a58",
+   "link": "https://www.awin1.com/pclick.php?p=31744921933&a=3117788&m=22373",
+   "posted": "2026-12-30T22:32+00:00"
+  },
   {
    "number": 736,
    "id": "awin:45884855999",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/10_c201e09e-2c6b-40d7-99a7-ca7e23c20427.png?v=1777051423",
    "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fmococo-personalised-gold-initials%3Fvariant%3D54846557684091",
    "posted": "2026-12-18T11:48+00:00"
-  },
-  {
-   "number": 588,
-   "id": "awin:39112685415",
-   "title": "Vivanco PRO high Speed 2.5M HDMI Cable",
-   "category": "Home & Kitchen",
-   "store": "PRC Direct",
-   "now": 19.95,
-   "was": 19.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=14652",
-   "link": "https://www.awin1.com/pclick.php?p=39112685415&a=3117788&m=3631",
-   "posted": "2026-12-18T07:48+00:00"
-  },
-  {
-   "number": 587,
-   "id": "awin:42931845114",
-   "title": "Samsonite 75cm Spinner Suitcase - Stackd - Navy",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 137.4,
-   "was": 229.0,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/samso_134640_navy1596_m.jpg?v=1774524365",
-   "link": "https://www.awin1.com/pclick.php?p=42931845114&a=3117788&m=121020",
-   "posted": "2026-12-18T07:48+00:00"
   }
  ]
 }
