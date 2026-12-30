@@ -631,16 +631,14 @@
   "awin:39112683766",
   "awin:44498752661",
   "awin:g51775978635591",
-  "awin:43201684674"
+  "awin:43201684674",
+  "awin:46508062619",
+  "awin:41088892013",
+  "awin:g37975172776091"
  ],
- "next_category": 5,
- "last_post": "2026-12-30T07:48:04+00:00",
+ "next_category": 11,
+ "last_post": "2026-12-30T11:48:09+00:00",
  "videos": [
-  {
-   "t": "2026-12-22T21:45+00:00",
-   "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
-   "beauty": false
-  },
   {
    "t": "2026-12-23T01:30+00:00",
    "title": "Oscar De La Renta Oscar For Men - Gift Set With 100ml Eau De Toilette Spray + 200ml Shower Gel",
@@ -835,16 +833,15 @@
    "t": "2026-12-30T07:49+00:00",
    "title": "Bad Shirt Club Red England FC Away Bucket Hat - One Size (60cm Head)",
    "beauty": false
+  },
+  {
+   "t": "2026-12-30T11:49+00:00",
+   "title": "WoodWick Lavender and Cedar",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-26T19:49+00:00",
-   "number": 691,
-   "title": "Angel Barocco Leather Portable Jewellery Box",
-   "result": "v_inbox_file~v2.7723701886515382294 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-26T23:07+00:00",
    "number": 693,
@@ -988,6 +985,12 @@
    "number": 728,
    "title": "Bad Shirt Club Red England FC Away Bucket Hat - On",
    "result": "v_inbox_file~v2.7725000651751213078 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-30T11:49+00:00",
+   "number": 732,
+   "title": "WoodWick Lavender and Cedar",
+   "result": "v_inbox_file~v2.7725062521182341142 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
