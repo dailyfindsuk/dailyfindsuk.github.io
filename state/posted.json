@@ -636,16 +636,13 @@
   "awin:41088892013",
   "awin:g37975172776091",
   "awin:42931846551",
-  "awin:45887845060"
+  "awin:45887845060",
+  "awin:g58658831565184",
+  "awin:45884855999"
  ],
- "next_category": 1,
- "last_post": "2026-12-30T15:37:39+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-30T18:44:49+00:00",
  "videos": [
-  {
-   "t": "2026-12-23T07:50+00:00",
-   "title": "WoodWick Vanilla Bean",
-   "beauty": false
-  },
   {
    "t": "2026-12-23T11:49+00:00",
    "title": "Oreo Dairy Milk Chocolate & Oreo Biscuits Selection Box 681g",
@@ -840,22 +837,15 @@
    "t": "2026-12-30T15:38+00:00",
    "title": "Joules Medium Trolley Spinner - Coast Softside - Antique Gold",
    "beauty": false
+  },
+  {
+   "t": "2026-12-30T18:46+00:00",
+   "title": "Calvin Klein Defy For Men - Gift Set With 50ml EDT Spray and 100ml Shower Gel",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-27T11:49+00:00",
-   "number": 698,
-   "title": "Craft Buddy Ornamental Metal Flowers with Shimmer ",
-   "result": "v_inbox_file~v2.7723949279701829654 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-27T14:51+00:00",
-   "number": 701,
-   "title": "Meaco DD8L Zambezi Water Tank",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261227145138D62F867B6F92B818DFFC\"}}"
-  },
   {
    "t": "2026-12-27T18:28+00:00",
    "number": 701,
@@ -993,26 +983,19 @@
    "number": 733,
    "title": "Joules Medium Trolley Spinner - Coast Softside - A",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261230153842525292F28BDFD661F8C5\"}}"
+  },
+  {
+   "t": "2026-12-30T18:44+00:00",
+   "number": 733,
+   "title": "Joules Medium Trolley Spinner - Coast Softside - A",
+   "result": "RETRY v_inbox_file~v2.7725169441725696022 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-30T18:46+00:00",
+   "number": 736,
+   "title": "Calvin Klein Defy For Men - Gift Set With 50ml EDT",
+   "result": "v_inbox_file~v2.7725170097970530326 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
- "tiktok_retry": [
-  {
-   "id": "awin:42931846551",
-   "number": 733,
-   "title": "Joules Medium Trolley Spinner - Coast Softside - Antique Gold",
-   "now": 107.4,
-   "was": 179.0,
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-medium-trolley-spinner-coast-softside-navy-772358-5060388014261-68149106999677.jpg?v=1775637347",
-   "store": "Case Luggage",
-   "link": "https://www.awin1.com/pclick.php?p=42931846551&a=3117788&m=121020",
-   "ref": "RRP",
-   "brand": "Joules",
-   "category": {
-    "name": "Camping & Travel"
-   },
-   "queued": "2026-12-30T15:38+00:00",
-   "tries": 0
-  }
- ]
+ "tiktok_retry": []
 }
