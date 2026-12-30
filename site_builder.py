@@ -160,7 +160,11 @@ def foot():
             f'<a href="{INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · '
             f'<a href="{PINTEREST}" rel="noopener" target="_blank">Pinterest</a> · '
             f'<a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · '
-            f'{esc(CONTACT)}</span></div></footer></body></html>')
+            f'{esc(CONTACT)}</span></div></footer>'
+            # Awin Publisher MasterTag: powers the Tracking Optimisation (Bounceless Tracking)
+            # plugin, so sales on phones with strict cookie settings are less likely to go missing.
+            f'<script src="https://www.dwin2.com/pub.3117788.min.js" async></script>'
+            f'</body></html>')
 
 
 # ---------- deal storage ----------
