@@ -634,16 +634,13 @@
   "awin:43201684674",
   "awin:46508062619",
   "awin:41088892013",
-  "awin:g37975172776091"
+  "awin:g37975172776091",
+  "awin:42931846551",
+  "awin:45887845060"
  ],
- "next_category": 11,
- "last_post": "2026-12-30T11:48:09+00:00",
+ "next_category": 1,
+ "last_post": "2026-12-30T15:37:39+00:00",
  "videos": [
-  {
-   "t": "2026-12-23T01:30+00:00",
-   "title": "Oscar De La Renta Oscar For Men - Gift Set With 100ml Eau De Toilette Spray + 200ml Shower Gel",
-   "beauty": true
-  },
   {
    "t": "2026-12-23T07:50+00:00",
    "title": "WoodWick Vanilla Bean",
@@ -838,16 +835,15 @@
    "t": "2026-12-30T11:49+00:00",
    "title": "WoodWick Lavender and Cedar",
    "beauty": false
+  },
+  {
+   "t": "2026-12-30T15:38+00:00",
+   "title": "Joules Medium Trolley Spinner - Coast Softside - Antique Gold",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-26T23:07+00:00",
-   "number": 693,
-   "title": "Goldwell DualSenses Colour 60 Second Treatment 500",
-   "result": "v_inbox_file~v2.7723753018411485206 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-27T11:49+00:00",
    "number": 698,
@@ -991,7 +987,32 @@
    "number": 732,
    "title": "WoodWick Lavender and Cedar",
    "result": "v_inbox_file~v2.7725062521182341142 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-30T15:38+00:00",
+   "number": 733,
+   "title": "Joules Medium Trolley Spinner - Coast Softside - A",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261230153842525292F28BDFD661F8C5\"}}"
   }
  ],
- "tiktok_retry": []
+ "tiktok_retry": [
+  {
+   "id": "awin:42931846551",
+   "number": 733,
+   "title": "Joules Medium Trolley Spinner - Coast Softside - Antique Gold",
+   "now": 107.4,
+   "was": 179.0,
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-medium-trolley-spinner-coast-softside-navy-772358-5060388014261-68149106999677.jpg?v=1775637347",
+   "store": "Case Luggage",
+   "link": "https://www.awin1.com/pclick.php?p=42931846551&a=3117788&m=121020",
+   "ref": "RRP",
+   "brand": "Joules",
+   "category": {
+    "name": "Camping & Travel"
+   },
+   "queued": "2026-12-30T15:38+00:00",
+   "tries": 0
+  }
+ ]
 }
