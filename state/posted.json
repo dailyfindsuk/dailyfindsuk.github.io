@@ -629,16 +629,13 @@
   "awin:38766480786",
   "awin:37749433221",
   "awin:39112683766",
-  "awin:44498752661"
+  "awin:44498752661",
+  "awin:g51775978635591",
+  "awin:43201684674"
  ],
- "next_category": 1,
- "last_post": "2026-12-30T01:54:59+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-30T07:48:04+00:00",
  "videos": [
-  {
-   "t": "2026-12-22T18:20+00:00",
-   "title": "Mococo Personalised Silver Heart Beaded Bracelet",
-   "beauty": false
-  },
   {
    "t": "2026-12-22T21:45+00:00",
    "title": "Kitchenaid 6.9L Pouring Shield Ref 5K7ps",
@@ -833,16 +830,15 @@
    "t": "2026-12-30T01:55+00:00",
    "title": "Wireless Sony Wireless Dolby Atmos Neckband Speaker - Black",
    "beauty": false
+  },
+  {
+   "t": "2026-12-30T07:49+00:00",
+   "title": "Bad Shirt Club Red England FC Away Bucket Hat - One Size (60cm Head)",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-26T15:42+00:00",
-   "number": 689,
-   "title": "Bric's Trama Shopping Bag - Volterra - Ocean Blue",
-   "result": "v_inbox_file~v2.7723638235947386902 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-26T19:49+00:00",
    "number": 691,
@@ -986,6 +982,12 @@
    "number": 724,
    "title": "Louis Cardin Sama Al Emarat For Men - 100ml Eau De",
    "result": "v_inbox_file~v2.7724856393152825366 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-30T07:49+00:00",
+   "number": 728,
+   "title": "Bad Shirt Club Red England FC Away Bucket Hat - On",
+   "result": "v_inbox_file~v2.7725000651751213078 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
