@@ -648,16 +648,13 @@
   "awin:g46710966659",
   "awin:33882378083",
   "awin:47005665807",
-  "awin:44297987929"
+  "awin:44297987929",
+  "awin:42931845699",
+  "awin:40224094176"
  ],
- "next_category": 11,
- "last_post": "2026-12-31T11:48:15+00:00",
+ "next_category": 0,
+ "last_post": "2026-12-31T15:48:19+00:00",
  "videos": [
-  {
-   "t": "2026-12-24T01:36+00:00",
-   "title": "Baker Ross Lino Block Printing Ink Set 100ml (Pack of 5) 5 colours - Red, Yellow, Blue, Black & White",
-   "beauty": false
-  },
   {
    "t": "2026-12-24T07:51+00:00",
    "title": "Shark HydroVac Cordless Hard Floor Cleaner - Charcoal Grey",
@@ -852,22 +849,15 @@
    "t": "2026-12-31T11:49+00:00",
    "title": "KitchenAid Artisan Stand Mixer Cookbook",
    "beauty": false
+  },
+  {
+   "t": "2026-12-31T15:49+00:00",
+   "title": "Playpress Book Shop Playset",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-28T19:48+00:00",
-   "number": 704,
-   "title": "American Crew Pomade For Men 85g",
-   "result": "RETRY v_inbox_file~v2.7724443653661444118 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-28T19:48+00:00",
-   "number": 706,
-   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glaci",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261228194839D426F54D79D30190DBB1\"}}"
-  },
   {
    "t": "2026-12-28T19:49+00:00",
    "number": 709,
@@ -1005,6 +995,18 @@
    "number": 746,
    "title": "KitchenAid Artisan Stand Mixer Cookbook",
    "result": "v_inbox_file~v2.7725433774628177922 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-31T15:47+00:00",
+   "number": 741,
+   "title": "Yankee Candle Cinnamon Stick",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612311547529AAB3094606CEF849D51\"}}"
+  },
+  {
+   "t": "2026-12-31T15:49+00:00",
+   "number": 748,
+   "title": "Playpress Book Shop Playset",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261231154927DF9B78ED43611681FE13\"}}"
   }
  ],
  "tiktok_retry": [
@@ -1024,7 +1026,25 @@
     "name": "Home & Kitchen"
    },
    "queued": "2026-12-31T01:46+00:00",
-   "tries": 2
+   "tries": 3
+  },
+  {
+   "id": "awin:40224094176",
+   "number": 748,
+   "title": "Playpress Book Shop Playset",
+   "now": 10.0,
+   "was": 10.0,
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/049BookShopPlaysetAll.jpg?v=1730065011",
+   "store": "PlayPress Toys UK",
+   "link": "https://www.awin1.com/pclick.php?p=40224094176&a=3117788&m=101445",
+   "ref": "RRP",
+   "brand": "Playpress",
+   "category": {
+    "name": "Baby & Kids"
+   },
+   "queued": "2026-12-31T15:49+00:00",
+   "tries": 0
   }
  ]
 }
