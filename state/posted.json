@@ -640,16 +640,14 @@
   "awin:g58658831565184",
   "awin:45884855999",
   "awin:31744921933",
-  "awin:37453199465"
+  "awin:37453199465",
+  "awin:g42452717240535",
+  "awin:g33329389764667",
+  "awin:g38031935144091"
  ],
  "next_category": 11,
- "last_post": "2026-12-30T22:32:30+00:00",
+ "last_post": "2026-12-31T01:45:23+00:00",
  "videos": [
-  {
-   "t": "2026-12-23T15:16+00:00",
-   "title": "Cadbury Birthday Large Chocolate Gift Box",
-   "beauty": false
-  },
   {
    "t": "2026-12-23T18:16+00:00",
    "title": "Hugo Boss 1513975 Associate Men's Watch",
@@ -844,16 +842,15 @@
    "t": "2026-12-30T22:34+00:00",
    "title": "Geepas 1.7L Rapid-Boil Cordless White Electric Kettle",
    "beauty": false
+  },
+  {
+   "t": "2026-12-31T01:46+00:00",
+   "title": "Yankee Candle Cinnamon Stick",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-27T18:30+00:00",
-   "number": 703,
-   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261227183023FFAB6CD3D0FB0A66262A\"}}"
-  },
   {
    "t": "2026-12-27T22:26+00:00",
    "number": 703,
@@ -997,7 +994,32 @@
    "number": 738,
    "title": "Geepas 1.7L Rapid-Boil Cordless White Electric Ket",
    "result": "v_inbox_file~v2.7725228559647803414 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-31T01:46+00:00",
+   "number": 741,
+   "title": "Yankee Candle Cinnamon Stick",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026123101462300E211D9D77017FCFC62\"}}"
   }
  ],
- "tiktok_retry": []
+ "tiktok_retry": [
+  {
+   "id": "awin:g38031935144091",
+   "number": 741,
+   "title": "Yankee Candle Cinnamon Stick",
+   "now": 23.99,
+   "was": 23.99,
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Yankee-Candle-Cinnamon-Large-Jar-Candle-1.jpg?v=1739443204",
+   "store": "Candles Direct",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-cinnamon-stick-large-jar-candle%3Fvariant%3D38031935144091",
+   "ref": "RRP",
+   "brand": "Yankee Candle",
+   "category": {
+    "name": "Home & Kitchen"
+   },
+   "queued": "2026-12-31T01:46+00:00",
+   "tries": 0
+  }
+ ]
 }
