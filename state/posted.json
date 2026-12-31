@@ -652,16 +652,13 @@
   "awin:42931845699",
   "awin:40224094176",
   "awin:44746785860",
-  "awin:39726627542"
+  "awin:39726627542",
+  "awin:42931845156",
+  "awin:37706420554"
  ],
- "next_category": 5,
- "last_post": "2026-12-31T19:03:26+00:00",
+ "next_category": 11,
+ "last_post": "2026-12-31T22:18:52+00:00",
  "videos": [
-  {
-   "t": "2026-12-24T11:49+00:00",
-   "title": "Craftiosity The Clay Monster Pencil Toppers Little Makers Kit",
-   "beauty": false
-  },
   {
    "t": "2026-12-24T15:09+00:00",
    "title": "Starlight Beds | Hybrid Value Mattress - 4ft Small Double Mattress (120cm by 190cm)",
@@ -856,16 +853,15 @@
    "t": "2026-12-31T19:04+00:00",
    "title": "Lambretta Gift Set 100ml EDP + 150ml Shower Gel + 150ml Aftershave Lotion",
    "beauty": true
+  },
+  {
+   "t": "2026-12-31T22:19+00:00",
+   "title": "Flowers & Plants Co Red Anthurium",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-28T23:21+00:00",
-   "number": 709,
-   "title": "Sara Miller Small Zip Around Purse - Smokey Blue B",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261228232152B6EDA24C5207A3CA6F05\"}}"
-  },
   {
    "t": "2026-12-28T23:23+00:00",
    "number": 711,
@@ -1009,7 +1005,32 @@
    "number": 750,
    "title": "Lambretta Gift Set 100ml EDP + 150ml Shower Gel + ",
    "result": "v_inbox_file~v2.7725545978903758870 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-31T22:19+00:00",
+   "number": 752,
+   "title": "Flowers & Plants Co Red Anthurium",
+   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261231221955A9D5E5F327D708CE553D\"}}"
   }
  ],
- "tiktok_retry": []
+ "tiktok_retry": [
+  {
+   "id": "awin:37706420554",
+   "number": 752,
+   "title": "Flowers & Plants Co Red Anthurium",
+   "now": 23.99,
+   "was": 23.99,
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/files/red-anthurium-3769353.jpg?v=1775817204",
+   "store": "Flowers & Plants Co.",
+   "link": "https://www.awin1.com/pclick.php?p=37706420554&a=3117788&m=20856",
+   "ref": "RRP",
+   "brand": "Flowers & Plants Co",
+   "category": {
+    "name": "Home & Kitchen"
+   },
+   "queued": "2026-12-31T22:19+00:00",
+   "tries": 0
+  }
+ ]
 }
