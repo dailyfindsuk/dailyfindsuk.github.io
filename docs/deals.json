@@ -1,6 +1,48 @@
 {
- "next_number": 744,
+ "next_number": 747,
  "deals": [
+  {
+   "number": 746,
+   "id": "awin:44297987929",
+   "title": "KitchenAid Artisan Stand Mixer Cookbook",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 24.97,
+   "was": 24.97,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=20646",
+   "link": "https://www.awin1.com/pclick.php?p=44297987929&a=3117788&m=3631",
+   "posted": "2026-12-31T11:48+00:00"
+  },
+  {
+   "number": 745,
+   "id": "awin:47005665807",
+   "title": "Medicube PDRN Collagen Glow Jelly Serum 30ml",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 14.0,
+   "was": 35.0,
+   "ref": "RRP",
+   "discount": 60,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796033778-70477900.png&feedId=53233&k=9e0839b82ebfa9ac811c5e64d3fa1a3347936847",
+   "link": "https://www.awin1.com/pclick.php?p=47005665807&a=3117788&m=22373",
+   "posted": "2026-12-31T11:48+00:00"
+  },
+  {
+   "number": 744,
+   "id": "awin:33882378083",
+   "title": "Ralph Lauren Ralph's Club For Men - 50ml Parfum Spray",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 59.5,
+   "was": 84.0,
+   "ref": "RRP",
+   "discount": 29,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695292809-83022500.jpg&feedId=53233&k=7b9f83483fc07fb596693390e952110381f7d66f",
+   "link": "https://www.awin1.com/pclick.php?p=33882378083&a=3117788&m=22373",
+   "posted": "2026-12-31T11:48+00:00"
+  },
   {
    "number": 743,
    "id": "awin:g46710966659",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/sara-miller-london-mini-backpack-leopard-midnight-leopard-798396-5060388016197-67086131233149.jpg?v=1775637554",
    "link": "https://www.awin1.com/pclick.php?p=42931845316&a=3117788&m=121020",
    "posted": "2026-12-19T07:47+00:00"
-  },
-  {
-   "number": 596,
-   "id": "awin:47114963264",
-   "title": "Estee Lauder Modern Muse - 50ml Eau De Parfum Spray.",
-   "category": "Beauty & Fragrance",
-   "store": "Scentsational",
-   "now": 32.95,
-   "was": 85.0,
-   "ref": "RRP",
-   "discount": 61,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796894181-19989800.png&feedId=53233&k=cd1bc29b3bd90127880656277bc2c854f34da8a1",
-   "link": "https://www.awin1.com/pclick.php?p=47114963264&a=3117788&m=22373",
-   "posted": "2026-12-18T23:08+00:00"
-  },
-  {
-   "number": 595,
-   "id": "awin:27900252105",
-   "title": "Cadbury Large Christmas Chocolate Hamper",
-   "category": "Christmas Gift Ideas",
-   "store": "Cadbury Gifts Direct",
-   "now": 40.0,
-   "was": 40.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.cadburygiftsdirect.co.uk/media/catalog/product/c/a/cadbury_christmas_hamper_large_26_v1.webp",
-   "link": "https://www.awin1.com/pclick.php?p=27900252105&a=3117788&m=736",
-   "posted": "2026-12-18T23:08+00:00"
-  },
-  {
-   "number": 594,
-   "id": "awin:47129713789",
-   "title": "Calvin Klein Euphoria For Men - 50ml Eau De Toilette Spray",
-   "category": "Gifts for Him",
-   "store": "Scentsational",
-   "now": 19.95,
-   "was": 46.0,
-   "ref": "RRP",
-   "discount": 57,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1796835483-83358500.png&feedId=53233&k=7fbb3c44f7ae5fd6a1b36d613a337003dceea686",
-   "link": "https://www.awin1.com/pclick.php?p=47129713789&a=3117788&m=22373",
-   "posted": "2026-12-18T19:48+00:00"
   }
  ]
 }
