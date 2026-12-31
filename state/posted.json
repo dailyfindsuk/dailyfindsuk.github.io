@@ -650,16 +650,13 @@
   "awin:47005665807",
   "awin:44297987929",
   "awin:42931845699",
-  "awin:40224094176"
+  "awin:40224094176",
+  "awin:44746785860",
+  "awin:39726627542"
  ],
- "next_category": 0,
- "last_post": "2026-12-31T15:48:19+00:00",
+ "next_category": 5,
+ "last_post": "2026-12-31T19:03:26+00:00",
  "videos": [
-  {
-   "t": "2026-12-24T07:51+00:00",
-   "title": "Shark HydroVac Cordless Hard Floor Cleaner - Charcoal Grey",
-   "beauty": false
-  },
   {
    "t": "2026-12-24T11:49+00:00",
    "title": "Craftiosity The Clay Monster Pencil Toppers Little Makers Kit",
@@ -854,22 +851,15 @@
    "t": "2026-12-31T15:49+00:00",
    "title": "Playpress Book Shop Playset",
    "beauty": false
+  },
+  {
+   "t": "2026-12-31T19:04+00:00",
+   "title": "Lambretta Gift Set 100ml EDP + 150ml Shower Gel + 150ml Aftershave Lotion",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-28T19:49+00:00",
-   "number": 709,
-   "title": "Sara Miller Small Zip Around Purse - Smokey Blue B",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261228194956482DDDBBF6C4F4901FA1\"}}"
-  },
-  {
-   "t": "2026-12-28T23:21+00:00",
-   "number": 706,
-   "title": "Samsonite 75cm Spinner Suitcase - Restackd - Glaci",
-   "result": "RETRY v_inbox_file~v2.7724498503225018390 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
   {
    "t": "2026-12-28T23:21+00:00",
    "number": 709,
@@ -1007,44 +997,19 @@
    "number": 748,
    "title": "Playpress Book Shop Playset",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261231154927DF9B78ED43611681FE13\"}}"
-  }
- ],
- "tiktok_retry": [
-  {
-   "id": "awin:g38031935144091",
-   "number": 741,
-   "title": "Yankee Candle Cinnamon Stick",
-   "now": 23.99,
-   "was": 23.99,
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Yankee-Candle-Cinnamon-Large-Jar-Candle-1.jpg?v=1739443204",
-   "store": "Candles Direct",
-   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fyankee-candle-cinnamon-stick-large-jar-candle%3Fvariant%3D38031935144091",
-   "ref": "RRP",
-   "brand": "Yankee Candle",
-   "category": {
-    "name": "Home & Kitchen"
-   },
-   "queued": "2026-12-31T01:46+00:00",
-   "tries": 3
   },
   {
-   "id": "awin:40224094176",
+   "t": "2026-12-31T19:02+00:00",
    "number": 748,
    "title": "Playpress Book Shop Playset",
-   "now": 10.0,
-   "was": 10.0,
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0522/6804/0384/files/049BookShopPlaysetAll.jpg?v=1730065011",
-   "store": "PlayPress Toys UK",
-   "link": "https://www.awin1.com/pclick.php?p=40224094176&a=3117788&m=101445",
-   "ref": "RRP",
-   "brand": "Playpress",
-   "category": {
-    "name": "Baby & Kids"
-   },
-   "queued": "2026-12-31T15:49+00:00",
-   "tries": 0
+   "result": "RETRY v_inbox_file~v2.7725545569955039254 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2026-12-31T19:04+00:00",
+   "number": 750,
+   "title": "Lambretta Gift Set 100ml EDP + 150ml Shower Gel + ",
+   "result": "v_inbox_file~v2.7725545978903758870 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
- ]
+ ],
+ "tiktok_retry": []
 }
