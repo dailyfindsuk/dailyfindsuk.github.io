@@ -643,16 +643,13 @@
   "awin:37453199465",
   "awin:g42452717240535",
   "awin:g33329389764667",
-  "awin:g38031935144091"
+  "awin:g38031935144091",
+  "awin:39112685371",
+  "awin:g46710966659"
  ],
- "next_category": 11,
- "last_post": "2026-12-31T01:45:23+00:00",
+ "next_category": 4,
+ "last_post": "2026-12-31T07:48:23+00:00",
  "videos": [
-  {
-   "t": "2026-12-23T18:16+00:00",
-   "title": "Hugo Boss 1513975 Associate Men's Watch",
-   "beauty": false
-  },
   {
    "t": "2026-12-23T21:40+00:00",
    "title": "Rochas Girl Life EDP Refillable Spray 150ml",
@@ -847,22 +844,15 @@
    "t": "2026-12-31T01:46+00:00",
    "title": "Yankee Candle Cinnamon Stick",
    "beauty": false
+  },
+  {
+   "t": "2026-12-31T07:49+00:00",
+   "title": "Judge Double Walled Glassware 2 Piece Espresso / Shot Glass Set, 75Ml",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-27T22:26+00:00",
-   "number": 703,
-   "title": "Cadbury Dairy Milk XL Chocolate Bar 850g",
-   "result": "RETRY v_inbox_file~v2.7724113463518152726 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
-  },
-  {
-   "t": "2026-12-27T22:27+00:00",
-   "number": 704,
-   "title": "American Crew Pomade For Men 85g",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612272227563E8018679AA04D667082\"}}"
-  },
   {
    "t": "2026-12-28T15:36+00:00",
    "number": 704,
@@ -1000,6 +990,18 @@
    "number": 741,
    "title": "Yankee Candle Cinnamon Stick",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"2026123101462300E211D9D77017FCFC62\"}}"
+  },
+  {
+   "t": "2026-12-31T07:47+00:00",
+   "number": 741,
+   "title": "Yankee Candle Cinnamon Stick",
+   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612310747587299725F55C3D52D8482\"}}"
+  },
+  {
+   "t": "2026-12-31T07:49+00:00",
+   "number": 742,
+   "title": "Judge Double Walled Glassware 2 Piece Espresso / S",
+   "result": "v_inbox_file~v2.7725371662325057538 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": [
@@ -1019,7 +1021,7 @@
     "name": "Home & Kitchen"
    },
    "queued": "2026-12-31T01:46+00:00",
-   "tries": 0
+   "tries": 1
   }
  ]
 }
