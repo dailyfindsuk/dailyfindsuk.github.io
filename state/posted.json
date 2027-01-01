@@ -661,16 +661,13 @@
   "awin:g47930874102079",
   "awin:46068218101",
   "awin:g42919516143797",
-  "awin:45540217306"
+  "awin:45540217306",
+  "awin:43577705257",
+  "awin:45789632689"
  ],
- "next_category": 1,
- "last_post": "2027-01-01T11:47:50+00:00",
+ "next_category": 5,
+ "last_post": "2027-01-01T16:07:30+00:00",
  "videos": [
-  {
-   "t": "2026-12-25T01:26+00:00",
-   "title": "Samsung 5.0ch All-in-One Soundbar, Q-Symphony,Dolby Atmos - Black",
-   "beauty": false
-  },
   {
    "t": "2026-12-25T07:51+00:00",
    "title": "ChloBo Silver Mini Rice Open Heart Ring - Small",
@@ -865,16 +862,15 @@
    "t": "2027-01-01T11:49+00:00",
    "title": "Dyson (641010-01) HushJetTM Mini Cool - Stone / Blush",
    "beauty": false
+  },
+  {
+   "t": "2027-01-01T16:09+00:00",
+   "title": "Giorgio Armani Emporio Armani Stronger With You Pour Homme - 30ml Eau De Toilette Spray.",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-29T02:37+00:00",
-   "number": 711,
-   "title": "DKNY Be Delicious Women 30ml EDP Spray",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261229023757D3F2D684C179C0F2DC00\"}}"
-  },
   {
    "t": "2026-12-29T07:48+00:00",
    "number": 711,
@@ -1018,6 +1014,12 @@
    "number": 759,
    "title": "Dyson (641010-01) HushJetTM Mini Cool - Stone / Bl",
    "result": "v_inbox_file~v2.7725804593099294742 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2027-01-01T16:09+00:00",
+   "number": 761,
+   "title": "Giorgio Armani Emporio Armani Stronger With You Po",
+   "result": "v_inbox_file~v2.7725871793235675139 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
