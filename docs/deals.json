@@ -1,6 +1,48 @@
 {
- "next_number": 762,
+ "next_number": 765,
  "deals": [
+  {
+   "number": 764,
+   "id": "awin:45072818411",
+   "title": "Hisense 8kg 1400 Spin Washing Machine - Black",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 279.0,
+   "was": 279.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=41414",
+   "link": "https://www.awin1.com/pclick.php?p=45072818411&a=3117788&m=3631",
+   "posted": "2027-01-01T19:04+00:00"
+  },
+  {
+   "number": 763,
+   "id": "awin:46781974891",
+   "title": "Bric's 78cm Spinner Suitcase - Positano - Emerald Green",
+   "category": "Camping & Travel",
+   "store": "Case Luggage",
+   "now": 288.0,
+   "was": 480.0,
+   "ref": "RRP",
+   "discount": 40,
+   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/brics_BNK08032_emrald_green_m.jpg?v=1793031851",
+   "link": "https://www.awin1.com/pclick.php?p=46781974891&a=3117788&m=121020",
+   "posted": "2027-01-01T19:04+00:00"
+  },
+  {
+   "number": 762,
+   "id": "awin:40846894439",
+   "title": "Avant Skincare Reconstructing Keratin Complex Ultra Shine Hair Cream",
+   "category": "Beauty & Fragrance",
+   "store": "Avant Skincare",
+   "now": 47.0,
+   "was": 67.0,
+   "ref": "was",
+   "discount": 30,
+   "image": "https://cdn.shopify.com/s/files/1/0916/1755/8869/files/AV097-5060762541598-Reconstructing-Keratin-Complex-Ultra-Shine-Hair-Cream-e5168f0d-1e99-43ad-bbf_4910_1.jpg?v=1757926525",
+   "link": "https://www.awin1.com/pclick.php?p=40846894439&a=3117788&m=19244",
+   "posted": "2027-01-01T19:04+00:00"
+  },
   {
    "number": 761,
    "id": "awin:45789632689",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/SJP-154881.png?v=1706816280",
    "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fsarah-jessica-parker-gift-set-lovely-edp-50ml-and-10ml-born-lovely-edp-50ml-and-10ml%3Fvariant%3D43319331782807",
    "posted": "2026-12-20T19:47+00:00"
-  },
-  {
-   "number": 614,
-   "id": "awin:38446312979",
-   "title": "Baker Ross Rainbow Colours Porcelain & Ceramic Paint Pens (Pack of 8) Dishwasher Resistant, 8 Assorted Colours",
-   "category": "Baby & Kids",
-   "store": "Baker Ross",
-   "now": 12.95,
-   "was": 12.95,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://www.bakerross.co.uk/media/catalog/product/a/x/ax933-blue_1.jpg",
-   "link": "https://www.awin1.com/pclick.php?p=38446312979&a=3117788&m=1902",
-   "posted": "2026-12-20T15:14+00:00"
-  },
-  {
-   "number": 613,
-   "id": "awin:42931845781",
-   "title": "Delsey 82cm Spinner Suitcase - Cadence - Ivory / Navy",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 299.4,
-   "was": 499.0,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/delsey-82cm-spinner-suitcase-cadence-ivory-navy-818773-3219110548181-67087193833853.jpg?v=1775633337",
-   "link": "https://www.awin1.com/pclick.php?p=42931845781&a=3117788&m=121020",
-   "posted": "2026-12-20T15:14+00:00"
-  },
-  {
-   "number": 612,
-   "id": "awin:g43139020521643",
-   "title": "Pandora Silver Double Candy Cane Heart Christmas Dangle Charm",
-   "category": "Christmas Gift Ideas",
-   "store": "Mococo Jewellery",
-   "now": 45.0,
-   "was": 45.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/pandora-792822c01-1.jpg?v=1794237880",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fpandora-silver-double-candy-cane-heart-dangle-charm%3Fvariant%3D43139020521643",
-   "posted": "2026-12-20T11:47+00:00"
   }
  ]
 }
