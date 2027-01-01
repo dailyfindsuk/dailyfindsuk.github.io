@@ -666,16 +666,14 @@
   "awin:45789632689",
   "awin:40846894439",
   "awin:46781974891",
-  "awin:45072818411"
+  "awin:45072818411",
+  "awin:g56111228322168",
+  "awin:47329926325",
+  "awin:43690374349"
  ],
- "next_category": 1,
- "last_post": "2027-01-01T19:04:16+00:00",
+ "next_category": 11,
+ "last_post": "2027-01-01T22:29:08+00:00",
  "videos": [
-  {
-   "t": "2026-12-25T11:49+00:00",
-   "title": "The Sleep People Standard Divan Base | Choose your Draws and Headboard - 3ft Single Bed (90cm x 190cm) / No Drawers / Horizontal Lined",
-   "beauty": false
-  },
   {
    "t": "2026-12-25T15:16+00:00",
    "title": "Hisense Full-Size Dishwasher - White - 14 Place Settings",
@@ -870,16 +868,15 @@
    "t": "2027-01-01T19:05+00:00",
    "title": "Hisense 8kg 1400 Spin Washing Machine - Black",
    "beauty": false
+  },
+  {
+   "t": "2027-01-01T22:30+00:00",
+   "title": "Metz Wireless Portable Bluetooth Speaker",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-29T07:48+00:00",
-   "number": 711,
-   "title": "DKNY Be Delicious Women 30ml EDP Spray",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612290748053B0261185F6F6D0603C0\"}}"
-  },
   {
    "t": "2026-12-29T11:47+00:00",
    "number": 711,
@@ -1023,6 +1020,12 @@
    "number": 761,
    "title": "Giorgio Armani Emporio Armani Stronger With You Po",
    "result": "v_inbox_file~v2.7725871793235675139 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2027-01-01T22:30+00:00",
+   "number": 767,
+   "title": "Metz Wireless Portable Bluetooth Speaker",
+   "result": "v_inbox_file~v2.7725970150922438678 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []

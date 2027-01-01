@@ -1,6 +1,48 @@
 {
- "next_number": 765,
+ "next_number": 768,
  "deals": [
+  {
+   "number": 767,
+   "id": "awin:43690374349",
+   "title": "Metz Wireless Portable Bluetooth Speaker",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 24.97,
+   "was": 24.97,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=38335",
+   "link": "https://www.awin1.com/pclick.php?p=43690374349&a=3117788&m=3631",
+   "posted": "2027-01-01T22:29+00:00"
+  },
+  {
+   "number": 766,
+   "id": "awin:47329926325",
+   "title": "Dolce & Gabbana K Pour Homme - 50ml Eau De Toilette Spray",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 42.5,
+   "was": 55.0,
+   "ref": "RRP",
+   "discount": 23,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1621525238-77775800.jpg&feedId=53233&k=508c58020a91d8f1e76a321c3c73b485fef3de68",
+   "link": "https://www.awin1.com/pclick.php?p=47329926325&a=3117788&m=22373",
+   "posted": "2027-01-01T22:29+00:00"
+  },
+  {
+   "number": 765,
+   "id": "awin:g56111228322168",
+   "title": "The Vault Pokemon TCG: 30th Celebration Mini Tins - Assorted Display (Set of 10)",
+   "category": "Gift Ideas",
+   "store": "Geek Crate",
+   "now": 195.95,
+   "was": 195.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0585/0438/0582/files/POK1010465101_1.jpg?v=1798479618",
+   "link": "https://www.awin1.com/cread.php?awinmid=44871&awinaffid=3117788&ued=https%3A%2F%2Fgeekcrate.co.uk%2Fproducts%2Fpokemon-tcg-30th-celebration-mini-tins-assorted-display-set-of-10%3Fvariant%3D56111228322168",
+   "posted": "2027-01-01T22:29+00:00"
+  },
   {
    "number": 764,
    "id": "awin:45072818411",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0584/2885/0344/files/Sashiko_Pin_Cushions_1.png?v=1790774063",
    "link": "https://www.awin1.com/cread.php?awinmid=25725&awinaffid=3117788&ued=https%3A%2F%2Fcraftiosity.co.uk%2Fproducts%2Fthe-sashiko-pincushion-craft-kit%3Fvariant%3D57637219205504",
    "posted": "2026-12-20T22:54+00:00"
-  },
-  {
-   "number": 617,
-   "id": "awin:g41950117331125",
-   "title": "Starlight Beds Spring and Memory Foam Mattress - 4ft Small Double Mattress (120cm x 190cm)",
-   "category": "Home & Kitchen",
-   "store": "The Sleep People",
-   "now": 79.19,
-   "was": 79.19,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0509/7337/6693/files/1123Debs.jpg?v=1728641536",
-   "link": "https://www.awin1.com/cread.php?awinmid=122648&awinaffid=3117788&ued=https%3A%2F%2Fwww.thesleeppeople.co.uk%2Fproducts%2Fstarlight-beds-spring-and-memory-foam-deluxe-finish-1123%3Fvariant%3D41950117331125",
-   "posted": "2026-12-20T22:54+00:00"
-  },
-  {
-   "number": 616,
-   "id": "awin:g41465386500155",
-   "title": "Craft Buddy Green Forever Flowerz Christmas Table Tree 40cm",
-   "category": "Christmas Decor",
-   "store": "Craft Buddy Shop",
-   "now": 10.79,
-   "was": 10.79,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0331/0528/1083/products/green-forever-flowerz-table-tree-40cm-682315.jpg?v=1707133236",
-   "link": "https://www.awin1.com/cread.php?awinmid=45747&awinaffid=3117788&ued=https%3A%2F%2Fwww.craftbuddyshop.com%2Fproducts%2Fgreen-forever-flowerz-table-tree-40cm%3Fvariant%3D41465386500155",
-   "posted": "2026-12-20T19:47+00:00"
-  },
-  {
-   "number": 615,
-   "id": "awin:g43319331782807",
-   "title": "Sarah Jessica Parker Gift Set Lovely EDP 50ml & 10ml + Born Lovely EDP 50ml & 10ml",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 17.75,
-   "was": 17.75,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/SJP-154881.png?v=1706816280",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fsarah-jessica-parker-gift-set-lovely-edp-50ml-and-10ml-born-lovely-edp-50ml-and-10ml%3Fvariant%3D43319331782807",
-   "posted": "2026-12-20T19:47+00:00"
   }
  ]
 }
