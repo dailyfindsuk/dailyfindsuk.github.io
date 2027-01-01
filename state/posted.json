@@ -654,16 +654,13 @@
   "awin:44746785860",
   "awin:39726627542",
   "awin:42931845156",
-  "awin:37706420554"
+  "awin:37706420554",
+  "awin:g42452715929815",
+  "awin:g39343674196139"
  ],
- "next_category": 11,
- "last_post": "2026-12-31T22:18:52+00:00",
+ "next_category": 4,
+ "last_post": "2027-01-01T01:57:17+00:00",
  "videos": [
-  {
-   "t": "2026-12-24T15:09+00:00",
-   "title": "Starlight Beds | Hybrid Value Mattress - 4ft Small Double Mattress (120cm by 190cm)",
-   "beauty": false
-  },
   {
    "t": "2026-12-24T17:58+00:00",
    "title": "1980s Vintage D'Orlan Clip-On Earrings",
@@ -858,16 +855,15 @@
    "t": "2026-12-31T22:19+00:00",
    "title": "Flowers & Plants Co Red Anthurium",
    "beauty": false
+  },
+  {
+   "t": "2027-01-01T01:58+00:00",
+   "title": "Starlight Beds | Hybrid Value Mattress - 5ft King Mattress (150cm by 200cm)",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-28T23:23+00:00",
-   "number": 711,
-   "title": "DKNY Be Delicious Women 30ml EDP Spray",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"202612282323125A49A3E673B4D5C77D3C\"}}"
-  },
   {
    "t": "2026-12-29T02:37+00:00",
    "number": 709,
@@ -1011,26 +1007,13 @@
    "number": 752,
    "title": "Flowers & Plants Co Red Anthurium",
    "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261231221955A9D5E5F327D708CE553D\"}}"
-  }
- ],
- "tiktok_retry": [
+  },
   {
-   "id": "awin:37706420554",
+   "t": "2027-01-01T01:56+00:00",
    "number": 752,
    "title": "Flowers & Plants Co Red Anthurium",
-   "now": 23.99,
-   "was": 23.99,
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0692/8128/4406/files/red-anthurium-3769353.jpg?v=1775817204",
-   "store": "Flowers & Plants Co.",
-   "link": "https://www.awin1.com/pclick.php?p=37706420554&a=3117788&m=20856",
-   "ref": "RRP",
-   "brand": "Flowers & Plants Co",
-   "category": {
-    "name": "Home & Kitchen"
-   },
-   "queued": "2026-12-31T22:19+00:00",
-   "tries": 0
+   "result": "RETRY v_inbox_file~v2.7725651637758494742 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
- ]
+ ],
+ "tiktok_retry": []
 }

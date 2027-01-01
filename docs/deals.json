@@ -1,6 +1,34 @@
 {
- "next_number": 753,
+ "next_number": 755,
  "deals": [
+  {
+   "number": 754,
+   "id": "awin:g39343674196139",
+   "title": "ChloBo Silver Mini Rice Ring - Small",
+   "category": "Gift Ideas",
+   "store": "Mococo Jewellery",
+   "now": 44.0,
+   "was": 44.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/chlobo-silver-mini-rice-ringchlobomococo-141507.jpg?v=1746196318",
+   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fchlobo-mini-rice-ring%3Fvariant%3D39343674196139",
+   "posted": "2027-01-01T01:57+00:00"
+  },
+  {
+   "number": 753,
+   "id": "awin:g42452715929815",
+   "title": "Starlight Beds | Hybrid Value Mattress - 5ft King Mattress (150cm by 200cm)",
+   "category": "Home & Kitchen",
+   "store": "Starlight Beds",
+   "now": 86.69,
+   "was": 86.69,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0414/0859/4076/files/Untitled-1_e7256846-a8d5-42be-b98c-00830608b3ea.jpg?v=1755789611",
+   "link": "https://www.awin1.com/cread.php?awinmid=121884&awinaffid=3117788&ued=https%3A%2F%2Fstarlightbeds.co.uk%2Fproducts%2Fstarlightbeds-value-hybrid-mattress%3Fvariant%3D42452715929815",
+   "posted": "2027-01-01T01:57+00:00"
+  },
   {
    "number": 752,
    "id": "awin:37706420554",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/1011/7126/products/WPN000461b.jpg?v=1571439197",
    "link": "https://www.awin1.com/cread.php?awinmid=128663&awinaffid=3117788&ued=https%3A%2F%2Fsusancaplan.co.uk%2Fproducts%2F1970s-vintage-monet-butterfly-brooch-1%3Fvariant%3D46710912323",
    "posted": "2026-12-19T19:48+00:00"
-  },
-  {
-   "number": 604,
-   "id": "awin:35808391706",
-   "title": "Louis Cardin Compassion For Women - 90ml Eau de Parfum",
-   "category": "Gifts for Her",
-   "store": "Scentsational",
-   "now": 24.95,
-   "was": 38.0,
-   "ref": "RRP",
-   "discount": 34,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1695741415-35229100.jpg&feedId=53233&k=3e2fd9a7fc373c8c27079d5c4af14fd8cb7e1cbf",
-   "link": "https://www.awin1.com/pclick.php?p=35808391706&a=3117788&m=22373",
-   "posted": "2026-12-19T19:48+00:00"
-  },
-  {
-   "number": 603,
-   "id": "awin:46786096486",
-   "title": "Sony Wireless Neckband Speaker - Black",
-   "category": "Home & Kitchen",
-   "store": "PRC Direct",
-   "now": 179.97,
-   "was": 179.97,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://prcdirect.co.uk/script/showimage.php?sku=5661",
-   "link": "https://www.awin1.com/pclick.php?p=46786096486&a=3117788&m=3631",
-   "posted": "2026-12-19T14:58+00:00"
   }
  ]
 }
