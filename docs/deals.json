@@ -1,6 +1,48 @@
 {
- "next_number": 773,
+ "next_number": 776,
  "deals": [
+  {
+   "number": 775,
+   "id": "awin:47288078551",
+   "title": "Haier 60/40 Fridge Freezer - Black",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 399.99,
+   "was": 399.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=43324",
+   "link": "https://www.awin1.com/pclick.php?p=47288078551&a=3117788&m=3631",
+   "posted": "2027-01-02T11:47+00:00"
+  },
+  {
+   "number": 774,
+   "id": "awin:46068218090",
+   "title": "Issey Miyake L'eau D'Issey Rose & Rose - 50ml Eau De Parfum Intense Spray",
+   "category": "Beauty & Fragrance",
+   "store": "Scentsational",
+   "now": 32.0,
+   "was": 76.0,
+   "ref": "RRP",
+   "discount": 58,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1677583585-56876400.jpg&feedId=53233&k=f41c645daed21bf4b62f7a86b76ca6437dfd4a98",
+   "link": "https://www.awin1.com/pclick.php?p=46068218090&a=3117788&m=22373",
+   "posted": "2027-01-02T11:47+00:00"
+  },
+  {
+   "number": 773,
+   "id": "awin:45779438497",
+   "title": "Goldwell Dualsenses for Men Thickening Shampoo for Fine Hair - 300ml",
+   "category": "Gifts for Him",
+   "store": "Scentsational",
+   "now": 12.5,
+   "was": 16.0,
+   "ref": "RRP",
+   "discount": 22,
+   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1763568046-46619200.png&feedId=53233&k=518dcb88363dce3c8ccbf037f73eb0f70892e8ab",
+   "link": "https://www.awin1.com/pclick.php?p=45779438497&a=3117788&m=22373",
+   "posted": "2027-01-02T11:47+00:00"
+  },
   {
    "number": 772,
    "id": "awin:g8207884779615",
@@ -2058,48 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/P.F.-Candle-Co.-Sandalwood-Rose-Reed-Diffuser-1.jpg?v=1613685388",
    "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fp-f-candle-co-sandalwood-rose-reed-diffuser%3Fvariant%3D37994553147547",
    "posted": "2026-12-21T19:48+00:00"
-  },
-  {
-   "number": 625,
-   "id": "awin:g55222302867835",
-   "title": "Daisy London Silver Plate Shrimps Double Heart Personalised Necklace",
-   "category": "Christmas Gift Ideas",
-   "store": "Mococo Jewellery",
-   "now": 139.0,
-   "was": 139.0,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0540/7234/4747/files/daisy-london-silver-plate-shrimps-double-heart-personalised-necklace-1.jpg?v=1783515442",
-   "link": "https://www.awin1.com/cread.php?awinmid=87549&awinaffid=3117788&ued=https%3A%2F%2Fwww.mococo.co.uk%2Fproducts%2Fdaisy-london-silver-shrimps-double-heart-personalised-necklace%3Fvariant%3D55222302867835",
-   "posted": "2026-12-21T16:47+00:00"
-  },
-  {
-   "number": 624,
-   "id": "awin:44332808659",
-   "title": "Samsonite 55cm Easy Access Carry-On Suitcase -Stackd - Navy",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 165.0,
-   "was": 275.0,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/Samsonite_153566_navy_m.jpg?v=1774524724",
-   "link": "https://www.awin1.com/pclick.php?p=44332808659&a=3117788&m=121020",
-   "posted": "2026-12-21T16:47+00:00"
-  },
-  {
-   "number": 623,
-   "id": "awin:g43720073511063",
-   "title": "DKNY Be Delicious Gift Set Eau de Parfum Spray 30ml + Pouch",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 22.81,
-   "was": 22.81,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10030653.jpg?v=1709504518",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fdkny-be-delicious-gift-set-eau-de-parfum-spray-30ml-pouch%3Fvariant%3D43720073511063",
-   "posted": "2026-12-21T11:48+00:00"
   }
  ]
 }
