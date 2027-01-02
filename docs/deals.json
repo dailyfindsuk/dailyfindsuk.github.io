@@ -1,6 +1,34 @@
 {
- "next_number": 779,
+ "next_number": 781,
  "deals": [
+  {
+   "number": 780,
+   "id": "awin:g37975534665883",
+   "title": "WoodWick Calming Retreat",
+   "category": "Home & Kitchen",
+   "store": "Candles Direct",
+   "now": 12.99,
+   "was": 12.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/0444/8429/6859/products/Woodwick-Calming-Retreat-Trilogy-Medium-Jar-Candle-1.jpg?v=1739442783",
+   "link": "https://www.awin1.com/cread.php?awinmid=13560&awinaffid=3117788&ued=https%3A%2F%2Fcandlesdirect.com%2Fproducts%2Fwoodwick-calming-retreat-trilogy-medium-jar-candle%3Fvariant%3D37975534665883",
+   "posted": "2027-01-02T18:56+00:00"
+  },
+  {
+   "number": 779,
+   "id": "awin:33683876949",
+   "title": "Baker Ross Winter Corrugated Borders Value Pack (Pack of 4) Classroom Craft Supplies, 4 Assorted Colours",
+   "category": "Baby & Kids",
+   "store": "Baker Ross",
+   "now": 16.95,
+   "was": 16.95,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://www.bakerross.co.uk/media/catalog/product/f/x/fx359w-a.jpg",
+   "link": "https://www.awin1.com/pclick.php?p=33683876949&a=3117788&m=1902",
+   "posted": "2027-01-02T18:56+00:00"
+  },
   {
    "number": 778,
    "id": "awin:46982478757",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0509/7337/6693/files/FABRIC-HB-APOLLO-DARTFORD_1024x1024_2x_51638917-fb46-4c44-bed9-10117e7cc9ef.webp?v=1687445880",
    "link": "https://www.awin1.com/cread.php?awinmid=122648&awinaffid=3117788&ued=https%3A%2F%2Fwww.thesleeppeople.co.uk%2Fproducts%2Fstandard-divan-base-choose-your-draws-and-headboard%3Fvariant%3D42919516340405",
    "posted": "2026-12-22T02:43+00:00"
-  },
-  {
-   "number": 630,
-   "id": "awin:g44903308427415",
-   "title": "Gisada Ambassador Women Gift Set EDP 50ml + Shower Gel 100ml",
-   "category": "Christmas Gift Ideas",
-   "store": "The Beauty Store UK",
-   "now": 55.52,
-   "was": 55.52,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10037704.jpg?v=1733615273",
-   "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fgisada-ambassador-women-2-piece-gift-set-eau-de-parfum-50ml-shower-gel-100ml%3Fvariant%3D44903308427415",
-   "posted": "2026-12-22T02:43+00:00"
-  },
-  {
-   "number": 629,
-   "id": "awin:28876756715",
-   "title": "Goldwell DualSenses Colour Brilliance Conditioner 1000ml",
-   "category": "Beauty & Fragrance",
-   "store": "Scentsational",
-   "now": 25.75,
-   "was": 64.0,
-   "ref": "RRP",
-   "discount": 60,
-   "image": "https://images2.productserve.com/?w=1500&bg=white&trim=5&t=letterbox&url=ssl%3Awww.scentsational.com%2Fimages%2Fproducts%2F1694686592-80379600.jpg&feedId=53233&k=df77a71527f1c6b7040f3e068898a9d5f73b3fe4",
-   "link": "https://www.awin1.com/pclick.php?p=28876756715&a=3117788&m=22373",
-   "posted": "2026-12-21T23:17+00:00"
   }
  ]
 }
