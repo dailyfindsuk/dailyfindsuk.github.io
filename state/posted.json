@@ -677,16 +677,14 @@
   "awin:g8207884779615",
   "awin:45779438497",
   "awin:46068218090",
-  "awin:47288078551"
+  "awin:47288078551",
+  "awin:g53632536478023",
+  "awin:47329926351",
+  "awin:46982478757"
  ],
- "next_category": 1,
- "last_post": "2027-01-02T11:47:55+00:00",
+ "next_category": 6,
+ "last_post": "2027-01-02T14:52:03+00:00",
  "videos": [
-  {
-   "t": "2026-12-26T07:49+00:00",
-   "title": "Beko AeroPerfect CIMY91X 60cm Built In Single Multi - function Oven - Stainless Steel",
-   "beauty": false
-  },
   {
    "t": "2026-12-26T11:49+00:00",
    "title": "P.F. Candle Co. Pinon",
@@ -881,16 +879,15 @@
    "t": "2027-01-02T11:49+00:00",
    "title": "Haier 60/40 Fridge Freezer - Black",
    "beauty": false
+  },
+  {
+   "t": "2027-01-02T14:53+00:00",
+   "title": "Lattafa Asad 100ml Eau De Parfum Spray",
+   "beauty": true
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-29T11:49+00:00",
-   "number": 717,
-   "title": "Bunches Stephanotis Plant",
-   "result": "FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261229114937AC791AFE32F33239FC3B\"}}"
-  },
   {
    "t": "2026-12-29T15:59+00:00",
    "number": 717,
@@ -1034,6 +1031,12 @@
    "number": 770,
    "title": "NutriBullet magic bullet 6-Piece Kit - Black",
    "result": "v_inbox_file~v2.7726024482816706582 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2027-01-02T14:53+00:00",
+   "number": 778,
+   "title": "Lattafa Asad 100ml Eau De Parfum Spray",
+   "result": "v_inbox_file~v2.7726221474436155414 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
