@@ -669,16 +669,14 @@
   "awin:45072818411",
   "awin:g56111228322168",
   "awin:47329926325",
-  "awin:43690374349"
+  "awin:43690374349",
+  "awin:38878028000",
+  "awin:g47944910668095",
+  "awin:41610423598"
  ],
  "next_category": 11,
- "last_post": "2027-01-01T22:29:08+00:00",
+ "last_post": "2027-01-02T02:00:56+00:00",
  "videos": [
-  {
-   "t": "2026-12-25T15:16+00:00",
-   "title": "Hisense Full-Size Dishwasher - White - 14 Place Settings",
-   "beauty": false
-  },
   {
    "t": "2026-12-25T19:20+00:00",
    "title": "Armaf Club De Nuit Intense Men 105ml Eau de Toilette Spray",
@@ -873,16 +871,15 @@
    "t": "2027-01-01T22:30+00:00",
    "title": "Metz Wireless Portable Bluetooth Speaker",
    "beauty": false
+  },
+  {
+   "t": "2027-01-02T02:02+00:00",
+   "title": "NutriBullet magic bullet 6-Piece Kit - Black",
+   "beauty": false
   }
  ],
  "top5_week": "2026-W52",
  "tiktok_log": [
-  {
-   "t": "2026-12-29T11:47+00:00",
-   "number": 711,
-   "title": "DKNY Be Delicious Women 30ml EDP Spray",
-   "result": "RETRY FAILED: TikTok upload start failed (400): {\"error\":{\"code\":\"spam_risk_too_many_pending_share\",\"message\":\"spam_risk_too_many_pending_share\",\"log_id\":\"20261229114756742892E20B187D32A7E3\"}}"
-  },
   {
    "t": "2026-12-29T11:49+00:00",
    "number": 717,
@@ -1026,6 +1023,12 @@
    "number": 767,
    "title": "Metz Wireless Portable Bluetooth Speaker",
    "result": "v_inbox_file~v2.7725970150922438678 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
+  },
+  {
+   "t": "2027-01-02T02:02+00:00",
+   "number": 770,
+   "title": "NutriBullet magic bullet 6-Piece Kit - Black",
+   "result": "v_inbox_file~v2.7726024482816706582 (sent to your TikTok inbox as a draft - open TikTok and tap Post)"
   }
  ],
  "tiktok_retry": []
