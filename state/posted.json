@@ -672,16 +672,13 @@
   "awin:43690374349",
   "awin:38878028000",
   "awin:g47944910668095",
-  "awin:41610423598"
+  "awin:41610423598",
+  "awin:39112685708",
+  "awin:g8207884779615"
  ],
- "next_category": 11,
- "last_post": "2027-01-02T02:00:56+00:00",
+ "next_category": 4,
+ "last_post": "2027-01-02T07:48:05+00:00",
  "videos": [
-  {
-   "t": "2026-12-25T19:20+00:00",
-   "title": "Armaf Club De Nuit Intense Men 105ml Eau de Toilette Spray",
-   "beauty": true
-  },
   {
    "t": "2026-12-25T23:02+00:00",
    "title": "LG Soundbar With Dolby Atmos And Dts:X",
@@ -875,6 +872,11 @@
   {
    "t": "2027-01-02T02:02+00:00",
    "title": "NutriBullet magic bullet 6-Piece Kit - Black",
+   "beauty": false
+  },
+  {
+   "t": "2027-01-02T07:49+00:00",
+   "title": "1960s Vintage Trifari Leaf Brooch",
    "beauty": false
   }
  ],

@@ -1,6 +1,34 @@
 {
- "next_number": 771,
+ "next_number": 773,
  "deals": [
+  {
+   "number": 772,
+   "id": "awin:g8207884779615",
+   "title": "1960s Vintage Trifari Leaf Brooch",
+   "category": "Gift Ideas",
+   "store": "Susan Caplan",
+   "now": 255.0,
+   "was": 255.0,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://cdn.shopify.com/s/files/1/1011/7126/files/WPN000236-recolour--resize_832cecf6-6304-43fc-a0e2-3d7ff623abde.png?v=1727251818",
+   "link": "https://www.awin1.com/cread.php?awinmid=128663&awinaffid=3117788&ued=https%3A%2F%2Fsusancaplan.co.uk%2Fproducts%2F1960s-vintage-trifari-faux-pearl-leaf-brooch-2%3Fvariant%3D8207884779615",
+   "posted": "2027-01-02T07:48+00:00"
+  },
+  {
+   "number": 771,
+   "id": "awin:39112685708",
+   "title": "Vivanco Xl Fixed Wall Bracket For 42``  To 75`` Tv`S",
+   "category": "Home & Kitchen",
+   "store": "PRC Direct",
+   "now": 49.99,
+   "was": 49.99,
+   "ref": "RRP",
+   "discount": 0,
+   "image": "https://prcdirect.co.uk/script/showimage.php?sku=14661",
+   "link": "https://www.awin1.com/pclick.php?p=39112685708&a=3117788&m=3631",
+   "posted": "2027-01-02T07:48+00:00"
+  },
   {
    "number": 770,
    "id": "awin:41610423598",
@@ -2072,34 +2100,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0054/6996/2304/files/10030653.jpg?v=1709504518",
    "link": "https://www.awin1.com/cread.php?awinmid=116255&awinaffid=3117788&ued=https%3A%2F%2Fthebeautystore.com%2Fproducts%2Fdkny-be-delicious-gift-set-eau-de-parfum-spray-30ml-pouch%3Fvariant%3D43720073511063",
    "posted": "2026-12-21T11:48+00:00"
-  },
-  {
-   "number": 622,
-   "id": "awin:43958134498",
-   "title": "Geepas 1.2L Two-Speed Food Processor & Mini Chopper 400W",
-   "category": "Home & Kitchen",
-   "store": "Geepas",
-   "now": 22.99,
-   "was": 22.99,
-   "ref": "RRP",
-   "discount": 0,
-   "image": "https://cdn.shopify.com/s/files/1/0015/3426/3341/files/GMC42014UK_1_1.jpg?v=1755698986",
-   "link": "https://www.awin1.com/pclick.php?p=43958134498&a=3117788&m=46851",
-   "posted": "2026-12-21T11:48+00:00"
-  },
-  {
-   "number": 621,
-   "id": "awin:42931846555",
-   "title": "Joules Trolley Duffle - Coast Softside Gold - Antique Gold",
-   "category": "Camping & Travel",
-   "store": "Case Luggage",
-   "now": 59.4,
-   "was": 99.0,
-   "ref": "RRP",
-   "discount": 40,
-   "image": "https://cdn.shopify.com/s/files/1/0925/7615/3981/files/joules-trolley-duffle-coast-softside-gold-antique-gold-772402-5060388014360-67084979372413.jpg?v=1775637322",
-   "link": "https://www.awin1.com/pclick.php?p=42931846555&a=3117788&m=121020",
-   "posted": "2026-12-21T07:48+00:00"
   }
  ]
 }
